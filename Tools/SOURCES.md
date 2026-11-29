@@ -25446,3 +25446,40 @@ Build `scratchpad/b258_build.py`; base data `b258_base.py`; lookups `b258_fetch.
   systems, including biomaterials, biomechanics and fluid transport.* Prerequisites BME 3312, BME 4056C, BME 4232 (C);
   co-requisite BME 3632. Its partner `BME4056C` Lab I (instrumentation, physiological systems; 2 cr, USF only) has no
   guide yet — write it with the same sources if it is requested.
+
+---
+
+## Batch 259 — scheduled request check (five guides), 2026-11-29
+
+Five requests waiting (`PCB3703`, `BSC1005`, `PHY2060`, `PHY2061`, `PHY3101`), none held, no REVIEW_QUEUE item about any
+of them. **All five written, validated clean, pushed and confirmed live**, none declined or held. Base data sent for the
+five and for the linked `PCB3703L`, `PCB3704`, `PHY3063`, `PHY3101L` (9 updated, 0 failed; 45 derived contact hours on the
+five). The request queue is now empty; no career-path requests. Build `scratchpad/b259_build.py`; base data `b259_base.py`
+(now prefers a standard section's title over an honors one); lookups `b259_offer.py`, `b259_cache.py` (every
+`*_courses.json` cache), `b259_ucf.py` (UCF Kuali detail), `b259_fetch.py`, `b259_listed.py`.
+
+### Source register
+
+- ✅ **UF** `catalog.ufl.edu/UGRD/courses/physics/` (PHY 2060, 2061, 3063, 3101, 3513 with prerequisites).
+- ✅ **USF** `cloud.usf.edu/academic-programs/details/prefix/PHY/code/<NUM>` for 2060, 2061, 3101.
+- ✅ **UCF Kuali** detail for PHY 3101, 2048, 2049 and BSC 1005 (`b259_ucf.py`, catalogue `688b8960ddeb091644d2b1ca`).
+- ✅ **Coursedog caches**: FIU (PCB 3703/3703L/3704; BSC 1005 inactive since 2020-21), FAU (PCB 3703/3703L/3704, BSC
+  1005/1005L), FSCJ and NWFSC (BSC 1005/1005L; FSCJ publishes 45 contact hours), FSU (PHY 3101, 3 contact hours a week).
+- ❌ `registrar.fsu.edu/bulletin/...` is still the registrar landing page (batch 251); use `fsu_courses.json`.
+- ✅ OpenStax book pages are client-rendered (64 characters of text); the CMS API
+  `openstax.org/apps/cms/api/v2/pages/?type=books.Book&fields=title,description&slug=<slug>` returns the description
+  (used to confirm *University Physics* Vol. 2 = thermodynamics, E&M; Vol. 3 = optics and modern physics).
+- ✅ MIT OCW 8.012 (Fall 2008), 8.033 (Fall 2006), 8.04 (Spring 2016) load. ❌ **8.022 Fall 2006 is a 404.**
+
+### Findings
+
+- **`PCB3703`** (FIU, FAU, 3 cr each; FIU's SCNS row says VAR, its catalogue 3): **the two split the body systems
+  differently**: FIU I = cells, nervous, muscular, cardiovascular; FAU I = skeletal, muscle, nervous with structure. A
+  student mixing halves can miss or repeat the cardiovascular system. FAU gates on Organic Chemistry I and II.
+- **`BSC1005`**: state core gen-ed (natural sciences), 30 public carriers, one shared core description; 28 at 3 cr,
+  **FAU 2**, **FSW 4**. FIU dropped it. Not a majors substitute (NWFSC: its lab is "not recommended for Biology majors").
+- **`PHY2060`/`PHY2061`** (UF, USF only): enriched forms of PHY2048/2049; both universities accept them in place of the
+  standard ones. **UF's PHY2061 is E&M only; USF's adds thermodynamics and optics.** UF's 2060 adds special relativity.
+- **`PHY3101`** (10 carriers, all 3 cr): ⚠ **UCF teaches it as *General Physics Using Calculus III* (thermodynamics,
+  oscillations, modern physics)**, the same shape as UWF's `PHY3106` (batch 233), though here the gate (MAC 2313) matches
+  the other carriers. UF also has `PHY3063` Enriched Modern Physics for its enriched track.
