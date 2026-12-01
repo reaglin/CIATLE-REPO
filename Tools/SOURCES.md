@@ -25638,3 +25638,58 @@ Research ran in five parallel agents; WebFetch could reach some hosts the agents
 - `EML5086` Ballistics II (UWF) is new: approved 2026-03-18, effective 2026-08-17; the only other ballistics number is `EML4083`.
 - `ART1704C` (Santa Fe since 2018) sits beside Santa Fe's `ART1701C`; Santa Fe does not use `ART2701C`/`ART2702C`. `ART6932C`
   is FAU Special Topics (4, repeatable) and UF Critique Seminar (3, new June 2026).
+
+---
+
+## Batch 263 — scheduled request check (ten guides), 2026-12-01
+
+Twenty-three requests waiting at the start, none held; `MAC1105`/`MAT1033` (not taken this run) touch items 57, 106 and 117.
+**The top ten written, validated clean, pushed and confirmed live**, none declined or held: `MAC2281`, `MAC2282`, `MAC2283`,
+`STA3032`, `ETS1540`, `COP2034`, `COP2047`, `COP1047C`, `COP3538`, `COP2535`. Base data sent for all ten (10 updated, 0 failed),
+with USF added to `MAC2281`. 13 requests waiting at the end; no career-path requests. Build `scratchpad/b263_{mac,py,sta_ds,ets}.py`
+on `b263_common.py`; base data `b263_base.py` (new `EXTRA` offerings); `b263_sw.py` (statewide records from `sw_<PFX>.csv`);
+`b263_live.py` (live-guide check). Research ran in five parallel agents; their shells were refused, so PDFs were read with WebFetch
+and the Read tool.
+
+### Source register
+
+- ✅ **FIU** `catalog.fiu.edu/courses/<id>`: `0368371` MAC2281, `0368031` MAC2282, `0368041` MAC2283 (no prerequisite shown), `0316641`
+  MAC2311, `0380121` COP2047, `0380461` COP3045, `0133971` COP3538, `0134041` COP3530. FIU math catalogue PDF
+  `case.fiu.edu/mathstat/_assets/ug_mathematics_and_statistics_2023-2024.pdf`; faculty syllabi `faculty.fiu.edu/~<user>/...`; CEC
+  flowcharts `cec.fiu.edu/_assets/docs/flowcharts/...pdf` (COP3538 is in neither IT flowchart; the software track requires COP3530).
+- ✅ **USF** `cloud.usf.edu/academic-programs/details/prefix/MAC/code/<n>` (2281, 2282, 2283, 2311, 2313); engineering transfer page
+  `usf.edu/engineering/student-services/new-students/new-transfer-students.aspx` (MAC X281 or X311; X282 or X312).
+- ✅ **UCF** degree pages `ucf.edu/degree/<name>/` list STA3032 (min C) for BSME, BSIE, BSCE. ❌ `catalog.ucf.edu` 307 to landing.
+- ✅ **FSU** `academic-guide.fsu.edu/program-guide/Engineering%20(<Name>)` (Civil: STA 3032 "Applied Statistics for Engineers &
+  Scientists" one option; Industrial EGN 3443; Electrical EEL 4021).
+- ✅ **UNF** cached course API `scratchpad/unf_courses_2026-2027.json` (STA3032 description, prereq MAC 2312, courses requiring it).
+- ✅ **Seminole State** `seminolestate.edu/catalog/courses/cop2034` and `cop2047`. ✅ **Palm Beach State** slug is `cop-computers`
+  (`.../courses/cop-computers/2000/cop2047`); `cop-computer-programming` 404s.
+- ✅ **Miami Dade competencies** `mdc.edu/asa/documents/competencies/pdf/COP1047C%20Pythn%20Programming.pdf` (file name misspelt
+  "Pythn"), and the COP2041C PDF.
+- ✅ **Chipola** `chipola.edu/archived-course-syllabi/cop2535/` and `COP-2535.pdf` (C++, prereq COP 2224).
+- ✅ **FSW** programme sequence PDF `fsw.edu/assets/pdf/academics/programs/bas-ist/FSW%20BAS%20ISTC%20Sequence%202025-26.pdf`
+  (content dated 2023-05-30). ❌ `catalog.fsw.edu` 403 this run (worked 2026-09-02).
+- ✅ **Hillsborough 2026-27 catalogue** `www.hcfl.edu/doc/2026-2027-hc-catalog` (redirects to a PDF; p.260 ETS 1540).
+- ✅ **North Florida 2026-27 PDF** (`scratchpad/b249/nfc_catalog.pdf`): **plain pypdf reads the course headers** (p.233 "ETS 1540 …
+  3 Credits, 3 Hours"); batch 249's "headers missing" came from the zlib scraper.
+- ❌ `catalog.cf.edu`, `catalog.scf.edu`, `catalog.sjrstate.edu`, `catalog.sfcollege.edu`, `catalog.easternflorida.edu` 403;
+  `catalog.ufl.edu` refused; Florida Poly Acalog search 403; `fldoe.org` frameworks 403; `cpm.flvc.org` JavaScript only.
+- ✅ Outside links read: MIT OCW 18.01SC, 18.02SC, 18.05 (Spring 2022), 6.100L (Fall 2022), 6.006 (Spring 2020); OpenStax Calculus
+  and Introduction to Python Programming prefaces; NIST/SEMATECH e-Handbook chapter 4 (`.../handbook/pmd/pmd.htm`; the root is a
+  frameset); docs.python.org tutorial; pythoninstitute.org/pcep; OpenDSA; opendatastructures.org; VisuAlgo; Kuphaldt Socratic
+  Instrumentation; All About Circuits PLC chapter; osha.gov/robotics; Sinclair College IRPLC certificate.
+
+### Findings
+
+- ⚠ **USF teaches `MAC2281`** though the flat file lists only FIU. Both schools accept either calculus sequence in their chains; the
+  statewide "no credit" clauses bar `MAC2282`+`MAC2312` and `MAC2283`+`MAC2313`.
+- ⚠ **`MAC2283`'s statewide description is out of date**: FIU teaches multivariable calculus with Green/Stokes/Divergence; USF the
+  same with line integrals "if time permits"; polar coordinates sit in FIU's `MAC2282` but USF's `MAC2283`.
+- **`COP2047` and `COP1047C` share one statewide record** (`COP X047`, prereq still COP 2800); `COP2034` is a separate course whose
+  statewide prerequisite (MAC 2311) contradicts its description. Seminole State carries both COP2034 and COP2047. Python II numbers:
+  `COP2041` (SFSC, new Aug 2026), `COP2041C` (MDC), `COP3045` (FIU). `COP X048` is reserved, no public carrier.
+- **`COP3538`** is "not acceptable for credit for CS majors"; FIU prereqs COP 3410 + COP 3045; B.A.S. IST at FSW and SJR.
+- **`STA3032`**: UNF prereq Calculus II; FSU flat-file credit 3-5; FAMU and UWF rows deleted; `STA3033` is FIU only (CS).
+- **`ETS1540`**: NFC 3 credits/3 hours with labs and site visits; Hillsborough describes it but no 2026-27 programme uses it (ETS2604
+  instead); CF lists it before Fanuc training; SCF unread. Live `ETS1542` wrongly says NFC lists no ETS courses (REVIEW_QUEUE 151).

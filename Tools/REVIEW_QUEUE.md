@@ -4098,6 +4098,25 @@ None blocks anything; points for Ron when convenient.
 - `ART6932C` carries two different courses: FAU's repeatable 4-credit Special Topics (graphic design) and UF's
   3-credit Critique Seminar, new in June 2026. Written as one variable-content guide.
 
+## 151. ℹ️ Batch 263 findings (informational, found 2026-12-01)
+
+None blocks anything; points for Ron when convenient.
+
+- ⚠ **Correction candidate on a live guide: `ETS1542` says North Florida College's 2026–27 catalogue lists no
+  ETS courses.** It lists ETS 1511, 1520, 1535, 1540 and 1542 (pp. 138 and 233 of the cached
+  `scratchpad/b249/nfc_catalog.pdf`; pypdf reads the course headers, the older zlib scraper did not). A republish
+  should correct the sentence.
+- `ETS1540C` (live) names College of Central Florida as its example institution, but CF carries the bare
+  `ETS1540`; its *Where to Learn More* has no links. The new `ETS1540` guide links to it; a later republish could
+  add its own carriers (FSCJ, Lake-Sumter 2 cr, Pensacola State).
+- `MAC2281`: USF teaches it (`cloud.usf.edu/.../MAC/code/2281`, Engineering Calculus I) though the SCNS flat file
+  lists only FIU; USF was added to the course's offerings with the base data.
+- `MAC2283`: the statewide description (integration techniques, polar coordinates, vector algebra) is an older
+  split of the material; FIU and USF both teach multivariable calculus under it. The guide says so.
+- `COP2034`: the statewide record lists MAC 2311 as its prerequisite while its own description asks only for
+  high-school algebra; no carrier page read names calculus. The guide flags it.
+- `STA3032`: FSU's flat-file credit is a 3–5 range; its programme guide lists 3 (offering credits left null).
+
 ## Resolved
 
 *(Nothing yet — items move here with the date and what was decided.)*

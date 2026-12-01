@@ -1,0 +1,24 @@
+Batch 263 live: engineering calculus, statistics, PLCs, Python, data structures
+
+Scheduled request check: twenty-three requests waiting, none held. The
+top ten written, validated clean, pushed and confirmed live; none
+declined or held. Base data sent for all ten (10 updated, 0 failed).
+
+- MAC2281 / MAC2282 / MAC2283 Engineering Calculus I-III (FIU, USF;
+  4 cr, 60 h derived). USF also teaches MAC2281, missing from the
+  state file; added with the base data. MAC2283's statewide description
+  is out of date: both teach multivariable calculus under it.
+- STA3032 Probability and Statistics for Engineers (Florida Poly, FSU,
+  UCF, UF, UNF; 3 cr, 45 h derived). FSU's state entry is 3-5 credits.
+- ETS1540 Industrial Applications Using PLCs and Robotics (CF, HC,
+  NFC, SCF; 3 cr, 45 h from NFC's 3 hours). Links to ETS1540C.
+- COP2034 / COP2047 / COP1047C, the introductory Python numbers
+  (3, 3 and 4 cr). COP2047 and COP1047C are one statewide course.
+- COP3538 Data Structures for IT (FIU, FSW, SJR) and COP2535 Data
+  Structures (Chipola, Santa Fe), 3 cr, 45 h derived.
+
+REVIEW_QUEUE 151: the live ETS1542 guide says North Florida lists no
+ETS courses, which its 2026-27 catalogue contradicts. 13 requests
+still waiting; no career-path requests.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
