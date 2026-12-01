@@ -25542,3 +25542,53 @@ PDFs `b260_dl.py` + `b260_pdf.py` (literal and hex strings, `--shift` for fonts 
 - **`ETM1352`** has no public carrier (Florida National University only); written as a no-public-carrier guide pointing at
   `ETI1420`/`ETI1420C`, `ETI1411`, `ETI2411` and `ETS1352C`.
 - **`ETI1151`** (CF) and **`ETI2151C`** (HC) share the statewide title *Introduction to Metrology*; neither description could be read.
+
+---
+
+## Batch 261 — scheduled request check (nine guides), 2026-11-30
+
+Four requests waiting at the start (`ETS2530C`, `EET2215C`, `ETS1539C`, `ETI1152C`), none held, no REVIEW_QUEUE item; five
+more arrived during the run (`PHY1053`, `PHY1054`, `PHY1053L`, `PHY1054L`, `PHY3101L`) and were taken too. **All nine written,
+validated clean, pushed and confirmed live**, none declined or held. Base data sent for all nine and the twin `ETS2530` (10
+updated, 0 failed). Queue empty at the end; no career-path requests. Build `scratchpad/b261_build.py` (instrumentation) +
+`b261_build2.py` (physics); base data `b261_base.py`; `b261_fetch.py` (b260_fetch with a longer window after the last hit).
+
+### Source register
+
+- ✅ **Pensacola State smartcatalogiq** `pensacolastate.smartcatalogiq.com/en/2025-2026/catalog/courses/<prefix-slug>/<level>/<id>` with
+  slugs `eet-electronic-engineering-technology`, `phy-physics` (2026-2027 404s; 2025-26 is current). Gives terms ("Offered SP"),
+  "AS only" and lab fees. Its A.S. page `pensacolastate.edu/academic-programs/elec-as/` has careers, not the course list.
+  ❌ `catalog.pensacolastate.edu` (Acalog, catoid 6) search returns an empty body to Python.
+- ✅ **Polk State Acalog** course pages fetch (`catoid=52&coid=83874`, Catalog/Handbook 2024-25; `catoid=51&coid=81918`, Basic
+  Course Information 2024-25); the current 2026-27 catalogue's search returns empty to Python, so coids come from a web search.
+  ⚠ Polk's two 2024-25 listings of ETS 1539C disagree on hours (2+2 vs 1+2 a week).
+- ✅ **Miami Dade course competencies** `www.mdc.edu/asa/documents/competencies/pdf/<ID> <Title>.pdf` (spaces as `%20`; reads with
+  pypdf) — **the working MDC route** for a description and competencies (ETI1152C, updated Fall 2025). MDC also has a PHY3101L
+  competency PDF though SCNS does not list MDC as a carrier.
+- ✅ **IRSC** and **PHSC** smartcatalogiq `.../courses/phy-physics/1000/phy-1053` etc.; PHSC's PHY 1053 publishes "45 class hours".
+- ✅ **Seminole State** `seminolestate.edu/catalog/courses/phy1053` (and `phy1054`, `phy1053l`, `phy1054l`).
+- ✅ **North Florida College 2026-27 PDF** (`scratchpad/b249/nfc_catalog.pdf`, pp. 252-253, plain pypdf): PHY 1053/1054 "3 Hours -
+  Lecture", labs "1 two-hour session per week".
+- ✅ **Florida Poly Acalog** `catalog.floridapoly.edu/preview_course_nopop.php?catoid=26&coid=13942` (an earlier edition; the current is
+  catoid 39, whose search returns empty). **UNF** programme pages `www.unf.edu/catalog/programs/ug/coas/COAS-BSAPHY.html` list
+  courses with credits and requisites. **FAMU** degree planner `catalog.famu.edu/preview_degree_planner.php?catoid=11&poid=3460`.
+- ✅ Outside links read: Kuphaldt *Lessons In Industrial Instrumentation* (`ibiblio.org/kuphaldt/socratic/sinst/`; link the page, the
+  PDF is very large); ISA certificate programmes (`isa.org/certification/certificate-programs`, the three ISA/IEC 61511 certificates);
+  OpenStax *College Physics 2e* (`/books/college-physics-2e/pages/preface`; the `/details/` page is JavaScript only); PhET; MIT OCW
+  8.13-14 Junior Lab; MIT OCW 2.14.
+
+### Findings
+
+- ⚠ **`ETS2530C` (PBSC) and `ETS2530` (IRSC) share a title but not a subject**: PBSC teaches process control loops and tuning
+  (corequisite ETS2520C); IRSC's description is electrical (transformers, transmission and distribution, electric machinery). The
+  guide says so.
+- ⚠ **`ETI1152C` (MDC) has the same title as `ETM1010C`** (*Mechanical Measurement and Instrumentation*, 16 colleges) but its
+  competencies are dimensional metrology (scales, verniers, micrometers, GD&T); statewide title *Metrology*.
+- **`ETS1539C`** (Polk only): safety instrumented systems, SIL, ISA-84; earlier Polk catalogues split it into 1-credit parts
+  (-1, -2, -T).
+- **`PHY1053`/`PHY1054`** (7 colleges, all 3 cr; labs 6 colleges, all 1 cr): PHY X053 is **GE core**; most colleges print the same
+  statewide description. ⚠ **IRSC's 2025-26 PHY 1054 entry prints mechanics topics** (its lab lists the second-semester content).
+  ⚠ **Seminole State's PHY1053L/1054L are dual-enrolment labs for AP physics students** ("the same laboratory as in PHY 1053C").
+  **SPC has no PHY1053L/1054L**: its programme sheets pair PHY 1053/1054 with PHY 1048L/1049L.
+- ⚠ **`PHY3101L`**: state record 1 credit at FAMU, Florida Poly and UNF, but Florida Poly's (earlier) catalogue entry says **2 credits**;
+  the guide names the discrepancy.
