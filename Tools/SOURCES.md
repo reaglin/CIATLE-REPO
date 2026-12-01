@@ -25745,3 +25745,32 @@ id); `b264_pdfgrep.py` / `b264_pdfdesc.py` (pypdf over downloaded catalogues). R
   Architecture" (SJR and Seminole print the same description) vs university "Introduction to Databases" (UNF; FAMU unclear).
 - **`MAT1033`**: 21 carriers at 3 credits, 10 at 4; elective credit only everywhere read; FSCJ 4 lecture hours. **`MAC1105`**: 37
   carriers, all 3 credits; FSCJ 45 contact hours. Older `C`-id guides carry errors (REVIEW_QUEUE 152, item 106).
+
+---
+
+## Batch 265 — scheduled request check (three guides), 2026-12-01
+
+Three requests waiting at the start (`MAT0018`, `MAT0028`, `MAT0022`), none held, none on REVIEW_QUEUE, none a re-request of a
+declined course. **All three written, validated clean, pushed and confirmed live**; none declined or held. Base data sent for all
+three (3 updated, 0 failed). 0 requests waiting at the end; no career-path requests. Build `scratchpad/b265_dev.py` on
+`b263_common.py`; base data `b265_base.py`; flat-file dump `b265_dump.py`; live check `b265_confirm.py`.
+
+### Source register
+
+- ⚠ **SCNS `report_csv` still 403 for MAT** (no statewide description for the developmental courses).
+- ✅ **FSCJ Coursedog** (cache and `catalog.fscj.edu/courses/<sisId>`, server-rendered): `1136421` MAT 0018 Basic Mathematics 4 cr,
+  60 contact hours; `1136491` MAT 0028 Elementary Algebra 4 cr, 60 h; `1208801` MAT 0022 Essentials in Mathematics I and II 5 cr, 75 h.
+- ✅ **NWF State** `catalog.nwfsc.edu/courses/MAT0022` (6 cr, PERT 50-95, no calculators, leads to MAC 1105C, STA 2023, MGF 1130) and
+  `/MAT0028` (4 cr, PERT 96-113 or MAT 0018 with C).
+- ✅ **Seminole State** `seminolestate.edu/catalog/courses/mat0022` (4 cr); ❌ `/mat0018` and `/mat0028` 404 (not carried there).
+- ✅ **Gulf Coast** MAT index lists only `MAT0012` Developmental Arithmetic with Algebra (3 cr) and MAT 1033.
+- ✅ **Statutes on leg.state.fl.us**: s. 1008.02(1) (developmental education defined; four strategies: modularized, compressed,
+  contextualized, corequisite) and s. 1008.30(3)(a) (the 2003-04 ninth-grade / standard diploma / active-duty exemption).
+  ⚠ The Cornell copy of Rule 6A-10.0315 is marked "effective until 7/8/2025"; cite flrules.org for the current rule.
+- ✅ OpenStax *Prealgebra 2e* and *Elementary Algebra 2e* prefaces (CC BY-NC-SA 4.0).
+
+### Findings
+
+- Carriers (flat file): **`MAT0018`** 13 (9 at 3 cr, 4 at 4; includes FAMU); **`MAT0028`** 17 (11 at 3, 6 at 4; includes FAMU);
+  **`MAT0022`** 15 state colleges at 3 (SFSC), 4 (7), 5 (6) and 6 (NWFSC) credits. The `C`-suffixed ids have two carriers each
+  (DSC/VC; BC/VC for `MAT0022C`), and their older guides overstate that (REVIEW_QUEUE 153).

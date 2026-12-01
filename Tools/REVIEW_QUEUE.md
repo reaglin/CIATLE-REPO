@@ -27,9 +27,9 @@ continues around every one of them.
 | | Count |
 |---|---|
 | ⏳ **Awaiting a decision from Ron** | **93** |
-| Informational — recorded, no decision needed | 28 |
+| Informational — recorded, no decision needed | 29 |
 | ✅ Resolved | 31 |
-| **Total items** | **152** |
+| **Total items** | **153** |
 
 ---
 
@@ -131,7 +131,7 @@ continues around every one of them.
 | **133** | ℹ️ Power electronics under four numbers; UF prints a prerequisite that does not exist; UWF dropped `EEL4610` (batch 248) |
 | **143** | `STA3024` — one number, two subjects: Statistics II vs SAS programming (found 2026-11-23, batch 254) — **split candidate** |
 
-### Informational — no decision needed (28)
+### Informational — no decision needed (29)
 
 | # | Item |
 |---|---|
@@ -163,6 +163,7 @@ continues around every one of them.
 | 150 | ℹ️ Batch 262 findings (informational, found 2026-12-01) |
 | 151 | ℹ️ Batch 263 findings (informational, found 2026-12-01) |
 | 152 | ℹ️ Batch 264 findings (informational, found 2026-12-01) |
+| 153 | ℹ️ Batch 265 findings (informational, found 2026-12-01) |
 
 ### ✅ Resolved (31)
 
@@ -4148,6 +4149,24 @@ None blocks anything; points for Ron when convenient.
   and St. Johns River teach Microsoft Access; FIU and USF teach SQL.
 - **`COP3703`**: FAMU's catalogue lists `COP3710` for its database requirement, though a FAMU faculty page shows a
   current COP 3703 section. Eastern Florida's entry was unreadable (catalogue 403).
+
+## 153. ℹ️ Batch 265 findings (informational, found 2026-12-01)
+
+None blocks anything; points for Ron when convenient.
+
+- ⚠ **Item 106 again, for the developmental courses: `MAT0018`, `MAT0028` and `MAT0022` (the bare ids 13, 17 and 15
+  public institutions carry) now have guides**, written on request. The older guides on `MAT0018C`, `MAT0028C` and
+  `MAT0022C` stay live, and each `C` id has only **two** carriers (Daytona State and Valencia; Broward and Valencia
+  for `MAT0022C`). Those older guides say "approximately 17 / 21 / 16 Florida public institutions" (the bare-id
+  counts, roughly), `MAT0018C` and `MAT0028C` publish **0 credits** though the courses carry college-preparatory credit,
+  and they date the exemption to "SB 1720 (2013)" without the statute. **Decision for Ron:** the same as item 152:
+  retire or redirect the `C`-id guides to the bare ids, or republish them corrected.
+- **`MAT0022` runs at four credit values**: 3 (South Florida State, titled *Compressed Developmental Mathematics I*),
+  4 at seven colleges, 5 at six, 6 (Northwest Florida State). South Florida State's 3-credit title may mean it covers
+  only part of the combined course; not checked (catalogue not read).
+- **Florida A&M University carries `MAT0018` and `MAT0028`**, the only university that does.
+- Rule 6A-10.0315 was amended 7/8/2025 (adds the Classic Learning Test); the cached Cornell text is the version
+  before. The guides cite the statute (s. 1008.30(3)(a)) for the exemption and flrules.org for the rule.
 
 ## Resolved
 

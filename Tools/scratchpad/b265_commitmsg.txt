@@ -1,0 +1,22 @@
+Batch 265 live: developmental mathematics I, II and combined
+
+Scheduled request check: three requests waiting, none held. All three
+written, validated clean, pushed and confirmed live; none declined or
+held. Base data sent for all three (3 updated, 0 failed).
+
+- MAT0018 Developmental Mathematics I (13 public carriers incl. FAMU;
+  9 at 3 cr, 4 at 4; FSCJ 60 contact hours for 4 cr).
+- MAT0028 Developmental Mathematics II (17 carriers; 11 at 3 cr, 6 at
+  4). Its prerequisite line first went live with a wrong 10/7 split;
+  corrected and re-pushed.
+- MAT0022 Developmental Mathematics Combined (15 state colleges at 3,
+  4, 5 and 6 credits, each named; FSCJ 75 h for 5 cr).
+All three state that the credit is college-preparatory and does not
+count toward a degree, and cite s. 1008.02 and s. 1008.30(3)(a), F.S.
+for the four delivery forms and the exemption.
+
+REVIEW_QUEUE 153: the older MAT0018C / MAT0028C / MAT0022C guides
+(two carriers each) overstate their carrier counts and list 0 credits
+(item 106/152 decision). 0 requests waiting; no career-path requests.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
