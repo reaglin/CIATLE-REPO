@@ -25483,3 +25483,62 @@ five). The request queue is now empty; no career-path requests. Build `scratchpa
 - **`PHY3101`** (10 carriers, all 3 cr): ⚠ **UCF teaches it as *General Physics Using Calculus III* (thermodynamics,
   oscillations, modern physics)**, the same shape as UWF's `PHY3106` (batch 233), though here the gate (MAC 2313) matches
   the other carriers. UF also has `PHY3063` Enriched Modern Physics for its enriched track.
+
+---
+
+## Batch 260 — scheduled request check (ten guides), 2026-11-30
+
+Fourteen requests waiting, none held, no REVIEW_QUEUE item about any of them; the top ten taken in rank order (most are
+instrumentation and fluid-mechanics courses, the subjects of the planned Instrumentation+ and FluidMechanics+ books).
+**All ten written, validated clean, pushed and confirmed live**, none declined or held: `OCE2001L`, `ETM1352`,
+`ETM3311C`, `ETM3312`, `ETM1010`, `ETS1535`, `ETS1520`, `ETS2520C`, `ETI2151C`, `ETI1151`. Base data sent for nine of them
+(`ETM1352` has no public carrier) and for the twins `ETS2520`, `ETM1010C`, `ETS1535C`, `ETS1520C` (13 updated, 0 failed).
+Four requests still waiting (`ETS2530C`, `EET2215C`, `ETS1539C`, `ETI1152C`); no career-path requests. Build
+`scratchpad/b260_build.py` + `b260_build2.py`; base data `b260_base.py` (title override for `ETS2520`); lookups
+`b260_offer.py` (flat file with sector and status), `b260_title.py` (title search across the flat file), `b260_fetch.py`,
+`b260_links.py` (outside links), `b260_links_int.py` (every `/courses/` link in the drafts), `b260_live.py`, `b260_guide.py`;
+PDFs `b260_dl.py` + `b260_pdf.py` (literal and hex strings, `--shift` for fonts stored as code − 29).
+
+### Source register
+
+- ✅ **Daytona State smartcatalogiq** `daytonastate.smartcatalogiq.com/en/2025-2026/college-catalog/course-descriptions/<slug>/<level>/<id>/`
+  with slugs `etm-engineering-tech-mech`, `ets-engineering-tech-spec`, `eti-engineering-tech-indust` (ETM 1010, ETM 4331, ETI 1411).
+- ✅ **Palm Beach State smartcatalogiq** `palmbeachstate.smartcatalogiq.com/en/current/catalog/courses/ets-engineering/2000/ets2520c/`
+  (the older `.../Catalog/Courses/ETS-Engineering-Technology-Specialized/...` pattern 404s).
+- ✅ **Pasco-Hernando smartcatalogiq** `phsc.smartcatalogiq.com/en/2024-2025/catalog-and-student-handbook/courses/ets-engineering-technology-specialty/1000/ets-1535`
+  — a working PHSC route at last (`catalog.phsc.edu` and `phsc.edu/course-schedule/...` are dead).
+- ✅ **Indian River smartcatalogiq** `irsc.smartcatalogiq.com/en/2025-2026/catalog/courses/ets-engineering-technology/2000/ets-2520`.
+- ✅ **Seminole State** `seminolestate.edu/catalog/courses/<id>` for `etm3312`, `etm3331c`, `ets1535c` (a term's textbook shows when a
+  section is scheduled: Mott, *Applied Fluid Mechanics* 8e for ETM3331C).
+- ✅ **SPC 2024-25 catalogue PDF** `www.spcollege.edu/documents/2024-2025-college-catalog.pdf` reads with `b260_pdf.py` (OCE 2001L
+  description; OCE 2001 meets the Natural Sciences Core from Fall 2024). `catalog.spcollege.edu` does not resolve.
+- ⚠ **North Florida College 2026-27 PDF** (`scratchpad/b249/nfc_catalog.pdf`): ETS description paragraphs read, but their course
+  headers are not in the extracted text, so the ETS 1520 and ETS 1535 paragraphs were attributed by order and wording (they match
+  FSCJ's and PHSC's) and the guides say "carries, among its ETS course descriptions".
+- ✅ **Hillsborough** has moved to `hcfl.edu` (`hccfl.edu` redirects): Engineering Technology A.S. `www.hcfl.edu/node/182396` (lists ETS
+  1535 and "ETS 1520 Process Measurement Fundamentals"; **no ETI 2151C**). Its catalogue PDF `hcfl.edu/media/14324` downloads but
+  the course-description pages do not decode.
+- ✅ **CF** programme page `www.cf.edu/explore/programs/business/engineering-technology/` names ETI 1151 among the six courses for MSSC
+  CPT eligibility. ❌ `catalog.cf.edu` 403; the catalogue PDF `pr.cf.edu/files/college-catalog/Current-College-Catalog.pdf` uses a
+  shifted font encoding and holds no matching course entries.
+- ❌ **Eastern Florida** `catalog.easternflorida.edu/course-descriptions-information/ets/` empty body / 403; **FAMU** Acalog search
+  empty / TLS error; **South Florida State** catalogue 403.
+- ✅ Outside links read: MIT OCW 2.06 *Fluid Dynamics* (Spring 2013) and 2.14 *Feedback Control Systems* (Spring 2014); ISA CCST;
+  ASQ CCT; NIST metrology and Office of Weights and Measures; LibreTexts *Introduction to Oceanography* (Webb); NOAA National Ocean
+  Service education. ❌ OCW 2.008 and 2.810 URLs 404; `msscusa.org` 403.
+
+### Findings
+
+- **`ETM1010`/`ETM1010C`, `ETS1535`/`ETS1535C`, `ETS1520`/`ETS1520C`, `ETS2520`/`ETS2520C`: four more one-course-two-filings
+  pairs**, all 3 credits on both forms and disjoint carriers (19, 11, 4 and 2 public colleges). NWFSC's ETM1010C description is
+  Daytona's ETM1010 nearly word for word. ⚠ **EFSC records ETM1010C at 1 credit** (*Mechanical Measurement*).
+- ⚠ **The state's `ETS2520` title *Process Management Fundamentals* (IRSC) is out of date**: IRSC's 2025-26 catalogue says *Process
+  Measurement Fundamentals*, as PBSC does for ETS2520C. Course title corrected on the site. ETS1520 and ETS2520 share the statewide
+  title *Instrumentation Fundamentals*.
+- **`ETM3312`** (Seminole State only): its description is word for word the statewide description of `ETM2310C` (FAMU's Fluid
+  Mechanics I), at upper-division level; Seminole State also has `ETM3331C` (thermodynamics + fluids).
+- ⚠ **`ETM3311C`** (FAMU only) is active in SCNS but not in FAMU's current catalogue or programme lists; written as a limited-
+  information guide that says to ask whether it runs.
+- **`ETM1352`** has no public carrier (Florida National University only); written as a no-public-carrier guide pointing at
+  `ETI1420`/`ETI1420C`, `ETI1411`, `ETI2411` and `ETS1352C`.
+- **`ETI1151`** (CF) and **`ETI2151C`** (HC) share the statewide title *Introduction to Metrology*; neither description could be read.
