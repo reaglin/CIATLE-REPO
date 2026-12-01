@@ -27,9 +27,9 @@ continues around every one of them.
 | | Count |
 |---|---|
 | ⏳ **Awaiting a decision from Ron** | **93** |
-| Informational — recorded, no decision needed | 29 |
+| Informational — recorded, no decision needed | 30 |
 | ✅ Resolved | 31 |
-| **Total items** | **153** |
+| **Total items** | **154** |
 
 ---
 
@@ -131,7 +131,7 @@ continues around every one of them.
 | **133** | ℹ️ Power electronics under four numbers; UF prints a prerequisite that does not exist; UWF dropped `EEL4610` (batch 248) |
 | **143** | `STA3024` — one number, two subjects: Statistics II vs SAS programming (found 2026-11-23, batch 254) — **split candidate** |
 
-### Informational — no decision needed (29)
+### Informational — no decision needed (30)
 
 | # | Item |
 |---|---|
@@ -164,6 +164,7 @@ continues around every one of them.
 | 151 | ℹ️ Batch 263 findings (informational, found 2026-12-01) |
 | 152 | ℹ️ Batch 264 findings (informational, found 2026-12-01) |
 | 153 | ℹ️ Batch 265 findings (informational, found 2026-12-01) |
+| 154 | ℹ️ Batch 266 findings (informational, found 2026-12-01) |
 
 ### ✅ Resolved (31)
 
@@ -4167,6 +4168,25 @@ None blocks anything; points for Ron when convenient.
 - **Florida A&M University carries `MAT0018` and `MAT0028`**, the only university that does.
 - Rule 6A-10.0315 was amended 7/8/2025 (adds the Classic Learning Test); the cached Cornell text is the version
   before. The guides cite the statute (s. 1008.30(3)(a)) for the exemption and flrules.org for the rule.
+
+## 154. ℹ️ Batch 266 findings (informational, found 2026-12-01)
+
+None blocks anything; points for Ron when convenient.
+
+- ⚠ **`COP2840` is a `-SCNS`/`-<INST>` split candidate.** Statewide *Scripting for Browsers* (client and server
+  scripting); **Palm Beach State teaches it as *Server-Side Programming*** (PHP, ASP.NET, JSP, SQL, no browser
+  scripting), Gulf Coast covers both sides in JavaScript and VBScript, NWFSC frames it as e-commerce. Published as one
+  guide with a carrier table. St. Petersburg carries it at **2 credits** (others 3); its description could not be read.
+- ⚠ **`CGS2820` teaches different subjects** (rule 19, already in SOURCES): HTML/CSS at Pensacola State and SCF,
+  JavaScript/Ajax/ASP.NET at Daytona State (prereqs COP1000, CTS1851). **NWFSC's catalogue description reads like a
+  general (Visual Basic-style) programming course** ("window programs", labels, buttons, menus), probably stale text.
+  The older live `CGS2820C` guide is titled "HTML"; not reconciled with the new bare-id guide.
+- ⚠ **`COP2822` runs at two levels**: beginner HTML/CSS at Palm Beach State (open to art students) vs scripting with
+  CGS 2820C + COP 2510 prerequisites at SCF. The statewide record still describes an HTML course.
+- **`COP2830`**: eight titles across eight carriers (FSW calls it *Internet Programming HTML II*); Hillsborough's
+  programme page titles it *Scripting for the Web* where SCNS has *CGI Programming for the Web*.
+- **`MUT1242`**: Daytona State adds `MUT1242C` in its 2026–2027 catalogue; IRSC and Seminole State list no MUT1242.
+  Miami Dade's competencies give 1–2 credits.
 
 ## Resolved
 

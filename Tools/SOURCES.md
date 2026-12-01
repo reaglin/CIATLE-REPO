@@ -25774,3 +25774,44 @@ three (3 updated, 0 failed). 0 requests waiting at the end; no career-path reque
 - Carriers (flat file): **`MAT0018`** 13 (9 at 3 cr, 4 at 4; includes FAMU); **`MAT0028`** 17 (11 at 3, 6 at 4; includes FAMU);
   **`MAT0022`** 15 state colleges at 3 (SFSC), 4 (7), 5 (6) and 6 (NWFSC) credits. The `C`-suffixed ids have two carriers each
   (DSC/VC; BC/VC for `MAT0022C`), and their older guides overstate that (REVIEW_QUEUE 153).
+
+---
+
+## Batch 266 — scheduled request check (seven guides), 2026-12-01
+
+Seven requests waiting at the start, none held; `MUT1242`, `COP2830`, `COP2801` touched only informational items (19,
+MUT1111/1112 notes). **All seven written, validated clean, pushed and confirmed live**, none declined or held: `MUT1242`,
+`CGS1820`, `CGS2820`, `COP2830`, `COP2822`, `COP2840`, `COP2801`. Base data sent for all seven (7 updated, 0 failed).
+Four new requests arrived during the run (`EET1015`, `EET1021`, `EET1025`, `EGN3373`), left for the next run; no
+career-path requests. Build `scratchpad/b266_mut.py` and `b266_web.py` on `b262_common.py`; base data `b266_base.py`;
+`b266_related.py` (live-guide check). Research ran in three parallel agents (their shells were refused; WebFetch only).
+
+### Source register
+
+- ✅ **NWFSC** `catalog.nwfsc.edu/courses/<ID>` fetchable again (CGS2820, COP2840, MUT1242).
+- ✅ **Palm Beach State** COP folder is **`cop-computers`** (`.../courses/cop-computers/2000/cop2840`), not `cop-computer-programming`.
+- ✅ **PHSC** needs the `catalog-and-student-handbook` segment: `phsc.smartcatalogiq.com/en/2026-2027/catalog-and-student-handbook/
+  courses/cop-computer-programming/2000/cop-2801` (45 class hours); CGS at `.../cgs-computer-general-studies/1000/cgs-1820`.
+- ✅ **IRSC** COP slug is **`cop-computer-science`** (`.../cop-computer-science/2000/cop-2830`); **Daytona State** CGS/COP subject
+  pages are `cgs-computer-science` / `cop-computer-science`; **Pensacola State** `pensacolastate.smartcatalogiq.com/en/2025-2026/
+  catalog/courses/cgs-computer-general-studies/2000/cgs-2820`.
+- ✅ **SCF Banner** works for COP: `banner.scf.edu/ssbprod/bwckctlg.p_disp_course_detail?cat_term_in=202610&subj_code_in=COP&crse_numb_in=2822`
+  (no COP2801 there); an SCF instructor syllabus at `faculty.scf.edu/winters/SylCGS2820.htm` files the course as CGS2820C.
+- ✅ **SPC** `courses.spcollege.edu/description/COP-2801/expopup` (COP-2840 returns "N/A"); **Seminole State** `/catalog/courses/cop2830`.
+- ✅ **Miami Dade** `MUT1242 Sight Singing and Ear Training 2 Year.pdf`; **Daytona State** `MUT1242C` only in the 2026-2027 catalogue.
+- ✅ **BLS OOH web developers** (May 2025: $99,520 developers and designers, $92,650 developers; +5% 2025-35); MDN Learn web
+  development, JavaScript Guide, Server-side module; validator.w3.org; WCAG 2.2 and the WAI overview.
+- ⚠ **Inst code `SSCF` is Seminole State, `SFSC` South Florida State** — the first draft confused them on COP2830.
+- ❌ 403/404/DNS: CF, Santa Fe, Tallahassee State (`catalog.tsc.fl.edu`), Lake-Sumter (moved to CourseLeaf `lssc-public.courseleaf.com`,
+  403), Hillsborough, South Florida State, FSW, St. Johns River, Florida Gateway, Eastern Florida State; UWF refused; IRSC and
+  Seminole State have no MUT1242 page. SCNS `report_csv` (statewide records) returned 403 for CGS and MUT.
+
+### Findings
+
+- ⚠ **`COP2840` *Scripting for Browsers* is server-side at Palm Beach State** (PHP, ASP.NET, JSP, SQL); both sides at Gulf Coast
+  (JavaScript, VBScript); e-commerce at NWFSC; SPC 2 credits. A split candidate (REVIEW_QUEUE 154).
+- ⚠ **`CGS2820`** confirms rule 19 again; NWFSC's description reads as general programming (REVIEW_QUEUE 154).
+- ⚠ **`COP2822`** two levels: HTML/CSS (Palm Beach State) vs scripting after CGS 2820C + COP 2510 (SCF); statewide text is HTML.
+- **`COP2801`** is the one consistent web number: client-side JavaScript everywhere read (PHSC aims at CIW JavaScript Specialist).
+- **`MUT1242`** adds chromatic material at Miami Dade (secondary dominants, chromatic solfège, two-voice dictation) and C clefs and
+  diatonic sevenths at Palm Beach State; corequisite MUT1112 everywhere.

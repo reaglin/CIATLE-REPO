@@ -1,0 +1,24 @@
+Batch 266 live: aural skills II and six web courses
+
+Scheduled request check: seven requests waiting, none held. All seven
+written, validated clean, pushed and confirmed live; none declined or
+held. Base data sent for all seven (7 updated, 0 failed).
+
+- MUT1242 Sight Singing and Ear Training II (17 carriers, 1 cr; five
+  file it MUT1242L, Florida State both; Daytona State adds MUT1242C in
+  2026-27). Miami Dade's competencies reach secondary dominants.
+- CGS1820 Web Page Design (5 state colleges, 3 cr) and CGS2820
+  Introduction to Web Design (6, 3 cr): HTML/CSS at Pensacola State and
+  SCF, web programming with ASP.NET at Daytona State.
+- COP2830 Web Programming Languages (8, incl. UWF and Seminole State).
+- COP2822 Web Scripting (4): HTML/CSS at Palm Beach State, scripting
+  after CGS 2820C and COP 2510 at SCF.
+- COP2840 Internet Programming (statewide Scripting for Browsers; 5,
+  SPC at 2 cr): server-side PHP/ASP.NET/JSP at Palm Beach State.
+- COP2801 JavaScript (4, 3 cr, 45 h at Pasco-Hernando State).
+
+REVIEW_QUEUE 154 (informational): COP2840 split candidate, NWFSC's
+CGS2820 text, COP2822 levels. 4 requests still waiting (arrived during
+the run); no career-path requests.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

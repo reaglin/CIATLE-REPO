@@ -1772,6 +1772,7 @@ MVS4343,APP MUS PRIN CELLO,6,skipped,994,2026-09-04T01:12:11Z,,,Applied music: i
 NUR3065L,HEALTH ASSESSMENT,6,skipped,994,2026-09-04T01:12:11Z,,,No UWF equivalent; UWF publishes NUR3067 Health Assessment and Promotion instead (published batch 128). Batch 129.
 NUR4828C,PROFESSIONAL NURSING III,6,skipped,994,2026-09-04T01:12:11Z,,,UWF publishes lecture-only NUR4828; covered by NUR4828 (published batch 128). Batch 129.
 PGY2905C,INDEPENDENT STUDY,6,skipped,994,2026-08-31T00:09:01Z,,,Daytona State College project - skipped: shell course (internship/special topics/thesis etc.)
+COP2840,INTERNET PROGRAMMING,5,pushed,995,2026-12-01T14:14:49Z,2026-12-01T14:14:46Z,2026-12-01T14:14:51Z,(added by reconcile from orphan draft)
 ADV2000C,ADVERTISING,5,pushed,995,2026-09-04T01:12:12Z,2026-09-07T15:04:22Z,2026-09-07T15:04:35Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 AMH4575,THE CIVIL RIGHTS MOVEMENT,5,pushed,995,2026-09-04T01:12:12Z,2026-09-07T01:08:06Z,2026-09-07T01:08:16Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 AMS2010,CIVIL DISCOURSE AND THE AMERICAN POLITICAL ORDER,5,pushed,995,2026-09-04T01:12:12Z,2026-09-07T01:46:47Z,2026-09-07T01:46:57Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -1873,6 +1874,7 @@ PGY2930C,SELECTED TOPICS IN PHOTOGRAPHY,5,skipped,995,2026-08-31T00:09:01Z,,,Day
 THE2905,DIRECTED STUDY,5,skipped,995,2026-08-31T00:09:01Z,,,Daytona State College project - skipped: shell course (internship/special topics/thesis etc.)
 TPP2500C,MOVEMENT FOR THE ACTOR,5,skipped,995,2026-09-04T01:12:12Z,,,UWF publishes this number without a C suffix; both forms are studio-format and the suffix difference is a filing decision. The UWF form is live. Standing split-family rule.
 TPP3310C,DIRECTING I,5,skipped,995,2026-09-04T01:12:12Z,,,UWF publishes this number without a C suffix; both forms are studio-format and the suffix difference is a filing decision. The UWF form is live. Standing split-family rule.
+COP2801,JAVASCRIPT,4,pushed,996,2026-12-01T14:14:49Z,2026-12-01T14:14:46Z,2026-12-01T14:14:51Z,(added by reconcile from orphan draft)
 ACG3343,COST ACCOUNTING,4,pushed,996,2026-09-04T01:12:12Z,2026-09-07T21:58:07Z,2026-09-07T21:58:18Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 ACG4940,ACCOUNTING INTERNSHIP,4,pushed,996,2026-11-24T22:55:34Z,2026-11-24T22:54:31Z,2026-11-24T22:56:05Z,(added by reconcile from orphan draft)
 ADV3300,MEDIA PLANNING,4,pushed,996,2026-09-04T01:12:12Z,2026-09-07T21:58:07Z,2026-09-07T21:58:18Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -2855,9 +2857,11 @@ TPA4045C,COSTUME DESIGN I,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T21:38:44Z
 TPA4077C,SCENE PAINTING,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T21:38:44Z,2026-09-15T21:39:11Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 TTE3004C,TRANSPORTATION ENGINEERING,1,pushed,999,2026-09-04T01:12:12Z,2026-09-12T02:27:38Z,2026-09-12T02:27:51Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 COM4564C,SOCIAL MEDIA MANAGEMENT,1,skipped,999,2026-09-04T01:12:12Z,,,"No PUBLIC carrier: only carrier is Keiser (private), and the public-institution scope rule applies. Guide written at the bare number COM4564 (UWF), same statewide title and description."
-MAT0018,Developmental Mathematics I,,pushed,1000,2026-12-01T13:54:40Z,2026-12-01T13:54:39Z,2026-12-01T13:54:42Z,(added by reconcile from orphan draft)
-MAT0022,Developmental Mathematics Combined,,pushed,1000,2026-12-01T13:54:40Z,2026-12-01T13:54:39Z,2026-12-01T13:54:42Z,(added by reconcile from orphan draft)
-MAT0028,Developmental Mathematics II,,pushed,1000,2026-12-01T13:54:40Z,2026-12-01T13:54:39Z,2026-12-01T13:54:42Z,(added by reconcile from orphan draft)
+CGS1820,Web Page Design,,pushed,1000,2026-12-01T14:14:49Z,2026-12-01T14:14:46Z,2026-12-01T14:14:51Z,(added by reconcile from orphan draft)
+CGS2820,Introduction to Web Design,,pushed,1000,2026-12-01T14:14:49Z,2026-12-01T14:14:46Z,2026-12-01T14:14:51Z,(added by reconcile from orphan draft)
+COP2822,Web Scripting,,pushed,1000,2026-12-01T14:14:49Z,2026-12-01T14:14:46Z,2026-12-01T14:14:51Z,(added by reconcile from orphan draft)
+COP2830,Web Programming Languages,,pushed,1000,2026-12-01T14:14:49Z,2026-12-01T14:14:46Z,2026-12-01T14:14:51Z,(added by reconcile from orphan draft)
+MUT1242,Sight Singing and Ear Training II,,pushed,1000,2026-12-01T14:14:49Z,2026-12-01T14:09:09Z,2026-12-01T14:14:52Z,(added by reconcile from orphan draft)
 ACG2021,Principles of Financial Accounting,,pushed,1000,2026-10-01T21:24:02Z,2026-10-01T21:23:56Z,2026-10-01T21:24:10Z,(added by reconcile from orphan draft)
 ACG2061,Computers and Accounting,,pushed,1000,2026-11-24T22:55:33Z,2026-11-24T22:54:31Z,2026-11-24T22:56:06Z,(added by reconcile from orphan draft)
 ACG2071,Managerial Accounting,,pushed,1000,2026-11-22T16:43:31Z,2026-11-22T16:43:10Z,2026-11-22T16:43:39Z,(added by reconcile from orphan draft)
@@ -3093,6 +3097,9 @@ MAC2311,Calculus I,,pushed,1000,2026-09-17T20:10:56Z,2026-09-17T20:08:56Z,2026-0
 MAC2312,Calculus II,,pushed,1000,2026-09-17T20:10:56Z,2026-09-17T20:08:56Z,2026-09-17T20:11:10Z,(added by reconcile from orphan draft)
 MAC2313,Calculus III,,pushed,1000,2026-09-17T20:10:56Z,2026-09-17T20:08:56Z,2026-09-17T20:11:10Z,(added by reconcile from orphan draft)
 MAP2302,Differential Equations,,pushed,1000,2026-09-17T20:10:56Z,2026-09-17T20:08:56Z,2026-09-17T20:11:10Z,(added by reconcile from orphan draft)
+MAT0018,Developmental Mathematics I,,pushed,1000,2026-12-01T13:54:40Z,2026-12-01T13:54:39Z,2026-12-01T13:54:42Z,(added by reconcile from orphan draft)
+MAT0022,Developmental Mathematics Combined,,pushed,1000,2026-12-01T13:54:40Z,2026-12-01T13:54:39Z,2026-12-01T13:54:42Z,(added by reconcile from orphan draft)
+MAT0028,Developmental Mathematics II,,pushed,1000,2026-12-01T13:54:40Z,2026-12-01T13:54:39Z,2026-12-01T13:54:42Z,(added by reconcile from orphan draft)
 MAT1033,Intermediate Algebra,,pushed,1000,2026-12-01T13:45:41Z,2026-12-01T13:41:06Z,2026-12-01T13:45:46Z,(added by reconcile from orphan draft)
 MCB1000,Fundamentals of Microbiology,,pushed,1000,2026-09-04T16:12:57Z,2026-09-04T16:08:56Z,2026-09-04T16:13:00Z,(added by reconcile from orphan draft)
 MCB2010,Microbiology for Health Sciences,,pushed,1000,2026-09-04T16:12:57Z,2026-09-04T16:10:11Z,2026-09-04T16:13:00Z,(added by reconcile from orphan draft)
