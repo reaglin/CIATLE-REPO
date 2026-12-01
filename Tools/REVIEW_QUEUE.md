@@ -4080,6 +4080,24 @@ when convenient (none blocks anything):
 - `ACG4940`: USF's own pages disagree on the GPA requirement (2.75 vs 2.5); the guide gives both.
 - `CET1112` has no public carrier, so its draft has no `offering_notes` (the validator refuses an empty list).
 
+## 150. ℹ️ Batch 262 findings (informational, found 2026-12-01)
+
+None blocks anything; points for Ron when convenient.
+
+- ⚠ **Correction candidate on a live guide: `BSC1085L` says the 1085/1086 and 2085/2086 sequences "are
+  different" and "not interchangeable".** Under SCNS the first digit is not part of the equivalence, and
+  Rule 6A-14.0303 lists the core course as `BSC X085`. The new `BSC1085`/`BSC1086` guides say the numbers are
+  one course in the numbering system, and tell the student to get written confirmation where a programme's
+  sheet names `BSC2085` literally. The `BSC1085L` text should be softened to match (a republish).
+- `EML5086` (UWF, new from August 2026) was written as a limited-information guide because `catalog.uwf.edu`
+  refused connections all day. When it answers, read the entry in `eml.pdf` and update the guide (it assumes
+  `EML4083` is "Ballistics I").
+- `MUT1111`/`MUT1112`: the statewide record has Hillsborough at 4 credits, but Hillsborough's Music A.A.
+  pathway lists 3 credits plus a separate 1-credit `MUT1241L`/`MUT1242L`; Seminole State's own catalogue lists
+  `MUT1111` at 2 credits though SCNS does not list Seminole as a carrier. Both guides name the discrepancy.
+- `ART6932C` carries two different courses: FAU's repeatable 4-credit Special Topics (graphic design) and UF's
+  3-credit Critique Seminar, new in June 2026. Written as one variable-content guide.
+
 ## Resolved
 
 *(Nothing yet — items move here with the date and what was decided.)*

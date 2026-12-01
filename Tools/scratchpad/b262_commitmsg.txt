@@ -1,0 +1,27 @@
+Batch 262 live: chemistry, A&P, music theory, sculpture, ballistics
+
+Scheduled request check: eighteen requests waiting, none held. The top
+ten written, validated clean, pushed and confirmed live; none declined
+or held. Base data sent for all ten (10 updated, 0 failed).
+
+- CHM1045 / CHM1046 General Chemistry I and II (16 public carriers
+  each; 3 cr, 45 h; Chipola 4, Santa Fe's CHM1046 is General Chemistry
+  III at 4). Both name the CHM1045/CHM2045 families (item 107).
+- BSC1085 / BSC1086 Anatomy and Physiology I and II (CFK, PHSC, UWF;
+  3 cr, 45 h published by PHSC). UWF's labs are optional; the guides
+  say take them. Same course as BSC2085/2086 under SCNS.
+- MUT1111 / MUT1112 Music Theory I and II (26 and 25 carriers; 3 cr,
+  45 h; Hillsborough 4 in SCNS but 3 + lab in its pathway, UF 2) and
+  MUT1241 Sight Singing and Ear Training I (18 carriers, 1 cr, 30 h).
+- ART1704C Figurative Sculpture (Santa Fe; 3 cr, 90 h derived):
+  limited information, description unreadable.
+- ART6932C Special Topics (FAU 4 cr repeatable; UF Critique Seminar
+  3 cr, new 2026): variable-content guide.
+- EML5086 Ballistics II (UWF, new Aug 2026; 3 cr, 45 h derived):
+  limited information; catalog.uwf.edu refused connections all day.
+
+REVIEW_QUEUE 150: the live BSC1085L guide says 1085 and 2085 are not
+interchangeable, which SCNS contradicts. 23 requests still waiting;
+no career-path requests.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

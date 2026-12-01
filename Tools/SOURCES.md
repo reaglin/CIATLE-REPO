@@ -25592,3 +25592,49 @@ updated, 0 failed). Queue empty at the end; no career-path requests. Build `scra
   **SPC has no PHY1053L/1054L**: its programme sheets pair PHY 1053/1054 with PHY 1048L/1049L.
 - ⚠ **`PHY3101L`**: state record 1 credit at FAMU, Florida Poly and UNF, but Florida Poly's (earlier) catalogue entry says **2 credits**;
   the guide names the discrepancy.
+
+---
+
+## Batch 262 — scheduled request check (ten guides), 2026-12-01
+
+Eighteen requests waiting at the start, none held; `BSC1085`/`BSC1086` touch items 46–47 (the BSC/APK prefix
+divergence, informational) and `CHM1045`/`CHM1046` item 107 (two numbering families: both numbers named). **The top ten
+written, validated clean, pushed and confirmed live**, none declined or held: `ART1704C`, `ART6932C`, `EML5086`, `BSC1085`,
+`BSC1086`, `CHM1045`, `CHM1046`, `MUT1111`, `MUT1112`, `MUT1241`. Base data sent for all ten (10 updated, 0 failed). 23
+requests waiting at the end (more arrived during the run); no career-path requests. Build `scratchpad/b262_{chm,bsc,art,
+eml,mut}.py` on `b262_common.py`; base data `b262_base.py`; `b262_twins.py` (live-guide check), `b262_show.py` (a draft as text).
+Research ran in five parallel agents; WebFetch could reach some hosts the agents' shells could not, and vice versa.
+
+### Source register
+
+- ❌ **`catalog.uwf.edu` (and `catalog.ufl.edu`, same IP 12.175.6.47) refused connections all day** from curl and WebFetch.
+  ✅ The cached `scratchpad/uwf_bsc.pdf` (2026-09-15) still parses with `uwf_pdf.py` — run plain `python`, **not `python -I`**
+  (`-I` hides the user site-packages where `pypdf` lives).
+- ✅ **Palm Beach State** music slug is `mut-music` (`.../courses/mut-music/1000/mut1111`), and its ear training is `mut1241l`;
+  chemistry `chm-chemistry/1000/chm1045` (no hyphen in the id).
+- ✅ **IRSC** `irsc.smartcatalogiq.com/en/current/catalog/courses/mut-music/1000/mut-1111`; **NWFSC** `catalog.nwfsc.edu/courses/MUT1111`;
+  **Gulf Coast** `gulfcoast.edu/catalog/current/courses/<pfx>/index.html` (HTML; the `index.pdf` also works for `chm`), with
+  lecture hours; **Seminole State** `seminolestate.edu/catalog/courses/mut1111`; **USF** `cloud.usf.edu/academic-programs/details/prefix/MUT/code/1111`.
+- ✅ **Miami Dade competencies** for CHM1045 (`...General Chemistry and Qualitative Analysis.pdf`), CHM1046 (file named
+  `...General Chemistry and Quality Analysis.pdf`), MUT1111 `Theory 1.pdf`, MUT1112 `Theory 2.pdf`, MUT1241 `Sight Singing and Ear Training 1 Year.pdf`.
+- ✅ **PHSC smartcatalogiq 2026-2027** `.../courses/bsc-biological-sciences/1000/bsc-1085` (45 class hours); nursing A.S. `prog-desc/as/as-ngt`.
+- ✅ **Chipola** syllabus PDFs `chipola.edu/chm1045c/CHM-1045C.pdf`; **FIU** `catalog.fiu.edu/courses/<id>`; **FSU** academic maps and
+  programme guides `academic-guide.fsu.edu/program-guide/<name>` (common prerequisites); **FAU** course data via `coursedog.py find fau`.
+- ✅ **Rule 6A-14.0303 F.A.C.** on Cornell LII lists the GE core as `CHM X045`, `BSC X085`, etc., and counts a course whose immediate
+  prerequisite is a core option as completing the area.
+- ❌ Santa Fe course and search pages (202/403 to scripts); Broward, FGCU, Valencia, EFSC catalogues blocked; Hillsborough catalogue PDF
+  had no extractable text; CFK course descriptions not read (catalogue PDFs too large or compressed).
+
+### Findings
+
+- ⚠ **SCNS equivalence ignores the first digit**, so `BSC1085` = `BSC2085` and `CHM1045` = `CHM2045`; the GE rule writes `X085`/`X045`.
+  The live `BSC1085L` guide says the opposite (REVIEW_QUEUE 150).
+- ⚠ **UWF calls the A&P laboratories optional** ("Lab optional"; `BSC1086` description omits the urinary system); PHSC makes them corequisites.
+- ⚠ **Santa Fe records `CHM1046` as *General Chemistry III* at 4 credits** (it uses `CHM2045` first); Chipola's 4-credit `CHM1045`
+  is a `1045C`-style course with 2 lab hours a week, though its own course page says 3.
+- ⚠ **Music theory placement**: Palm Beach State drops students who fail its first-day theory test into `MUT1001`; Hillsborough's
+  4 credits in SCNS vs 3 + 1-credit lab in its pathway; UF 2 credits; Seminole 2 (not an SCNS carrier). Indian River's `MUT1241`
+  requires its own `MUT1221`/`MUT1222`. Daytona State uses `MUT1121C`/`MUT1122C`/`MUT1241C`.
+- `EML5086` Ballistics II (UWF) is new: approved 2026-03-18, effective 2026-08-17; the only other ballistics number is `EML4083`.
+- `ART1704C` (Santa Fe since 2018) sits beside Santa Fe's `ART1701C`; Santa Fe does not use `ART2701C`/`ART2702C`. `ART6932C`
+  is FAU Special Topics (4, repeatable) and UF Critique Seminar (3, new June 2026).

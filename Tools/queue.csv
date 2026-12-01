@@ -1690,8 +1690,6 @@ MVW4345,PRINCIPAL APPLIED SAXOPHONE,7,skipped,993,2026-09-04T01:12:11Z,,,Applied
 PCB4723C,ANIMAL PHYSIOLOGY,7,skipped,993,2026-09-04T01:12:11Z,,,"UWF publishes no C-suffix entry for this number. The UWF halves are published separately and both are live: the lecture and the L laboratory (batches 134-135). Standing split-family rule, Tools/CLAUDE.md."
 SLS2940,SERVICE LEARNING,7,skipped,993,2026-08-31T00:09:01Z,,,Daytona State College project - skipped: shell course (internship/special topics/thesis etc.)
 TPP3251C,ACTING THE SONG,7,skipped,993,2026-09-04T01:12:11Z,,,"No UWF equivalent at any suffix. UWF's musical theatre line runs TPP2167C, TPP2715L, TPP3252C, TPP3257L and TPP3250; it publishes no TPP3251. Genuine no-coverage, not a split family."
-PHY1053L,GENERAL PHYSICS I LAB,6,pushed,994,2026-12-01T02:23:05Z,2026-12-01T02:23:04Z,2026-12-01T02:23:09Z,(added by reconcile from orphan draft)
-PHY1054L,GENERAL PHYSICS II LAB,6,pushed,994,2026-12-01T02:23:05Z,2026-12-01T02:23:04Z,2026-12-01T02:23:09Z,(added by reconcile from orphan draft)
 ACG1001,PRINCIPLES OF ACCOUNTING,6,pushed,994,2026-10-01T21:18:37Z,2026-10-01T21:18:23Z,2026-10-01T21:19:06Z,(added by reconcile from orphan draft)
 ACG3111,FINANCIAL ACCOUNTING & REPORTING II,6,pushed,994,2026-09-04T01:12:11Z,2026-09-06T03:07:13Z,2026-09-06T03:07:51Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 AFR4211,U.S. DEFENSE POLICY & STRATEG. FORMULAT.,6,pushed,994,2026-09-04T01:12:11Z,2026-09-06T03:42:25Z,2026-09-06T03:42:52Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -1746,6 +1744,8 @@ MUT4311,ORCHESTRATION,6,pushed,994,2026-09-04T01:12:11Z,2026-09-06T21:53:49Z,202
 MVK4343,PRINCIPAL APPLIED ORGAN,6,pushed,994,2026-09-04T01:12:11Z,2026-09-04T18:53:41Z,2026-09-04T18:55:34Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 PHI3320,PHILOSOPHY OF MIND,6,pushed,994,2026-09-04T01:12:11Z,2026-09-06T21:53:49Z,2026-09-06T21:53:58Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 PHI3670,ETHICAL THEORY,6,pushed,994,2026-09-04T01:12:11Z,2026-09-06T22:25:29Z,2026-09-06T22:25:37Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
+PHY1053L,GENERAL PHYSICS I LAB,6,pushed,994,2026-12-01T02:23:05Z,2026-12-01T02:23:04Z,2026-12-01T02:23:09Z,(added by reconcile from orphan draft)
+PHY1054L,GENERAL PHYSICS II LAB,6,pushed,994,2026-12-01T02:23:05Z,2026-12-01T02:23:04Z,2026-12-01T02:23:09Z,(added by reconcile from orphan draft)
 PHY3424C,OPTICS,6,pushed,994,2026-09-04T01:12:11Z,2026-09-07T01:08:06Z,2026-09-07T01:08:15Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 POS3424,LEGISLATIVE PROCESS,6,pushed,994,2026-09-04T01:12:11Z,2026-09-06T22:25:29Z,2026-09-06T22:25:38Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 POT4204,AMERICAN POLITICAL THOUGHT,6,pushed,994,2026-09-04T01:12:11Z,2026-09-06T22:25:29Z,2026-09-06T22:25:38Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -2045,7 +2045,6 @@ SPN2949,COOPERATIVE EDUCATION,4,skipped,996,2026-08-31T00:09:01Z,,,Daytona State
 STS1931,SURGICAL TECHNOLOGY SPECIAL TOPICS SEMINAR,4,skipped,996,2026-08-31T00:09:01Z,,,Daytona State College project - skipped: shell course (internship/special topics/thesis etc.)
 THE2949,THEATRE INTERNSHIP,4,skipped,996,2026-08-31T00:09:01Z,,,Daytona State College project - skipped: shell course (internship/special topics/thesis etc.)
 OCB3108C,MARINE FIELD STUDIES,3,queued,997,2026-09-04T01:12:12Z,,,"HELD for Ron - batch 203. NO institution carries the C suffix, and this is CONFIRMED ABSENT from the SCNS flat file rather than merely unreachable - a stronger finding than COP3014C or INP3004C. The real ids both exist and are carried: OCB3108 (USF, 'Marine Field Studies', 4 cr) and OCB3108L (UNF 'Field Studies in Marine Science' and UWF 'Study Abroad in Florida - Marine Field Studies', both 3-4 cr). Subject is NOT in doubt - statewide title is 'Study Abroad in Florida - Marine Field Studies' - only the suffix. Note the L form runs 3-4 credits, not the usual 1: it is a full field/study-abroad course numbered L because it is all fieldwork, not a lab attached to a lecture. RESOLUTION: OCB3108L promoted to this row's priority (997) so the real course gets written here. See REVIEW_QUEUE item 28, which asks for one decision covering the whole C-nobody-carries class."
-PHY3101L,MODERN PHYSICS LABORATORY,3,pushed,997,2026-12-01T02:23:05Z,2026-12-01T02:23:04Z,2026-12-01T02:23:09Z,(added by reconcile from orphan draft)
 ACG4180,FINANCIAL STATEMENT ANALYSIS,3,pushed,997,2026-09-04T01:12:12Z,2026-09-08T20:29:23Z,2026-09-08T20:29:34Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 AFR4211L,PROFESSIONAL OFFICER COURSE LABORATORY,3,pushed,997,2026-09-04T01:12:12Z,2026-09-06T03:42:25Z,2026-09-06T03:42:53Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 AMH3540,AMERICAN MILITARY,3,pushed,997,2026-09-04T01:12:12Z,2026-09-09T00:54:21Z,2026-09-09T00:54:45Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -2223,6 +2222,7 @@ PCB4723L,COMPARATIVE PHYSIOLOGY LAB,3,pushed,997,2026-09-04T01:12:12Z,2026-09-04
 PET4765,THEORY AND PRACTICE OF COACHING,3,pushed,997,2026-09-04T01:12:12Z,2026-09-12T17:54:19Z,2026-09-12T17:54:31Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 PHC4320,ENVIRONMENTAL HEALTH SCIENCE,3,pushed,997,2026-09-04T01:12:12Z,2026-09-12T17:53:39Z,2026-09-12T17:54:32Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 PHI4300,THEORY OF KNOWLEDGE,3,pushed,997,2026-09-04T01:12:12Z,2026-09-12T17:53:39Z,2026-09-12T17:54:32Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
+PHY3101L,MODERN PHYSICS LABORATORY,3,pushed,997,2026-12-01T02:23:05Z,2026-12-01T02:23:04Z,2026-12-01T02:23:09Z,(added by reconcile from orphan draft)
 PHY3107,GENERAL PHYSICS II,3,pushed,997,2026-09-04T01:12:12Z,2026-09-12T17:53:39Z,2026-09-12T17:54:32Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 PHY4513,THERMAL AND STATISTICAL PHYSICS,3,pushed,997,2026-09-04T01:12:12Z,2026-09-12T17:53:39Z,2026-09-12T17:54:32Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 PLA3240,ALTERNATIVE DISPUTE RESOLUTION,3,pushed,997,2026-09-04T01:12:12Z,2026-09-12T17:54:04Z,2026-09-12T17:54:32Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -2847,8 +2847,16 @@ TPA4045C,COSTUME DESIGN I,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T21:38:44Z
 TPA4077C,SCENE PAINTING,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T21:38:44Z,2026-09-15T21:39:11Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 TTE3004C,TRANSPORTATION ENGINEERING,1,pushed,999,2026-09-04T01:12:12Z,2026-09-12T02:27:38Z,2026-09-12T02:27:51Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 COM4564C,SOCIAL MEDIA MANAGEMENT,1,skipped,999,2026-09-04T01:12:12Z,,,"No PUBLIC carrier: only carrier is Keiser (private), and the public-institution scope rule applies. Guide written at the bare number COM4564 (UWF), same statewide title and description."
-PHY1053,General Physics I,,pushed,1000,2026-12-01T02:23:05Z,2026-12-01T02:23:04Z,2026-12-01T02:23:09Z,(added by reconcile from orphan draft)
-PHY1054,General Physics II,,pushed,1000,2026-12-01T02:23:05Z,2026-12-01T02:23:04Z,2026-12-01T02:23:09Z,(added by reconcile from orphan draft)
+ART1704C,Figurative Sculpture,,pushed,1000,2026-12-01T12:54:47Z,2026-12-01T12:51:13Z,2026-12-01T12:55:10Z,(added by reconcile from orphan draft)
+ART6932C,Special Topics in Studio Art (Graduate),,pushed,1000,2026-12-01T12:54:47Z,2026-12-01T12:51:13Z,2026-12-01T12:55:10Z,(added by reconcile from orphan draft)
+BSC1085,Anatomy and Physiology I,,pushed,1000,2026-12-01T12:54:49Z,2026-12-01T12:49:56Z,2026-12-01T12:55:10Z,(added by reconcile from orphan draft)
+BSC1086,Anatomy and Physiology II,,pushed,1000,2026-12-01T12:54:49Z,2026-12-01T12:49:56Z,2026-12-01T12:55:10Z,(added by reconcile from orphan draft)
+CHM1045,General Chemistry I,,pushed,1000,2026-12-01T12:54:50Z,2026-12-01T12:46:11Z,2026-12-01T12:55:10Z,(added by reconcile from orphan draft)
+CHM1046,General Chemistry II,,pushed,1000,2026-12-01T12:54:50Z,2026-12-01T12:46:11Z,2026-12-01T12:55:10Z,(added by reconcile from orphan draft)
+EML5086,Ballistics II,,pushed,1000,2026-12-01T12:54:54Z,2026-12-01T12:51:02Z,2026-12-01T12:55:11Z,(added by reconcile from orphan draft)
+MUT1111,Music Theory I,,pushed,1000,2026-12-01T12:55:00Z,2026-12-01T12:54:35Z,2026-12-01T12:55:11Z,(added by reconcile from orphan draft)
+MUT1112,Music Theory II,,pushed,1000,2026-12-01T12:55:00Z,2026-12-01T12:54:35Z,2026-12-01T12:55:11Z,(added by reconcile from orphan draft)
+MUT1241,Sight Singing and Ear Training I,,pushed,1000,2026-12-01T12:55:00Z,2026-12-01T12:54:35Z,2026-12-01T12:55:11Z,(added by reconcile from orphan draft)
 ACG2021,Principles of Financial Accounting,,pushed,1000,2026-10-01T21:24:02Z,2026-10-01T21:23:56Z,2026-10-01T21:24:10Z,(added by reconcile from orphan draft)
 ACG2061,Computers and Accounting,,pushed,1000,2026-11-24T22:55:33Z,2026-11-24T22:54:31Z,2026-11-24T22:56:06Z,(added by reconcile from orphan draft)
 ACG2071,Managerial Accounting,,pushed,1000,2026-11-22T16:43:31Z,2026-11-22T16:43:10Z,2026-11-22T16:43:39Z,(added by reconcile from orphan draft)
@@ -3102,6 +3110,8 @@ PHT1128,Kinesiology for the PTA,,pushed,1000,2026-09-03T03:22:31Z,2026-09-03T03:
 PHT1251,Patient Care Skills,,pushed,1000,2026-09-03T03:22:31Z,2026-09-03T03:18:19Z,2026-09-03T03:24:56Z,(added by reconcile from orphan draft)
 PHT2220,Therapeutic Exercise I,,pushed,1000,2026-09-03T03:22:31Z,2026-09-03T03:22:22Z,2026-09-03T03:24:56Z,(added by reconcile from orphan draft)
 PHT2221,Therapeutic Exercise II,,pushed,1000,2026-09-03T03:22:31Z,2026-09-03T03:22:22Z,2026-09-03T03:24:56Z,(added by reconcile from orphan draft)
+PHY1053,General Physics I,,pushed,1000,2026-12-01T02:23:05Z,2026-12-01T02:23:04Z,2026-12-01T02:23:09Z,(added by reconcile from orphan draft)
+PHY1054,General Physics II,,pushed,1000,2026-12-01T02:23:05Z,2026-12-01T02:23:04Z,2026-12-01T02:23:09Z,(added by reconcile from orphan draft)
 PHY2048,General Physics with Calculus I,,pushed,1000,2026-09-17T20:11:00Z,2026-09-17T20:10:32Z,2026-09-17T20:11:10Z,(added by reconcile from orphan draft)
 PHY2049,General Physics with Calculus II,,pushed,1000,2026-09-17T20:11:00Z,2026-09-17T20:10:32Z,2026-09-17T20:11:10Z,(added by reconcile from orphan draft)
 PHY3101,Modern Physics (Elements of Modern Physics),,pushed,1000,2026-11-29T16:18:51Z,2026-11-29T16:18:33Z,2026-11-29T16:19:08Z,(added by reconcile from orphan draft)
