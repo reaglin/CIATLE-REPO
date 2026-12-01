@@ -1,0 +1,20 @@
+Batch 267 live: DC and AC circuits, electrical systems
+
+Scheduled request check: four requests waiting (all for the Circuits+
+PlusBook), none held. All four written, validated clean, pushed and
+confirmed live; none declined or held. Base data sent for all four
+(4 updated, 0 failed).
+
+- EET1015 DC Circuits and EET1025 AC Circuits: College of Central
+  Florida only (3 cr, Electronics Specialization A.S., fall), bare
+  filings of the Basic Electricity DC/AC records ten colleges carry
+  as EET1015C/EET1025C.
+- EET1021 AC Circuits: no public carrier (CBT Technology Institute);
+  points to EET1025C, EET1025 and Daytona State's EET1021C.
+- EGN3373 Electrical Systems I: USF's first EE circuits course and
+  UCF's Principles of Electrical Engineering for mechanical, aerospace
+  and industrial majors (3 cr, lecture).
+
+0 requests still waiting; no career-path requests.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

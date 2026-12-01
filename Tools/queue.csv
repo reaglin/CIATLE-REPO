@@ -1772,7 +1772,6 @@ MVS4343,APP MUS PRIN CELLO,6,skipped,994,2026-09-04T01:12:11Z,,,Applied music: i
 NUR3065L,HEALTH ASSESSMENT,6,skipped,994,2026-09-04T01:12:11Z,,,No UWF equivalent; UWF publishes NUR3067 Health Assessment and Promotion instead (published batch 128). Batch 129.
 NUR4828C,PROFESSIONAL NURSING III,6,skipped,994,2026-09-04T01:12:11Z,,,UWF publishes lecture-only NUR4828; covered by NUR4828 (published batch 128). Batch 129.
 PGY2905C,INDEPENDENT STUDY,6,skipped,994,2026-08-31T00:09:01Z,,,Daytona State College project - skipped: shell course (internship/special topics/thesis etc.)
-COP2840,INTERNET PROGRAMMING,5,pushed,995,2026-12-01T14:14:49Z,2026-12-01T14:14:46Z,2026-12-01T14:14:51Z,(added by reconcile from orphan draft)
 ADV2000C,ADVERTISING,5,pushed,995,2026-09-04T01:12:12Z,2026-09-07T15:04:22Z,2026-09-07T15:04:35Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 AMH4575,THE CIVIL RIGHTS MOVEMENT,5,pushed,995,2026-09-04T01:12:12Z,2026-09-07T01:08:06Z,2026-09-07T01:08:16Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 AMS2010,CIVIL DISCOURSE AND THE AMERICAN POLITICAL ORDER,5,pushed,995,2026-09-04T01:12:12Z,2026-09-07T01:46:47Z,2026-09-07T01:46:57Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -1796,6 +1795,7 @@ CHM4455,POLYMER CHEMISTRY,5,pushed,995,2026-09-04T01:12:12Z,2026-09-07T11:52:46Z
 CLP4302,INTRODUCTION TO CLINICAL PSYCHOLOGY,5,pushed,995,2026-09-04T01:12:12Z,2026-09-07T02:21:29Z,2026-09-07T02:21:40Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 CLP4390,FORENSIC PSYCHOLOGY,5,pushed,995,2026-09-04T01:12:12Z,2026-09-07T02:21:29Z,2026-09-07T02:21:40Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 COM3465,CONFLICT RESOLUTION,5,pushed,995,2026-09-04T01:12:12Z,2026-09-07T02:21:29Z,2026-09-07T02:21:40Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
+COP2840,INTERNET PROGRAMMING,5,pushed,995,2026-12-01T14:14:49Z,2026-12-01T14:14:46Z,2026-12-01T14:14:51Z,(added by reconcile from orphan draft)
 COP3703,INTRODUCTION TO DATABASES,5,pushed,995,2026-12-01T13:45:41Z,2026-12-01T13:45:40Z,2026-12-01T13:45:44Z,(added by reconcile from orphan draft)
 COP3813C,INTERNET PROGRAMMING,5,pushed,995,2026-09-04T01:12:12Z,2026-09-07T15:04:22Z,2026-09-07T15:04:35Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 COP4710,DATABASE SYSTEMS,5,pushed,995,2026-09-04T01:12:12Z,2026-09-07T11:52:46Z,2026-09-07T11:53:20Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -1874,7 +1874,6 @@ PGY2930C,SELECTED TOPICS IN PHOTOGRAPHY,5,skipped,995,2026-08-31T00:09:01Z,,,Day
 THE2905,DIRECTED STUDY,5,skipped,995,2026-08-31T00:09:01Z,,,Daytona State College project - skipped: shell course (internship/special topics/thesis etc.)
 TPP2500C,MOVEMENT FOR THE ACTOR,5,skipped,995,2026-09-04T01:12:12Z,,,UWF publishes this number without a C suffix; both forms are studio-format and the suffix difference is a filing decision. The UWF form is live. Standing split-family rule.
 TPP3310C,DIRECTING I,5,skipped,995,2026-09-04T01:12:12Z,,,UWF publishes this number without a C suffix; both forms are studio-format and the suffix difference is a filing decision. The UWF form is live. Standing split-family rule.
-COP2801,JAVASCRIPT,4,pushed,996,2026-12-01T14:14:49Z,2026-12-01T14:14:46Z,2026-12-01T14:14:51Z,(added by reconcile from orphan draft)
 ACG3343,COST ACCOUNTING,4,pushed,996,2026-09-04T01:12:12Z,2026-09-07T21:58:07Z,2026-09-07T21:58:18Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 ACG4940,ACCOUNTING INTERNSHIP,4,pushed,996,2026-11-24T22:55:34Z,2026-11-24T22:54:31Z,2026-11-24T22:56:05Z,(added by reconcile from orphan draft)
 ADV3300,MEDIA PLANNING,4,pushed,996,2026-09-04T01:12:12Z,2026-09-07T21:58:07Z,2026-09-07T21:58:18Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -1912,6 +1911,7 @@ CJC4010,CORRECTIONS,4,pushed,996,2026-09-04T01:12:12Z,2026-09-07T22:19:40Z,2026-
 CJJ4010,JUVENILE JUSTICE,4,pushed,996,2026-09-04T01:12:12Z,2026-09-08T12:17:56Z,2026-09-08T12:18:04Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 COM3003,HUMAN COMMUNICATION,4,pushed,996,2026-09-04T01:12:12Z,2026-09-07T23:25:52Z,2026-09-07T23:26:05Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 COM3014,GENDER & COMMUNICATION,4,pushed,996,2026-09-04T01:12:12Z,2026-09-07T23:56:15Z,2026-09-07T23:56:27Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
+COP2801,JAVASCRIPT,4,pushed,996,2026-12-01T14:14:49Z,2026-12-01T14:14:46Z,2026-12-01T14:14:51Z,(added by reconcile from orphan draft)
 COT4420,THEORY OF COMPUTATION,4,pushed,996,2026-05-05T22:11:59Z,2026-05-05T23:41:06Z,2026-05-05T22:12:21Z,(added by reconcile from orphan draft)
 COT6405,ANALYSIS OF ALGORITHMS,4,pushed,996,2026-05-05T22:12:03Z,2026-05-06T00:02:00Z,2026-05-05T22:12:22Z,(added by reconcile from orphan draft)
 CPO3055,DICTATORSHIPS,4,pushed,996,2026-09-04T01:12:12Z,2026-09-04T20:14:52Z,2026-09-04T20:15:02Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -2857,11 +2857,10 @@ TPA4045C,COSTUME DESIGN I,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T21:38:44Z
 TPA4077C,SCENE PAINTING,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T21:38:44Z,2026-09-15T21:39:11Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 TTE3004C,TRANSPORTATION ENGINEERING,1,pushed,999,2026-09-04T01:12:12Z,2026-09-12T02:27:38Z,2026-09-12T02:27:51Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 COM4564C,SOCIAL MEDIA MANAGEMENT,1,skipped,999,2026-09-04T01:12:12Z,,,"No PUBLIC carrier: only carrier is Keiser (private), and the public-institution scope rule applies. Guide written at the bare number COM4564 (UWF), same statewide title and description."
-CGS1820,Web Page Design,,pushed,1000,2026-12-01T14:14:49Z,2026-12-01T14:14:46Z,2026-12-01T14:14:51Z,(added by reconcile from orphan draft)
-CGS2820,Introduction to Web Design,,pushed,1000,2026-12-01T14:14:49Z,2026-12-01T14:14:46Z,2026-12-01T14:14:51Z,(added by reconcile from orphan draft)
-COP2822,Web Scripting,,pushed,1000,2026-12-01T14:14:49Z,2026-12-01T14:14:46Z,2026-12-01T14:14:51Z,(added by reconcile from orphan draft)
-COP2830,Web Programming Languages,,pushed,1000,2026-12-01T14:14:49Z,2026-12-01T14:14:46Z,2026-12-01T14:14:51Z,(added by reconcile from orphan draft)
-MUT1242,Sight Singing and Ear Training II,,pushed,1000,2026-12-01T14:14:49Z,2026-12-01T14:09:09Z,2026-12-01T14:14:52Z,(added by reconcile from orphan draft)
+EET1015,DC Circuits,,pushed,1000,2026-12-01T14:23:15Z,2026-12-01T14:22:48Z,2026-12-01T14:23:20Z,(added by reconcile from orphan draft)
+EET1021,AC Circuits,,pushed,1000,2026-12-01T14:23:15Z,2026-12-01T14:22:48Z,2026-12-01T14:23:20Z,(added by reconcile from orphan draft)
+EET1025,AC Circuits,,pushed,1000,2026-12-01T14:23:15Z,2026-12-01T14:22:48Z,2026-12-01T14:23:20Z,(added by reconcile from orphan draft)
+EGN3373,Electrical Systems I (Principles of Electrical Engineering),,pushed,1000,2026-12-01T14:23:15Z,2026-12-01T14:22:48Z,2026-12-01T14:23:20Z,(added by reconcile from orphan draft)
 ACG2021,Principles of Financial Accounting,,pushed,1000,2026-10-01T21:24:02Z,2026-10-01T21:23:56Z,2026-10-01T21:24:10Z,(added by reconcile from orphan draft)
 ACG2061,Computers and Accounting,,pushed,1000,2026-11-24T22:55:33Z,2026-11-24T22:54:31Z,2026-11-24T22:56:06Z,(added by reconcile from orphan draft)
 ACG2071,Managerial Accounting,,pushed,1000,2026-11-22T16:43:31Z,2026-11-22T16:43:10Z,2026-11-22T16:43:39Z,(added by reconcile from orphan draft)
@@ -2938,6 +2937,8 @@ CET4668,Practice of Information Security (retired — see CET4663),,pushed,1000,
 CET4772,Cloud Computing Operations and Security,,pushed,1000,2026-10-02T17:30:29Z,2026-10-02T17:30:19Z,2026-10-02T17:30:46Z,(added by reconcile from orphan draft)
 CGN4980,Civil Engineering Seminar,,pushed,1000,2026-11-23T18:55:08Z,2026-11-23T18:54:43Z,2026-11-23T18:55:27Z,(added by reconcile from orphan draft)
 CGS1540,Database Fundamentals (Database Management),,pushed,1000,2026-12-01T13:45:41Z,2026-12-01T13:45:40Z,2026-12-01T13:45:45Z,(added by reconcile from orphan draft)
+CGS1820,Web Page Design,,pushed,1000,2026-12-01T14:14:49Z,2026-12-01T14:14:46Z,2026-12-01T14:14:51Z,(added by reconcile from orphan draft)
+CGS2820,Introduction to Web Design,,pushed,1000,2026-12-01T14:14:49Z,2026-12-01T14:14:46Z,2026-12-01T14:14:51Z,(added by reconcile from orphan draft)
 CGS4955,Study Abroad (Computer General Studies),,pushed,1000,2026-11-24T22:55:37Z,2026-11-24T22:49:10Z,2026-11-24T22:56:07Z,(added by reconcile from orphan draft)
 CHM1020,CHM1020 General Chemistry for Liberal Studies I - Curriculum Guide,,pushed,1000,2026-09-12T16:52:52Z,2026-09-12T16:51:21Z,2026-09-12T16:52:55Z,(added by reconcile from orphan draft)
 CHM1024,CHM1024 Chemistry Study Skills - Curriculum Guide,,pushed,1000,2026-09-12T16:52:52Z,2026-09-12T16:51:21Z,2026-09-12T16:52:55Z,(added by reconcile from orphan draft)
@@ -2963,6 +2964,8 @@ COP1009,Beauty and Joy of Computing,,pushed,1000,2026-11-02T18:57:30Z,2026-11-02
 COP2034,Introduction to Programming Using Python,,pushed,1000,2026-12-01T13:25:04Z,2026-12-01T13:22:19Z,2026-12-01T13:25:08Z,(added by reconcile from orphan draft)
 COP2047,Python Programming,,pushed,1000,2026-12-01T13:25:04Z,2026-12-01T13:22:19Z,2026-12-01T13:25:09Z,(added by reconcile from orphan draft)
 COP2535,Data Structures,,pushed,1000,2026-12-01T13:25:04Z,2026-12-01T13:23:50Z,2026-12-01T13:25:09Z,(added by reconcile from orphan draft)
+COP2822,Web Scripting,,pushed,1000,2026-12-01T14:14:49Z,2026-12-01T14:14:46Z,2026-12-01T14:14:51Z,(added by reconcile from orphan draft)
+COP2830,Web Programming Languages,,pushed,1000,2026-12-01T14:14:49Z,2026-12-01T14:14:46Z,2026-12-01T14:14:51Z,(added by reconcile from orphan draft)
 COP3375,Data Structures and Algorithms with Python / Advanced Programming Concepts,,pushed,1000,2026-12-01T13:45:41Z,2026-12-01T13:39:18Z,2026-12-01T13:45:45Z,(added by reconcile from orphan draft)
 COP3530,Data Structures,,pushed,1000,2026-11-02T18:49:28Z,2026-11-02T18:49:23Z,2026-11-02T19:07:36Z,(added by reconcile from orphan draft)
 COP4530,Data Structures,,pushed,1000,2026-12-01T13:45:41Z,2026-12-01T13:39:18Z,2026-12-01T13:45:45Z,(added by reconcile from orphan draft)
@@ -3116,6 +3119,7 @@ MLS4704,Clinical Management Portfolio Professional Track,,pushed,1000,2026-09-04
 MUT1111,Music Theory I,,pushed,1000,2026-12-01T12:55:00Z,2026-12-01T12:54:35Z,2026-12-01T12:55:11Z,(added by reconcile from orphan draft)
 MUT1112,Music Theory II,,pushed,1000,2026-12-01T12:55:00Z,2026-12-01T12:54:35Z,2026-12-01T12:55:11Z,(added by reconcile from orphan draft)
 MUT1241,Sight Singing and Ear Training I,,pushed,1000,2026-12-01T12:55:00Z,2026-12-01T12:54:35Z,2026-12-01T12:55:11Z,(added by reconcile from orphan draft)
+MUT1242,Sight Singing and Ear Training II,,pushed,1000,2026-12-01T14:14:49Z,2026-12-01T14:09:09Z,2026-12-01T14:14:52Z,(added by reconcile from orphan draft)
 MVK4641,Piano Pedagogy,,pushed,1000,2026-09-04T18:55:31Z,2026-09-04T18:55:15Z,2026-09-04T18:55:36Z,(added by reconcile from orphan draft)
 NUR3026,Person Centered Care I,,pushed,1000,2026-09-04T14:15:14Z,2026-09-04T14:14:00Z,2026-09-04T14:15:18Z,(added by reconcile from orphan draft)
 NUR4257L,Person Centered Care IV Lab,,pushed,1000,2026-09-04T14:15:14Z,2026-09-04T14:14:00Z,2026-09-04T14:15:18Z,(added by reconcile from orphan draft)

@@ -25815,3 +25815,38 @@ career-path requests. Build `scratchpad/b266_mut.py` and `b266_web.py` on `b262_
 - **`COP2801`** is the one consistent web number: client-side JavaScript everywhere read (PHSC aims at CIW JavaScript Specialist).
 - **`MUT1242`** adds chromatic material at Miami Dade (secondary dominants, chromatic solfège, two-voice dictation) and C clefs and
   diatonic sevenths at Palm Beach State; corequisite MUT1112 everywhere.
+
+---
+
+## Batch 267 — scheduled request check (four guides, Circuits+), 2026-12-01
+
+Four requests waiting at the start (all for the Circuits+ PlusBook), none held; `EET1025` touched only item 3 (the live
+`EET1025C` hours, informational). **All four written, validated clean, pushed and confirmed live**, none declined or held:
+`EET1015`, `EET1025`, `EET1021`, `EGN3373`. Base data sent for all four (4 updated, 0 failed; `EET1021` title only,
+`replaceOfferings: false`). 0 requests waiting at the end; no career-path requests. Build `scratchpad/b267_build.py` on
+`b262_common.py`; base data `b267_base.py`; `b267_look.py` (every flat-file row, private included), `b267_ucf.py` (UCF Kuali
+by code), `b267_grep.py` (fetch and grep pages, used for every outside link), `b267_live.py` (live-guide check).
+
+### Source register
+
+- ✅ **College of Central Florida 2025-26 catalogue PDF** read with pypdf (`pr.cf.edu/files/college-catalog/CF-2025-2026-College-
+  Catalog.pdf`: p.247 EET1015/EET1025, p.248 EET1084, pp.132-133 Electronics Specialization A.S. 2385, p.91 course fees).
+  ⚠ The `CF-2026-2027-College-Catalog.pdf` name returns an HTML page. ✅ `www.cf.edu/explore/programs/business/engineering-technology/`.
+- ✅ **UCF Kuali** still works (2026-2027 undergraduate `688b8960ddeb091644d2b1ca`): EGN3373 0 lab hours, Fall/Spring; EEL3004C
+  2 lab hours, restricted to EE/CpE/PSE. ✅ UCF degree pages for BSME, BSAE, BSIE list EGN3373.
+- ✅ **USF** `cloud.usf.edu/academic-programs/details/prefix/EGN/code/3373` and `/3374`.
+- ✅ Outside links read: MIT OCW 6.002 (Spring 2007), LibreTexts Fiore DC and AC texts, All About Circuits DC and AC volumes,
+  Georgia Tech catalogue search `ECE 3710` (2 credits, non-ECE majors), FLVC Common Prerequisites Manual page.
+- ⚠ `scratchpad/inst_map.json` keys are **unpadded** (`'69'`), while flat-file `institution` is zero-padded (`'0000069'`).
+
+### Findings
+
+- **`EET1015`/`EET1025`** are College of Central Florida's bare filings of the statewide *Basic Electricity-DC/AC* records that
+  ten colleges each carry as `EET1015C`/`EET1025C` (Miami Dade and South Florida State at 4 credits on both; Eastern Florida State
+  at 4 on `EET1025C`; the rest 3). Both records are marked common prerequisites; CF lists both courses as fall-term and
+  *Occupational*, prerequisite chain EET1084 → EET1015 → EET1025/EET1140; it charges course fees but publishes no hours.
+- **`EET1021`** (statewide *Introduction to AC Circuits*, 4 cr) has **no public carrier** (CBT Technology Institute only). Written
+  as a no-public-carrier guide pointing at `EET1025C`, `EET1025` and Daytona State's `EET1021C`, a different course.
+- **`EGN3373`** is one number in two curricula: USF's EE majors' first circuits course (EGN3373 → EGN3374 → EEL3100; adds logic and
+  control concepts) and UCF's one electrical course for mechanical, aerospace and industrial engineers (adds transformers and
+  machines), while UCF's EE majors take `EEL3004C`. Florida College (private) also files an electronics-and-programming course on it.
