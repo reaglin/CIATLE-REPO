@@ -1,0 +1,27 @@
+Batch 264 live: Python data structures, SQL, databases, algebra
+
+Scheduled request check: thirteen requests waiting, none held. The
+top ten written, validated clean (one expected warning), pushed and
+confirmed live; none declined or held. Base data sent for all ten
+(10 updated, 0 failed).
+
+- COP3375 (CF, USF): two courses under one number. CF teaches
+  object-oriented Python (the statewide title), USF data structures in
+  Python; one guide covers both, each labelled.
+- COP3410C (FAU; Florida Poly recorded but not found) and COP3415
+  (USF in Python, Florida Poly in C++), 3 cr, 45 h.
+- COP4530 (FSU C++ Generic Programming II; USF majors only), 3 cr.
+- CTS2433 / CTS2445 SQL programming: split by platform and level
+  (Oracle, SQL Server, Access); Miami Dade 4 cr. Florida Gateway
+  drops CTS 2445 from spring 2027.
+- COP3703 (B.A.S. Database Design and Architecture; UNF and FAMU
+  Introduction to Databases) and CGS1540 (Access at IRSC, SJR and
+  Hillsborough, 1 cr there; SQL at FIU and USF).
+- MAC1105 (37 carriers, all 3 cr, 45 h) and MAT1033 (21 at 3 cr,
+  10 at 4; elective credit only) on the bare ids.
+
+REVIEW_QUEUE 152: the older MAC1105C / MAT1033C guides carry errors
+the new ones avoid (item 106 decision). 3 requests still waiting; no
+career-path requests.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

@@ -27,9 +27,9 @@ continues around every one of them.
 | | Count |
 |---|---|
 | ⏳ **Awaiting a decision from Ron** | **93** |
-| Informational — recorded, no decision needed | 25 |
+| Informational — recorded, no decision needed | 28 |
 | ✅ Resolved | 31 |
-| **Total items** | **149** |
+| **Total items** | **152** |
 
 ---
 
@@ -131,7 +131,7 @@ continues around every one of them.
 | **133** | ℹ️ Power electronics under four numbers; UF prints a prerequisite that does not exist; UWF dropped `EEL4610` (batch 248) |
 | **143** | `STA3024` — one number, two subjects: Statistics II vs SAS programming (found 2026-11-23, batch 254) — **split candidate** |
 
-### Informational — no decision needed (25)
+### Informational — no decision needed (28)
 
 | # | Item |
 |---|---|
@@ -160,6 +160,9 @@ continues around every one of them.
 | 138 | ℹ️ Batch 251 findings: a lower-division intermediate accounting course; the two-term financial accounting route; FSU's bulletin moved; athletic training numbers (informational, batch 251) |
 | 142 | ℹ️ Batch 252 findings (informational) |
 | 148 | ℹ️ Batch 255 findings (informational) |
+| 150 | ℹ️ Batch 262 findings (informational, found 2026-12-01) |
+| 151 | ℹ️ Batch 263 findings (informational, found 2026-12-01) |
+| 152 | ℹ️ Batch 264 findings (informational, found 2026-12-01) |
 
 ### ✅ Resolved (31)
 
@@ -4116,6 +4119,35 @@ None blocks anything; points for Ron when convenient.
 - `COP2034`: the statewide record lists MAC 2311 as its prerequisite while its own description asks only for
   high-school algebra; no carrier page read names calculus. The guide flags it.
 - `STA3032`: FSU's flat-file credit is a 3–5 range; its programme guide lists 3 (offering credits left null).
+
+## 152. ℹ️ Batch 264 findings (informational, found 2026-12-01)
+
+None blocks anything; points for Ron when convenient.
+
+- ⚠ **Item 106 moves: `MAC1105` and `MAT1033` (the bare ids 37 and 31 public institutions carry) now have
+  guides**, written on request. The older guides on `MAC1105C` and `MAT1033C` stay live, so the subject now has a
+  guide at both ids. Those two older guides carry errors the new ones avoid: "offered at 55 / 42 Florida public
+  institutions", "the C suffix denotes … co-requisite support; 3–4 credits", "some institutions also offer
+  `MAC1105L`", and the 2014 date for SB 1720. **Decision for Ron:** retire or redirect the `C`-id guides to the bare
+  ids (option A of item 106), or republish them corrected.
+- **`COP3375` carries two subjects** (the `-SCNS`/`-<INST>` shape): the statewide title *Python Programming Concepts
+  II* matches College of Central Florida's *Advanced Programming Concepts* (object-oriented Python, B.A.S. elective);
+  USF teaches *Data Structures and Algorithms w/ Python* and uses it as the prerequisite of `COP3415`. Published as
+  one guide covering both, each labelled. A three-page split is possible if Ron wants it.
+- **`COP3415` is taught in C++ at Florida Poly** (Drozdek, Spring 2026 syllabus) though the statewide description
+  says Python; USF teaches it in Python. The statewide prerequisite `COP3361` has no carrier.
+- **`COP3410C`**: no evidence Florida Poly teaches it (not in its catalogue search or its Spring 2026 syllabi); FAU
+  does. FAU lists it with 3 hours a week and no lab (validator warning on 45 contact hours is expected). FIU's bare
+  `COP3410` is a different course (*Computational Thinking*).
+- **`CTS2433` and `CTS2445` are platform-split**: Miami Dade's `CTS2433` is advanced T-SQL after an administration
+  course while SCF's is the SQL Server introduction; `CTS2445` is Oracle at Seminole State and Miami Dade, SQL Server
+  business intelligence at SCF, and the student's platform at Hillsborough (repeatable once). **Florida Gateway is
+  removing `CTS2445`** from its A.S. Computer Programming and Analysis from spring 2027 (board agenda, 8 Oct 2026); if
+  it drops the course entirely, its offering should come off.
+- **`CGS1540`**: Hillsborough's is 1 credit and "Not intended for students planning to transfer to USF"; Indian River
+  and St. Johns River teach Microsoft Access; FIU and USF teach SQL.
+- **`COP3703`**: FAMU's catalogue lists `COP3710` for its database requirement, though a FAMU faculty page shows a
+  current COP 3703 section. Eastern Florida's entry was unreadable (catalogue 403).
 
 ## Resolved
 

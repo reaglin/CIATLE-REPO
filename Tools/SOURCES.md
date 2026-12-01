@@ -25693,3 +25693,55 @@ and the Read tool.
 - **`STA3032`**: UNF prereq Calculus II; FSU flat-file credit 3-5; FAMU and UWF rows deleted; `STA3033` is FIU only (CS).
 - **`ETS1540`**: NFC 3 credits/3 hours with labs and site visits; Hillsborough describes it but no 2026-27 programme uses it (ETS2604
   instead); CF lists it before Fanuc training; SCF unread. Live `ETS1542` wrongly says NFC lists no ETS courses (REVIEW_QUEUE 151).
+
+---
+
+## Batch 264 — scheduled request check (ten guides), 2026-12-01
+
+Thirteen requests waiting at the start, none held; `MAC1105`/`MAT1033` touch items 106 and 117 (not HELD), and no request was a
+re-request of a declined course. **The top ten written, validated clean (one expected warning), pushed and confirmed live**, none
+declined or held: `COP3375`, `COP3410C`, `COP3415`, `COP4530`, `CTS2433`, `CTS2445`, `COP3703`, `CGS1540`, `MAC1105`, `MAT1033`.
+Base data sent for all ten (10 updated, 0 failed). 3 requests waiting at the end (`MAT0018`, `MAT0028`, `MAT0022`); no career-path
+requests. Build `scratchpad/b264_{ds,db,alg}.py` on `b263_common.py`; base data `b264_base.py`; `b264_cache.py` (Coursedog caches by
+id); `b264_pdfgrep.py` / `b264_pdfdesc.py` (pypdf over downloaded catalogues). Research ran in four parallel agents.
+
+### Source register
+
+- ⚠ **SCNS `report_csv` (statewide reports) returned 403** for CTS, CGS and MAT; `sw_COP.csv` and `sw_MAC.csv` were already cached.
+- ✅ **pypdf reads the PDFs WebFetch saves** (the agents could not; run it from `Tools/` without `-I`, since `-I` hides the user
+  site-packages). Read this way: Florida Poly COP 3415-01 syllabus (Spring 2026, `floridapoly.edu/wp-content/uploads/2026/01/
+  COP-3415-01_SP-2026.pdf`); College of Central Florida 2025-26 catalogue (`pr.cf.edu/files/college-catalog/CF-2025-2026-College-
+  Catalog.pdf`, p.213 COP3375); Hillsborough 2026-27 catalogue (`www.hcfl.edu/doc/2026-2027-hc-catalog`, course descriptions
+  pp.222-237); St. Johns River 2026-27 catalogue (573 pp.; p.356 CGS 1540, p.382 COP 3703, pp.268-270 B.A.S. IST) and 2024-25.
+- ✅ **SCF Banner course detail works** where `catalog.scf.edu` is 403:
+  `banner.scf.edu/ssbprod/bwckctlg.p_disp_course_detail?cat_term_in=202610&subj_code_in=CTS&crse_numb_in=2433`.
+- ✅ **Pensacola State smartcatalog** `pensacolastate.smartcatalogiq.com/en/2025-2026/catalog/courses/<prefix-slug>/<level>/<id>`
+  (2026-2027 path 404). ✅ **IRSC smartcatalog** `irsc.smartcatalogiq.com/current/catalog/courses/cgs-computer-science/1000/cgs-1540`.
+  ✅ **Palm Beach State** `palmbeachstate.smartcatalogiq.com/en/current/catalog/courses/mat-mathematics/1000/mat1033c`; **PHSC** and
+  **Daytona State** smartcatalogs; **NWF State** `catalog.nwfsc.edu/courses/MAT1033A`.
+- ✅ **USF** `cloud.usf.edu/academic-programs/details/prefix/<P>/code/<n>` (COP 2030, 3375, 3415, 3514, 4530; CGS 1540).
+  ✅ **FSU** academic guide/map and `www.cs.fsu.edu/~myers/cop4530/syllabus.html`. ✅ **Seminole State** `cts2445`, `cop3703`,
+  `mat1033`, `mac1105`. ✅ **Gulf Coast** `gulfcoast.edu/catalog/current/courses/{mat,mac}/index.html`. ✅ **MDC** competency PDF
+  `CTS2433%20Microsoft%20SQL%20Implementation.pdf` and programme sheet `academics/programs/ps/25060.pdf`. ✅ **Florida Gateway**
+  board agenda 8 Oct 2026 and A.S. CPA degree path PDF. ✅ UNF course cache `scratchpad/unf_courses_2026-2027.json`.
+- ✅ Rules via `law.cornell.edu`: 6A-14.0303 (math core list changed for 2024-25 entrants: MGF X130 replaces MGF X106/X107),
+  6A-10.030, 6A-10.0315 (one college-ready math score set; amended again 7/8/2025 per flrules.org).
+- ❌ `catalog.floridapoly.edu`, `catalog.cf.edu`, `catalog.polk.edu`, `catalog.fgc.edu`, `catalog.sfcollege.edu`,
+  `catalog.tsc.fl.edu`, `catalog.easternflorida.edu`, `catalog.sjrstate.edu` 403; `catalog.famu.edu` certificate error; SPC course
+  pages and syllabi 503; Valencia and Broward catalogues 403; `fldoe.org` 403; `opendsa.org` certificate (use
+  `opendsa-server.cs.vt.edu`); runestone pythonds 403.
+- ✅ Outside links read: MIT OCW 6.006; OpenDSA server; UMass Lowell AIDA.1010/1020; Microsoft Learn T-SQL reference and path;
+  Oracle PL/SQL Language Reference 26; PostgreSQL tutorial; Portland CC CIS 276; opentextbc.ca/dbdesign01; CMU 15-445; UW CSE
+  catalogue; OpenStax College Algebra 2e and Intermediate Algebra 2e prefaces (CC BY-NC-SA, no LLM training); Paul's Online Notes
+  Algebra; Grayson College MATH 1314; CUNY York MATH 102.
+
+### Findings
+
+- **`COP3375`** is two courses: CF object-oriented Python (matches the statewide title), USF data structures in Python (REVIEW_QUEUE
+  152). **`COP3415`** is C++ at Florida Poly (3 lecture hours, 0 lab) and Python at USF. **`COP4530`** is FSU's C++ Generic
+  Programming II and USF's majors-only course (prereqs with B). **`COP3410C`**: FAU only in practice.
+- **`CTS2433`/`CTS2445`** split by platform and level (Oracle, SQL Server, Access/VBA); Florida Gateway drops CTS 2445 from spring 2027.
+- **`CGS1540`**: Access at IRSC/SJR/HC (HC 1 credit, not for USF transfer), SQL at FIU/USF. **`COP3703`**: B.A.S. "Database Design and
+  Architecture" (SJR and Seminole print the same description) vs university "Introduction to Databases" (UNF; FAMU unclear).
+- **`MAT1033`**: 21 carriers at 3 credits, 10 at 4; elective credit only everywhere read; FSCJ 4 lecture hours. **`MAC1105`**: 37
+  carriers, all 3 credits; FSCJ 45 contact hours. Older `C`-id guides carry errors (REVIEW_QUEUE 152, item 106).
