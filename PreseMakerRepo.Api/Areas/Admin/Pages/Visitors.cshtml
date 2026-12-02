@@ -30,9 +30,10 @@
     }
     else
     {
-        <text>no visitor figure is shown yet. It appears once the last 7 days reach <strong>@Model.PublicMinimum.ToString("N0")</strong> visitors.</text>
+        <text>no visitor figure is shown. It appears once the last 7 days, or failing that the last 30, reach <strong>@Model.PublicMinimum.ToString("N0")</strong> visitors.</text>
     }
-    It is this page's <em>Last 7 days</em> Visitors figure, refreshed every 10 minutes, so it can trail this page a little.
+    It is this page's <em>Last 7 days</em> Visitors figure, or on a week below <strong>@Model.PublicMinimum.ToString("N0")</strong> visitors its
+    <em>Last 30 days</em> figure, refreshed every 10 minutes, so it can trail this page a little.
     It links to the public <a href="/visitors" target="_blank" rel="noopener">visitor page</a>, which shows the figures
     below except the program panel and the list of individual pages.
 </p>

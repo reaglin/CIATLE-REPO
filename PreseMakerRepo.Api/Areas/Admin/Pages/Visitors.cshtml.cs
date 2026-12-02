@@ -38,7 +38,7 @@ public class VisitorsModel : PageModel
         if (!VisitorStatsService.Ranges.Contains(Days)) Days = 30;
         Stats = await _stats.GetAsync(Days, ct: ct);
         PublicMinimum = PreseMakerRepo.Api.Pages.IndexModel.PublicVisitorMinimum(_config);
-        PublicFigure = await _stats.GetPublicFigureAsync(PublicMinimum, ct: ct, days: PublicVisitorFigureService.HeaderDays);
+        PublicFigure = await _stats.GetFirstPublicFigureAsync(PublicMinimum, PublicVisitorFigureService.HeaderPeriods, ct: ct);
         Programs = (await _programs.GetProgramsAsync(ct)).ToDictionary(p => p.Id);
     }
 }

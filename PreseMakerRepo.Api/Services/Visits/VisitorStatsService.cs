@@ -7,7 +7,11 @@ using PreseMakerRepo.Infrastructure.Data;
 namespace PreseMakerRepo.Api.Services.Visits;
 
 public sealed record PeriodRow(string Label, DateOnly Start, int Visitors, int PageViews);
-public sealed record PublicVisitorFigure(int Visitors, int Days);
+public sealed record PublicVisitorFigure(int Visitors, int Days)
+{
+    /// <summary>The range this figure was asked for (7, 30, …), for the link to <c>/visitors?days=</c>; 0 when not set.</summary>
+    public int Period { get; init; }
+}
 /// <summary>Clicks on one program in the program panel (plan 10.4).</summary>
 public sealed record ProgramClickRow(string ProgramId, int PageClicks, int StoreClicks)
 {
@@ -208,6 +212,21 @@ public sealed class VisitorStatsService
         if (visitors == 0 || visitors < minimum) return null;
         var start = since > from ? since.Value : from;
         return new PublicVisitorFigure(visitors, to.DayNumber - start.DayNumber + 1);
+    }
+
+    /// <summary>
+    /// The first of <paramref name="periods"/> (shortest first) whose figure reaches <paramref name="minimum"/>, with its
+    /// <c>Period</c> set; null if none does (plan 16.3: the header falls back from 7 to 30 days on a quiet week).
+    /// </summary>
+    public async Task<PublicVisitorFigure?> GetFirstPublicFigureAsync(int minimum, IReadOnlyList<int> periods,
+        DateOnly? today = null, CancellationToken ct = default)
+    {
+        foreach (var days in periods)
+        {
+            var figure = await GetPublicFigureAsync(minimum, today, ct, days);
+            if (figure is not null) return figure with { Period = days };
+        }
+        return null;
     }
 
     /// <summary>The first day the counter recorded anything, or null.</summary>

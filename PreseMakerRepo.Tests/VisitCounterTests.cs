@@ -196,6 +196,14 @@ public class VisitCounterTests
             // and a week later (27 Nov: 21-27 Nov) nobody is in the window.
             Assert.Equal(new PublicVisitorFigure(2, 7), await svc.GetPublicFigureAsync(1, new DateOnly(2026, 11, 25), days: 7));
             Assert.Null(await svc.GetPublicFigureAsync(1, new DateOnly(2026, 11, 27), days: 7));
+
+            // Plan 16.3: on a quiet week the header falls back to the last 30 days and links to that range.
+            var periods = PublicVisitorFigureService.HeaderPeriods;
+            var week = await svc.GetFirstPublicFigureAsync(1, periods, new DateOnly(2026, 11, 25));
+            Assert.Equal(new PublicVisitorFigure(2, 7) { Period = 7 }, week);
+            var month = await svc.GetFirstPublicFigureAsync(1, periods, new DateOnly(2026, 11, 27));
+            Assert.Equal(new PublicVisitorFigure(2, 10) { Period = 30 }, month);   // counting began 18 Nov: 10 days
+            Assert.Null(await svc.GetFirstPublicFigureAsync(3, periods, new DateOnly(2026, 11, 27)));   // neither reaches it
         }
     }
 

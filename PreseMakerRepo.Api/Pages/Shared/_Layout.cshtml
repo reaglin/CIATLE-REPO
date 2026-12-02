@@ -20,7 +20,7 @@
         // Cached in SiteStatsService (dropped on course and guide writes), so this is normally a
         // dictionary lookup. Same definitions Browse uses per discipline, so the header and the tree agree.
         var siteCounts = await SiteStats.GetSiteCountsAsync();
-        // Visitors in the last 7 days (plan 13.1), cached 10 minutes; null (nothing shown) below the public minimum.
+        // Visitors in the last 7 days (plan 13.1), or the last 30 on a quiet week (plan 16.3), cached 10 minutes; null (nothing shown) below the public minimum.
         // Not in the static export, which has no /visitors page to link to.
         var weekVisitors = Context.Request.Headers.ContainsKey("X-Static-Export") ? null
             : await PublicVisitors.GetHeaderFigureAsync(Context.RequestAborted);
@@ -35,7 +35,7 @@
 <strong>@siteCounts.Courses.ToString("N0")</strong> courses · <strong>@siteCounts.Guides.ToString("N0")</strong> curriculum guides
 @if (weekVisitors is not null)
 {
-    <text>· <a href="/visitors?days=7" class="text-reset" title="How many people use the site, and what they read"><strong>@weekVisitors.Visitors.ToString("N0")</strong> visitors @(weekVisitors.Days == 1 ? "today" : $"in the last {weekVisitors.Days} days")</a></text>
+    <text>· <a href="/visitors?days=@weekVisitors.Period" class="text-reset" title="How many people use the site, and what they read"><strong>@weekVisitors.Visitors.ToString("N0")</strong> visitors @(weekVisitors.Days == 1 ? "today" : $"in the last {weekVisitors.Days} days")</a></text>
 }
             </span>
             <span class="d-none d-md-block flex-fill text-end">
