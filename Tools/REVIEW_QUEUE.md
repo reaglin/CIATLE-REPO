@@ -27,9 +27,9 @@ continues around every one of them.
 | | Count |
 |---|---|
 | ⏳ **Awaiting a decision from Ron** | **93** |
-| Informational — recorded, no decision needed | 32 |
+| Informational — recorded, no decision needed | 33 |
 | ✅ Resolved | 31 |
-| **Total items** | **156** |
+| **Total items** | **157** |
 
 ---
 
@@ -131,7 +131,7 @@ continues around every one of them.
 | **133** | ℹ️ Power electronics under four numbers; UF prints a prerequisite that does not exist; UWF dropped `EEL4610` (batch 248) |
 | **143** | `STA3024` — one number, two subjects: Statistics II vs SAS programming (found 2026-11-23, batch 254) — **split candidate** |
 
-### Informational — no decision needed (32)
+### Informational — no decision needed (33)
 
 | # | Item |
 |---|---|
@@ -167,6 +167,7 @@ continues around every one of them.
 | 154 | ℹ️ Batch 266 findings (informational, found 2026-12-01) |
 | 155 | ℹ️ Batch 270 findings (informational, found 2026-12-02) |
 | 156 | ℹ️ Batch 271 findings (informational, found 2026-12-02) |
+| 157 | ℹ️ Batch 272 findings (informational, found 2026-12-02) |
 
 ### ✅ Resolved (31)
 
@@ -4222,6 +4223,24 @@ None blocks anything; points for Ron when convenient.
   packaging. Written as a packaging note, not a divergence.
 - **`ETS2676` (Indian River, new August 2026) starts from small robotic platforms** (DC motors, encoders, IR and
   ultrasonic sensing, PID), not the industrial arm `ETS1603C` teaches; the guide says transfer is by content.
+
+## 157. ℹ️ Batch 272 findings (informational, found 2026-12-02)
+
+None blocks anything; points for Ron when convenient.
+
+- ✅ **`ETI1701C` corrected and republished (v1.1): it was live as *Quality Assurance and Inspection*.** Both carriers
+  (Lake-Sumter, Polk State) title and describe it *Industrial Safety* (OSHA, MSSC-CPT preparation), and the old guide
+  named carriers that do not hold the number. Rewritten as Industrial Safety with a "Corrected December 2026" note.
+- ✅ **`ETI1843C` corrected and republished (v1.1): 4 credits / 80 hours → 3 / 60.** The 4 was Keiser's (private); four
+  public carriers list 3 and Lake-Sumter 2. Same pattern as `ETI1420C` (item 155).
+- **`ETD2371C`'s live guide gives 45 contact hours for a `C` course** (the convention is 60; Gulf Coast's is a lab course
+  with a $58 fee). Not changed; a republish could correct it.
+- **"Motors and Controls" runs under four numbers**: `ETI1843` (3 colleges), `ETI1843C` (5), `ETS1511` (2), `ETS1511C`
+  (4). The guides cross-link all four.
+- **`ETS1511` at Pasco-Hernando is Mechanical Drives I + Electric Motor Control** (2026-27 catalogue, 45 class hours):
+  half of it is the mechanical power transmission other colleges teach as `ETS2527`. North Florida teaches motors, VFDs
+  and NEC/NEMA. The guide covers both readings.
+- **Broward's `ETD1320` description still mentions DOS**; the guide notes it.
 
 ## Resolved
 

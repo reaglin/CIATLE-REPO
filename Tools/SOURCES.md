@@ -26004,3 +26004,41 @@ checks `b271_live.py`; FSCJ Coursedog full record (outcomes, outline hours) `b27
 - **`ETS2604L`**: Gulf Coast, 2 cr, 4 lab hours, corequisite ETS 2604 (1 cr), prerequisite ETS 1603.
 - **`ETS2676`**: Indian River only, effective 2026-08-15, prereq ETS 2542 (C), $20 lab fee; small-platform robotics
   (motors, encoders, IR/ultrasonic, PID); text M. Miller, *Robots and Robotics* (McGraw Hill, 1st ed.).
+
+## Batch 272 — scheduled request check (safety, CAD, 3D printing, motors), 2026-12-02
+
+Five requests waiting (`ETI1701`, `ETD1320`, `ETD2371`, `ETI1843`, `ETS1511`), none held; `ETI1701` and `ETS1511` were
+mentioned in REVIEW_QUEUE 155 and 151 (informational). No re-request of a declined course. **All five written, validated
+clean, pushed and confirmed live**; none declined or held. Reading the live `C` twins found two errors, **corrected and
+republished as v1.1**: `ETI1701C` (was live as *Quality Assurance and Inspection*) and `ETI1843C` (4 cr / 80 h, Keiser's
+figure, → 3 / 60). Base data sent for all seven (7 updated, 0 failed). 0 requests waiting at the end; no career-path
+requests. Build `scratchpad/b272_build.py` on `b262_common.py`; base data `b272_base.py`; O*NET figures `b272_onet.py`;
+live guide summaries (credits, hours, headings, outside links) `b272_twins.py`; link checks `b272_check.py`; VCCS subject
+page → course links `b272_vccs.py`; PDF search `b272_pdf.py`.
+
+### Source register
+
+- ✅ **The statewide inventory (`b271_inv.py`) carried descriptions, prerequisites and outcomes for every carrier of all
+  five numbers and their `C` twins** — enough to write all five without a live catalogue. Field order when a prerequisite
+  is present: `prereq || coreq`, then description, outcomes, text.
+- ✅ **Pasco-Hernando 2026-27 smartcatalog** (`.../2026-2027/catalog-and-student-handbook/courses/<prefix-slug>/1000/<id>`):
+  ETI 1701 and ETS 1511 both publish **45 class hours**.
+- ✅ **Hillsborough 2026-27 catalogue**: `hcfl.edu/doc/2026-2027-hc-catalog` redirects to
+  `.../2026-07/2026-2027_HC_Catalog_508_0.pdf`; pypdf reads course entries (ETI 1701 p. 259, ETI 1843 p. 260).
+  ⚠ `python -I` hides pypdf (user site-packages); run the PDF script without `-I` — it is our own script, the PDF is data.
+- ✅ Gulf Coast `courses/etd/` (ETD 1320C 2 lecture + 2 lab; ETD 2371C $58 lab fee) and `courses/eti/` pages.
+- ✅ **VCCS course pages are stable similar-course links**: `courses.vccs.edu/courses/<SUBJ>` lists every course with its
+  link (`b272_vccs.py`); used SAF 127, DRF 231, MEC 122, ELE 156, ELE 159. ⚠ ELE 146 *Electric Motor Control* is
+  solid-state power control, not motor control — read the description, not the title.
+- ❌ Indian River smartcatalog `etd-engineering-technology-drafting/1000/etd-1320` and `eti-.../eti-1701` 404 (slug
+  guessed); ❌ autodesk.com and iso.org 403 (left out). O*NET 19-5011, 19-5012, 17-3011, 17-3013, 17-3026, 49-2094,
+  47-2111, 17-3024.01 read (2025 medians, 2025-35 outlooks).
+
+### Findings
+
+- **`ETI1701`**: 21 colleges, all 3 cr; two description families (theory-and-hazards Goetsch course vs the manufacturing
+  OSHA/MSSC-CPT one). Chipola gives articulated credit for MSSC CPT. `ETI1701C` (LSSC, PSC) is the same course.
+- **`ETD1320`**: BC, CC, FSWSC, IRSC, TSC, 3 cr, all AutoCAD; FNU private, left out. Nine colleges carry `ETD1320C`.
+- **`ETD2371`**: PSC, DSC, EFSC, CF, 3 cr; each sets its own solid-modelling prerequisite; CF's leans to modelling.
+- **`ETI1843`**: SFSC, CF, HC, 3 cr, identical description. "Motors and Controls" runs under four numbers (REVIEW_QUEUE 157).
+- **`ETS1511`**: NFC (motors, VFDs, NEC/NEMA) and PHSC (Mechanical Drives I + Electric Motor Control, since 2026-01), 3 cr.
