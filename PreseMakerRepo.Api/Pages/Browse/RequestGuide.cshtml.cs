@@ -19,7 +19,8 @@ namespace PreseMakerRepo.Api.Pages.Browse;
 /// </summary>
 public class RequestGuideModel : PageModel
 {
-    public const string WeeklyNote = "Guides are written in order of demand and the site is updated weekly — check back.";
+    /// <summary>When requests are worked (Ron, 2026-12-02: the daily 4 AM check, Tools\check_requests.ps1 -Unattended).</summary>
+    public const string DailyNote = "Requests are worked every morning at 4 AM Eastern time, the most-requested first — check back.";
 
     private readonly GuideRequestService _service;
     private readonly IValidator<CreateGuideRequestRequest> _validator;
@@ -148,10 +149,10 @@ public class RequestGuideModel : PageModel
     private static string MessageFor(GuideRequestService.CreateResult result) => result.Outcome switch
     {
         GuideRequestService.CreateOutcome.Created => result.RequestCount > 1
-            ? $"Requested. {result.RequestCount} people have now asked for a guide to {result.CourseId}. {WeeklyNote}"
-            : $"Requested. Your request for {result.CourseId} is in the queue. {WeeklyNote}",
+            ? $"Requested. {result.RequestCount} people have now asked for a guide to {result.CourseId}. {DailyNote}"
+            : $"Requested. Your request for {result.CourseId} is in the queue. {DailyNote}",
         GuideRequestService.CreateOutcome.AlreadyRequested =>
-            $"You have already requested {result.CourseId} — it is in the queue. {WeeklyNote}",
+            $"You have already requested {result.CourseId} — it is in the queue. {DailyNote}",
         GuideRequestService.CreateOutcome.GuideExists =>
             $"A curriculum guide for {result.CourseId} is already published.",
         GuideRequestService.CreateOutcome.RateLimited =>

@@ -51,7 +51,7 @@ document.addEventListener('DOMContentLoaded', function () {
             badge.textContent = count;
             btn.appendChild(badge);
         }
-        btn.title = 'Guides are written in order of demand and the site is updated weekly — check back.';
+        btn.title = 'Requests are worked every morning at 4 AM Eastern time, the most-requested first — check back.';
     }
 
     function buttonsFor(id) {
@@ -67,7 +67,7 @@ document.addEventListener('DOMContentLoaded', function () {
         if (!btn) return;
         if (btn.dataset.requested) {
             e.preventDefault();
-            showToast('You have requested this guide — it is in the queue. The site is updated weekly.');
+            showToast('You have requested this guide — it is in the queue. Requests are worked every morning at 4 AM Eastern time.');
             return;
         }
         if (!tokenInput || !window.fetch || !window.FormData) return;   // follow the link

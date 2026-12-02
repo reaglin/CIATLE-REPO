@@ -8,6 +8,16 @@ Bundle these into the next deploy, then delete the entry.
 
 ## Open entries
 
+### ⏳ NOT YET DEPLOYED — header visitor figure falls back to 30 days; "requests worked daily at 4 AM" (plan 16.3, 16.4, 2026-12-02)
+
+Code only, no migration: **`.\Deployment\deploy-update.ps1 -CodeOnly`**. Ron, 2026-12-02: no hurry, goes out with the next site additions.
+
+| Verify after the deploy |
+|---|
+| The top bar on any public page shows a visitor figure again: "N visitors in the last 7 days", or on a week under 100 "N visitors in the last 30 days" (fewer days while counting is younger than 30); its link opens the matching range on `/visitors` |
+| `/admin/visitors` says which of the two figures the public sees |
+| `/queue/guides`, `/request-guide`, the home page's search note and the Request Guide button (tooltip, toast after a second click) say requests are worked every morning at 4 AM Eastern time, not "weekly" |
+
 ### ✅ DEPLOYED 2026-11-23 — next-deploy items (plan Phase 15, 2026-11-22)
 
 Code only so far (no migration): **`.\Deployment\deploy-update.ps1 -CodeOnly`**. Built so far: 15.1, the single-school note; 15.2, the sponsor line; 15.3, automatic guide requests for the 7-day top 20; 15.4, titles in Most read; 15.5, Top 100.
