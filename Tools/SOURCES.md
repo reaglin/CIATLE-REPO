@@ -25888,3 +25888,44 @@ for all three (3 updated, 0 failed). 0 requests waiting at the end; no career-pa
 - ⚠ **`ESI4221` at UCF is a different course** (*Empirical Methods for Industrial Engineering*); UCF teaches quality control as
   **`ESI4234` Quality Engineering**. `ESI4234` is also FAMU-FSU's *Quality Control and Reliability Engineering* (prereq EGN 3443;
   gates ESI 4523); FSU publishes four outcomes, used as the Required Outcomes.
+
+## Batch 269 — scheduled request check (five guides), 2026-12-02
+
+Five requests waiting (`ETI1110`, `ETI1622`, `ETI2622`, `ETI1622C`, `EIN4172`), none held, no REVIEW_QUEUE item. **All five
+written, validated clean, pushed and confirmed live**; none declined or held. Base data sent for all five (5 updated, 0 failed).
+0 requests waiting at the end; no career-path requests. Build `scratchpad/b269_build.py` on `b262_common.py`; base data
+`b269_base.py`; live check `b269_live.py`; source files in `scratchpad/b269/`.
+
+### Source register
+
+- ✅ **Daytona State** smartcatalogiq 2025-2026 ETI1110; ✅ **Gulf Coast** `gulfcoast.edu/catalog/current/courses/eti/index.html`
+  (ETI 2110/2110H and ETI 2622 with lecture hours); FSCJ and NWFSC Coursedog caches.
+- ✅ **MDC competencies PDF** `ETI1622%20Concepts%20of%20Lean%20and%20Six%20Sigma.pdf` (Fall 2025, six competencies).
+- ✅ **Chipola archived syllabi** `chipola.edu/archived-course-syllabi/eti2622/ETI-2622.pdf` (description, prereq, textbook): a new
+  pattern worth trying for other Chipola courses.
+- ✅ **Pensacola State smartcatalogiq** `pensacolastate.smartcatalogiq.com/en/2024-2025/catalog/courses/<prefix-slug>/<level>/<id-with-hyphen>`
+  and programme pages `pensacolastate.edu/academic-programs/<slug>/`; ✅ **PHSC smartcatalogiq** (same shape).
+- ✅ Hillsborough programme page (`hcfl.edu/academics/subjects/.../lean-manufacturing-ccc`), SPC Green Belt certificate page, Polk
+  industry-certifications page.
+- ✅ **USF IMSE electives PDF** `usf.edu/engineering/imse/documents/undergraduate-electives.pdf` (descriptions);
+  ✅ **FAMU-FSU IE advising manual** (2021 PDF) for elective status.
+- ✅ **asq.org cert pages answer `curl -A "Mozilla/5.0"` (200)** although WebFetch gets 403: CQIA (associate degree can replace the
+  two years of work), CQT (4 years), CQA (8 years), CSSYB (no requirements).
+- ✅ BLS OOH quality control inspectors ($48,570, +3%, high school) and industrial engineering technicians ($66,120, +3%,
+  associate); MSSC CPT; FloridaMakes Yellow Belt page; MIT OCW 16.660J; NVCC IND 123; NHTI MFET210C; Sinclair ISE 2360; LRQA
+  on the ISO 9001 revision (publication expected 2026-09-16, three-year transition).
+- ❌ `iso.org` 403 (WebFetch and curl); ❌ `catalog.broward.edu` and `catalog.valenciacollege.edu` empty 202 / 403 all run;
+  ❌ `catalog.usf.edu` 403; ❌ `catalog.famu.edu` certificate error; ❌ Polk catalogue not found.
+
+### Findings
+
+- **Quality: one statewide record, three numbers.** `ETI1110` (16 FCS, all 3 cr), `ETI1110C` (LSSC, PSC) and `ETI2110` (EFSC, GCSC,
+  NWFSC, PBSC) all sit on *Principles of Quality Assurance*; Daytona's ETI 1110 and Gulf Coast's ETI 2110 descriptions are almost
+  word for word the same. Filing choice, not divergence.
+- **Lean: one statewide record, four numbers.** `ETI1622` (12), `ETI2622` (3), `ETI1622C` (PESC, PSC) and `ETI2622C` (FSCJ, PBSC)
+  all sit on *Introduction to Lean Manufacturing*. ⚠ **Broward carries `ETI1622` at 4 credits** (the rest 3); a search snippet
+  (not read) gave 48 lecture + 16 lab = 64 hours. Several colleges build 12-credit Lean Manufacturing / Green Belt CCCs on these.
+- ⚠ **PHSC's 2025-26 ETI 2622 entry carries a production-and-inventory-control description** (scheduling, MRP, capacity), not
+  lean; the 2019-20 entry described lean. Looks like a catalogue copy error; the guide flags it and tells students to ask.
+- **`EIN4172`**: USF's version covers ISO 9000 **and ISO 14000** (summer elective); FAMU-FSU's is ISO 9001 only (one of the IE
+  electives; earlier run as Selected Topics EIN 4936, so older transcripts may show that number).
