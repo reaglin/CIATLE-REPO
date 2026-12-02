@@ -25850,3 +25850,41 @@ by code), `b267_grep.py` (fetch and grep pages, used for every outside link), `b
 - **`EGN3373`** is one number in two curricula: USF's EE majors' first circuits course (EGN3373 → EGN3374 → EEL3100; adds logic and
   control concepts) and UCF's one electrical course for mechanical, aerospace and industrial engineers (adds transformers and
   machines), while UCF's EE majors take `EEL3004C`. Florida College (private) also files an electronics-and-programming course on it.
+
+---
+
+## Batch 268 — scheduled request check (three guides), 2026-12-02
+
+One request waiting at the start (`ETI1172`), none held, no REVIEW_QUEUE item; two more arrived during the run (`ESI4221C`,
+`ESI4234`) and were taken too. **All three written, validated, pushed and confirmed live**, none declined or held. Base data sent
+for all three (3 updated, 0 failed). 0 requests waiting at the end; no career-path requests. Builds `scratchpad/b268_build.py`
+(ETI1172) and `b268_build2.py` (ESI pair) on `b262_common.py`; base data `b268_base.py`; source files in `scratchpad/b268/`.
+
+### Source register
+
+- ✅ **Miami Dade competencies PDF** again (`www.mdc.edu/asa/documents/competencies/pdf/ETI1172%20Introduction%20to%20Quality%20Assurance.pdf`,
+  updated Fall 2025). ✅ **MDC course sequence guides** `www3.mdc.edu/academics/programs/csg/AS_Biotechnology_csg.pdf` (Biotechnology
+  A.S. 22027, effective Fall 2024): plain pypdf, per-semester courses with pre/co-requisites. ⚠ `python -I` cannot import pypdf
+  (user site-packages); use `python -P`.
+- ✅ **FAMU-FSU IME course list** `eng.famu.fsu.edu/ime/undergraduate/courses`: descriptions with prerequisites (the FSU
+  Coursedog cache has the description, contact hours and outcomes but not the prerequisite text).
+- ✅ **UF** department page `catalog.ufl.edu/UGRD/courses/industrial_and_systems_engineering/`; **UNF** API cache (`b250_unf.py`)
+  and programme page `CCEC-BSCADM.html`; **UCF Kuali** (`b267_ucf.py`).
+- ✅ Outside links read: FDA CGMP regulations, FDA Overview of Device Regulation, FDA The Drug Development Process, USPTO Patent
+  Basics, RAPS RAC, ASQ CQA/CQE/CRE, NIST/SEMATECH e-Handbook chapters 6 (`pmc/pmc.htm`) and 8 (`apr/apr.htm`; the handbook root is
+  a frameset), NOVA BIO 165 description page.
+  ❌ eCFR (`ecfr.gov`) refuses automated requests; ❌ Citrus College catalogue (TLS failure for Python and WebFetch);
+  ❌ ACC catalogue search `catalog.austincc.edu/search/?P=` 404.
+
+### Findings
+
+- ⚠ **`ETI1172` (MDC only) is not the manufacturing quality course.** Same title as `ETI1110`/`ETI1110C`/`ETI2110` (statewide
+  *Principles of Quality Assurance*, about two dozen institutions), but its competencies are life-sciences regulatory affairs:
+  FDA drug and device submissions, patents, GMP/GLP, SOPs, audits. Biotechnology A.S. semester 6, no prerequisites listed.
+  Written as a limited-information guide. FDA's device QMSR (ISO 13485 by reference) took effect 2026-02-02; the guide says so.
+- **`ESI4221C`** (UF *Industrial Quality Control*, UNF *Quality Assurance and Quality Control*, both 3 cr): UF adds repair and
+  maintenance models; UNF (Mechanical Engineering dept, Advanced Manufacturing Engineering B.S.) adds DOE. No lab-hour split
+  published; 45 h used (validator's C-course warning accepted).
+- ⚠ **`ESI4221` at UCF is a different course** (*Empirical Methods for Industrial Engineering*); UCF teaches quality control as
+  **`ESI4234` Quality Engineering**. `ESI4234` is also FAMU-FSU's *Quality Control and Reliability Engineering* (prereq EGN 3443;
+  gates ESI 4523); FSU publishes four outcomes, used as the Required Outcomes.

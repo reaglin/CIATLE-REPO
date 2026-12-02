@@ -2049,6 +2049,7 @@ SPN2949,COOPERATIVE EDUCATION,4,skipped,996,2026-08-31T00:09:01Z,,,Daytona State
 STS1931,SURGICAL TECHNOLOGY SPECIAL TOPICS SEMINAR,4,skipped,996,2026-08-31T00:09:01Z,,,Daytona State College project - skipped: shell course (internship/special topics/thesis etc.)
 THE2949,THEATRE INTERNSHIP,4,skipped,996,2026-08-31T00:09:01Z,,,Daytona State College project - skipped: shell course (internship/special topics/thesis etc.)
 OCB3108C,MARINE FIELD STUDIES,3,queued,997,2026-09-04T01:12:12Z,,,"HELD for Ron - batch 203. NO institution carries the C suffix, and this is CONFIRMED ABSENT from the SCNS flat file rather than merely unreachable - a stronger finding than COP3014C or INP3004C. The real ids both exist and are carried: OCB3108 (USF, 'Marine Field Studies', 4 cr) and OCB3108L (UNF 'Field Studies in Marine Science' and UWF 'Study Abroad in Florida - Marine Field Studies', both 3-4 cr). Subject is NOT in doubt - statewide title is 'Study Abroad in Florida - Marine Field Studies' - only the suffix. Note the L form runs 3-4 credits, not the usual 1: it is a full field/study-abroad course numbered L because it is all fieldwork, not a lab attached to a lecture. RESOLUTION: OCB3108L promoted to this row's priority (997) so the real course gets written here. See REVIEW_QUEUE item 28, which asks for one decision covering the whole C-nobody-carries class."
+ESI4234,QUALITY CONTROL AND RELIABILITY ENGINEERING,3,pushed,997,2026-12-02T12:37:47Z,2026-12-02T12:37:44Z,2026-12-02T12:37:48Z,(added by reconcile from orphan draft)
 ACG4180,FINANCIAL STATEMENT ANALYSIS,3,pushed,997,2026-09-04T01:12:12Z,2026-09-08T20:29:23Z,2026-09-08T20:29:34Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 AFR4211L,PROFESSIONAL OFFICER COURSE LABORATORY,3,pushed,997,2026-09-04T01:12:12Z,2026-09-06T03:42:25Z,2026-09-06T03:42:53Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 AMH3540,AMERICAN MILITARY,3,pushed,997,2026-09-04T01:12:12Z,2026-09-09T00:54:21Z,2026-09-09T00:54:45Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -2386,6 +2387,7 @@ THE3112,THEATRE HISTORY I,2,queued,998,2026-09-04T01:12:13Z,,,"UWF build 2026-09
 THE3113,THEATRE HISTORY II,2,queued,998,2026-09-04T01:12:13Z,,,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 THE3243,MUSICAL THEATRE HISTORY,2,queued,998,2026-09-04T01:12:13Z,,,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 TRA4155,SUPPLY CHAIN MANAGEMENT,2,queued,998,2026-09-04T01:12:13Z,,,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
+ESI4221C,QUALITY ENGINEERING,2,pushed,998,2026-12-02T12:37:47Z,2026-12-02T12:37:44Z,2026-12-02T12:37:48Z,(added by reconcile from orphan draft)
 ACG4151,ACCOUNTING THEORY,2,pushed,998,2026-09-04T01:12:12Z,2026-09-14T20:49:07Z,2026-09-14T20:49:58Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 ADV4802,ADVERTISING CAMPAIGNS,2,pushed,998,2026-09-04T01:12:12Z,2026-09-14T20:49:07Z,2026-09-14T20:49:58Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 AFR1112,HERITAGE AND VALUES II,2,pushed,998,2026-09-04T01:12:12Z,2026-09-14T20:49:07Z,2026-09-14T20:49:58Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -2857,10 +2859,6 @@ TPA4045C,COSTUME DESIGN I,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T21:38:44Z
 TPA4077C,SCENE PAINTING,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T21:38:44Z,2026-09-15T21:39:11Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 TTE3004C,TRANSPORTATION ENGINEERING,1,pushed,999,2026-09-04T01:12:12Z,2026-09-12T02:27:38Z,2026-09-12T02:27:51Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 COM4564C,SOCIAL MEDIA MANAGEMENT,1,skipped,999,2026-09-04T01:12:12Z,,,"No PUBLIC carrier: only carrier is Keiser (private), and the public-institution scope rule applies. Guide written at the bare number COM4564 (UWF), same statewide title and description."
-EET1015,DC Circuits,,pushed,1000,2026-12-01T14:23:15Z,2026-12-01T14:22:48Z,2026-12-01T14:23:20Z,(added by reconcile from orphan draft)
-EET1021,AC Circuits,,pushed,1000,2026-12-01T14:23:15Z,2026-12-01T14:22:48Z,2026-12-01T14:23:20Z,(added by reconcile from orphan draft)
-EET1025,AC Circuits,,pushed,1000,2026-12-01T14:23:15Z,2026-12-01T14:22:48Z,2026-12-01T14:23:20Z,(added by reconcile from orphan draft)
-EGN3373,Electrical Systems I (Principles of Electrical Engineering),,pushed,1000,2026-12-01T14:23:15Z,2026-12-01T14:22:48Z,2026-12-01T14:23:20Z,(added by reconcile from orphan draft)
 ACG2021,Principles of Financial Accounting,,pushed,1000,2026-10-01T21:24:02Z,2026-10-01T21:23:56Z,2026-10-01T21:24:10Z,(added by reconcile from orphan draft)
 ACG2061,Computers and Accounting,,pushed,1000,2026-11-24T22:55:33Z,2026-11-24T22:54:31Z,2026-11-24T22:56:06Z,(added by reconcile from orphan draft)
 ACG2071,Managerial Accounting,,pushed,1000,2026-11-22T16:43:31Z,2026-11-22T16:43:10Z,2026-11-22T16:43:39Z,(added by reconcile from orphan draft)
@@ -3020,6 +3018,9 @@ EEL4744,Microprocessor Applications,,pushed,1000,2026-09-04T11:38:49Z,2026-09-04
 EEL4744L,Microprocessor Applications Laboratory,,pushed,1000,2026-09-04T11:38:49Z,2026-09-04T11:38:44Z,2026-09-04T11:38:57Z,(added by reconcile from orphan draft)
 EEL5009,Concepts in Electrical and Computer Engineering,,pushed,1000,2026-11-24T22:55:40Z,2026-11-24T22:54:08Z,2026-11-24T22:56:09Z,(added by reconcile from orphan draft)
 EET0052,Fundamentals of Electricity and Basic Materials,,pushed,1000,2026-10-01T21:18:44Z,2026-10-01T21:18:30Z,2026-10-01T21:19:07Z,(added by reconcile from orphan draft)
+EET1015,DC Circuits,,pushed,1000,2026-12-01T14:23:15Z,2026-12-01T14:22:48Z,2026-12-01T14:23:20Z,(added by reconcile from orphan draft)
+EET1021,AC Circuits,,pushed,1000,2026-12-01T14:23:15Z,2026-12-01T14:22:48Z,2026-12-01T14:23:20Z,(added by reconcile from orphan draft)
+EET1025,AC Circuits,,pushed,1000,2026-12-01T14:23:15Z,2026-12-01T14:22:48Z,2026-12-01T14:23:20Z,(added by reconcile from orphan draft)
 EET2215C,Instrumentation Electronics,,pushed,1000,2026-12-01T02:16:59Z,2026-12-01T02:16:49Z,2026-12-01T02:17:04Z,(added by reconcile from orphan draft)
 EET2525C,Programmable Logic Controllers,,pushed,1000,2026-11-24T22:55:41Z,2026-11-24T22:54:08Z,2026-11-24T22:56:10Z,(added by reconcile from orphan draft)
 EET2930,Selected Studies in Electronic Engineering Technology,,pushed,1000,2026-05-06T11:24:56Z,2026-05-02T10:27:58Z,2026-05-02T10:27:58.443155+00:00,(added by reconcile from orphan draft)
@@ -3027,6 +3028,7 @@ EEV0203,"Solar Thermal System Design, Installation and Maintenance Helper",,push
 EEV0571L,Network Support Services II Lab,,pushed,1000,2026-05-10T21:01:08Z,2026-05-11T01:00:14Z,2026-05-10T21:01:23Z,(added by reconcile from orphan draft)
 EGM4853,Bio-Fluid Mechanics and Bio-Heat Transfer,,pushed,1000,2026-11-02T18:57:30Z,2026-11-02T18:53:31Z,2026-11-02T19:07:36Z,(added by reconcile from orphan draft)
 EGN3214,Programming for Engineers,,pushed,1000,2026-05-04T19:18:28Z,2026-05-04T23:18:16Z,2026-05-04T19:18:33Z,(added by reconcile from orphan draft)
+EGN3373,Electrical Systems I (Principles of Electrical Engineering),,pushed,1000,2026-12-01T14:23:15Z,2026-12-01T14:22:48Z,2026-12-01T14:23:20Z,(added by reconcile from orphan draft)
 EGN4630,Entrepreneurship for Defense,,pushed,1000,2026-11-02T18:57:30Z,2026-11-02T18:54:29Z,2026-11-02T19:07:37Z,(added by reconcile from orphan draft)
 EIN3000,Introduction to Industrial and Systems Engineering,,pushed,1000,2026-09-18T11:00:38Z,2026-09-18T11:00:22Z,2026-09-18T11:00:53Z,(added by reconcile from orphan draft)
 EIN3240,Human Factors and Ergonomics,,pushed,1000,2026-09-18T11:00:38Z,2026-09-18T11:00:22Z,2026-09-18T11:00:53Z,(added by reconcile from orphan draft)
@@ -3057,6 +3059,7 @@ ETI0485,Automation and Production Technology,,pushed,1000,2026-05-04T00:33:00Z,2
 ETI0602,Industrial Technician Assistant 1 (retired programme),,pushed,1000,2026-11-24T22:55:42Z,2026-11-24T22:45:19Z,2026-11-24T22:56:10Z,(added by reconcile from orphan draft)
 ETI1151,Instrument Techniques and Measurement,,pushed,1000,2026-12-01T01:40:16Z,2026-12-01T01:39:34Z,2026-12-01T01:40:33Z,(added by reconcile from orphan draft)
 ETI1152C,Mechanical Measurement and Instrumentation,,pushed,1000,2026-12-01T02:16:59Z,2026-12-01T02:16:49Z,2026-12-01T02:17:04Z,(added by reconcile from orphan draft)
+ETI1172,Introduction to Quality Assurance (Biotechnology: Quality Systems and Regulatory Affairs),,pushed,1000,2026-12-02T12:34:37Z,2026-12-02T12:34:20Z,2026-12-02T12:34:52Z,(added by reconcile from orphan draft)
 ETI1949,Co-Op Education Training Assignment in Manufacturing,,pushed,1000,2026-05-06T11:24:57Z,2026-05-02T11:38:39Z,2026-05-02T11:38:39.324217+00:00,(added by reconcile from orphan draft)
 ETI2110,Introduction to Quality Assurance,,pushed,1000,2026-05-04T00:33:00Z,2026-05-02T11:42:26Z,2026-05-02T11:42:26.475444+00:00,(added by reconcile from orphan draft)
 ETI2151C,Process Metrology,,pushed,1000,2026-12-01T01:40:16Z,2026-12-01T01:39:34Z,2026-12-01T01:40:34Z,(added by reconcile from orphan draft)
