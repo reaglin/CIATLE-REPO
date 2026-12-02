@@ -27,9 +27,9 @@ continues around every one of them.
 | | Count |
 |---|---|
 | ⏳ **Awaiting a decision from Ron** | **93** |
-| Informational — recorded, no decision needed | 33 |
+| Informational — recorded, no decision needed | 35 |
 | ✅ Resolved | 31 |
-| **Total items** | **157** |
+| **Total items** | **159** |
 
 ---
 
@@ -131,7 +131,7 @@ continues around every one of them.
 | **133** | ℹ️ Power electronics under four numbers; UF prints a prerequisite that does not exist; UWF dropped `EEL4610` (batch 248) |
 | **143** | `STA3024` — one number, two subjects: Statistics II vs SAS programming (found 2026-11-23, batch 254) — **split candidate** |
 
-### Informational — no decision needed (33)
+### Informational — no decision needed (35)
 
 | # | Item |
 |---|---|
@@ -168,6 +168,8 @@ continues around every one of them.
 | 155 | ℹ️ Batch 270 findings (informational, found 2026-12-02) |
 | 156 | ℹ️ Batch 271 findings (informational, found 2026-12-02) |
 | 157 | ℹ️ Batch 272 findings (informational, found 2026-12-02) |
+| 158 | ℹ️ Batch 273 findings (informational, found 2026-12-02) |
+| 159 | ℹ️ Batch 274 findings (informational, found 2026-12-02) |
 
 ### ✅ Resolved (31)
 
@@ -4259,6 +4261,19 @@ None blocks anything; points for Ron when convenient.
   Processes - CNC Machining* (4 cr). Not changed; worth a look if it is ever requested.
 - **`ETS2424C` *Electro-Mechanical Systems* (SPC) is a biomedical equipment course**; the guide's title says so.
 - **`ETM1401C` is published at 75 contact hours** (Chipola: 5 a week), above the validator's expectation for 3 credits.
+
+## 159. ℹ️ Batch 274 findings (informational, found 2026-12-02)
+
+None blocks anything; points for Ron when convenient.
+
+- **"Motors and Controls" now runs under five numbers**: `ETI2843C` (Valencia) joins `ETI1843`, `ETI1843C`, `ETS1511`
+  and `ETS1511C` (item 157). The guides cross-link all five.
+- **`EET2515C` and `EET2527C` (Indian River, new 2026-27) publish no contact hours**; both guides use 60 by the
+  3-credit `C` convention and say it is derived.
+- **`ETI1486C` (Valencia) has no description in Valencia's current catalogue**; written as a limited-information guide
+  from the statewide record.
+- **`CAI2100C` *Machine Learning Foundations* listed for the first time** (six colleges: EFSC, FGC, FSCJ, MDC, PESC,
+  TSC), contact hours left blank (checked at FSCJ only).
 
 ## Resolved
 

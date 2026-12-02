@@ -26084,3 +26084,38 @@ Base data sent for all eleven (11 updated, 0 failed). 5 requests still waiting; 
 - **`ETS2424C`**: SPC's *Electro-Mechanical Systems* is a biomedical equipment course; the title is in the guide's name.
 - **`ETM1401C`**: Chipola, 3 cr at 5 contact hours a week (75), one of four courses in its Pneumatics, Hydraulics and
   Motors for Industry CCC.
+
+## Batch 274 — scheduled request check (motors, generators, switchgear, warehousing, sensor fusion), 2026-12-02
+
+Five requests waiting (`EET2515C`, `EET2527C`, `ETI2843C`, `ETI1486C`, `EET2271C`), none held, none with a REVIEW_QUEUE
+note, no re-request of a declined course. **All five written, validated clean, pushed and confirmed live**; none declined
+or held. Base data sent for all five, and `CAI2100C` *Machine Learning Foundations* (six colleges; EET2271C's prerequisite)
+listed for the first time (1 created, 5 updated, 0 failed). 0 requests waiting at the end; no career-path requests. Build
+`scratchpad/b274_build.py`; base data `b274_base.py`; live check `b274_check.py`; live records `b274_live.py`; IRSC slug
+probe `b274_irsc.py`; outside links and O*NET `b274_links.py`; page windows `b274_fetch.py`.
+
+### Source register
+
+- ✅ **Indian River smartcatalogiq: the EET slug is `eet-electronic-engineering-technology`**
+  (`.../courses/eet-electronic-engineering-technology/2000/eet-2515c`). Guessed slugs 404; the course index
+  `irsc.smartcatalogiq.com/en/current/catalog/courses` lists every prefix slug (its ETI is split across
+  `eti-drafting-and-design-technology` and `eti-electrical-power-technology`). Credits and prerequisite published, **no
+  contact hours**.
+- ✅ **Valencia 2026-27 ETI page** gives hours for both: ETI 1486C and ETI 2843C each "3 3 1" (3 contact + 1 lab = 60 a
+  term). ⚠ ETI 1486C has **no description** in the current catalogue (title only); the statewide inventory has it.
+- ✅ **FSCJ** `catalog.fscj.edu/courses/1223981` (EET 2271C, 4 contact hours a week) and `1223951` (CAI 2100C); Coursedog
+  outline 9+6+6+18+3+3+15 = 60 h.
+- ✅ VCCS ELE 141, ELE 211, ELE 148, ELE 225, ELE 156, ETR 246; MIT OCW 6.685 and 6.0002; OSHA 1910.147, 1910.178 and
+  the powered-industrial-trucks page; MHI home page. ❌ `sae.org/standards/content/j3016_202104/` renders no text (left
+  out). O*NET 49-2092, 49-2095, 51-8013, 43-5071, 53-7051, 15-2051, 47-2111, 49-9071 read (2025 medians, 2025-35).
+
+### Findings
+
+- **`EET2515C`, `EET2527C`**: Indian River only, new for 2026-27 (effective 2026-08-15), both gated on EET 1025C grade C.
+  EET 2527C is switchgear and motor control **"as related to the generating station"** (medium-voltage breakers, one-line
+  diagrams, auxiliary/reserve/DC power): a power-plant course, not factory motor control. IRSC titles it *Motor Starters,
+  Controllers, and Breakers*; statewide *Motors, Starters, Controllers, and Breakers*. 60 h derived.
+- **`ETI2843C`**: Valencia, prereq EET 1084C and ETI 1701, $50 fee; the fifth number for "Motors and Controls" (with
+  `ETI1843`, `ETI1843C`, `ETS1511`, `ETS1511C`); the guides link it.
+- **`ETI1486C`**: Valencia, supply chain automation technician course; written as a limited-information guide.
+- **`EET2271C`**: FSCJ's AI A.S.; prereqs CAI 2100C and COP 2034C.
