@@ -4242,6 +4242,24 @@ None blocks anything; points for Ron when convenient.
   and NEC/NEMA. The guide covers both readings.
 - **Broward's `ETD1320` description still mentions DOS**; the guide notes it.
 
+## 158. ℹ️ Batch 273 findings (informational, found 2026-12-02)
+
+None blocks anything; points for Ron when convenient.
+
+- ✅ **`ETD2320C` corrected and republished (v1.1): 4 credits / 80 hours → 3 / 60.** The 4 is Eastern Florida's alone;
+  Palm Beach State and Daytona State list 3. The guide names each college's figure.
+- **`ETS2681C` has no carrier**: Gulf Coast, its only one, no longer lists it (nor `ETS2680C`). Written as a **retired**
+  guide pointing to Gulf Coast's robotics capstone and to `ETS2680C` (Palm Beach State) and FSCJ's `ETS1680C`/`ETS1681C`.
+  The course record is still active; whether to set `isActive: false` is Ron's call.
+- **`ETI2411` carries two subjects**: FAMU's manufacturing processes course and Santa Fe's new biomanufacturing
+  introduction (with ETI 2411L). The guide has a section for each. FAMU's catalogue could not be read (bot wall), so its
+  part rests on the statewide inventory.
+- **`ETI2411C`'s live guide is titled *CNC Machine Processes***; its four carriers are FAMU *Industrial Processes*, Polk
+  *CNC Machine Processes*, Eastern Florida *Technical Task Analysis/Implementation* and Pensacola State *Manufacturing
+  Processes - CNC Machining* (4 cr). Not changed; worth a look if it is ever requested.
+- **`ETS2424C` *Electro-Mechanical Systems* (SPC) is a biomedical equipment course**; the guide's title says so.
+- **`ETM1401C` is published at 75 contact hours** (Chipola: 5 a week), above the validator's expectation for 3 credits.
+
 ## Resolved
 
 *(Nothing yet — items move here with the date and what was decided.)*

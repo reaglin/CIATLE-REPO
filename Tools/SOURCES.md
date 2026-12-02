@@ -26042,3 +26042,45 @@ page → course links `b272_vccs.py`; PDF search `b272_pdf.py`.
 - **`ETD2371`**: PSC, DSC, EFSC, CF, 3 cr; each sets its own solid-modelling prerequisite; CF's leans to modelling.
 - **`ETI1843`**: SFSC, CF, HC, 3 cr, identical description. "Motors and Controls" runs under four numbers (REVIEW_QUEUE 157).
 - **`ETS1511`**: NFC (motors, VFDs, NEC/NEMA) and PHSC (Mechanical Drives I + Electric Motor Control, since 2026-01), 3 cr.
+
+## Batch 273 — scheduled request check (manufacturing, CAD, HMI/SCADA, PLCs, mechatronics), 2026-12-02
+
+Fifteen requests waiting; the first ten in rank order taken (`ETI2411`, `ETD2320`, `ETS1531C`, `ETI2542C`, `ETS2550`,
+`ETS1680C`, `ETS1681C`, `ETS2681C`, `ETS2424C`, `ETM1401C`), none held, none with a REVIEW_QUEUE note, no re-request of a
+declined course. **All ten written, validated clean, pushed and confirmed live**; none declined or held. The live
+`ETD2320C` twin (4 cr / 80 h for every college) **corrected and republished as v1.1** (PBSC and DSC 3, EFSC 4 → 3 / 60).
+Base data sent for all eleven (11 updated, 0 failed). 5 requests still waiting; no career-path requests. Build
+`scratchpad/b273_build.py`; base data `b273_base.py`; live check `b273_check.py`; live records and twin drafts
+`b273_live.py`; page windows `b273_win.py`; FSCJ Coursedog outlines `b273_fscj.py`; VCCS descriptions `b273_vccsdesc.py`.
+(An earlier run today had started this batch and stopped before writing any draft; its scratch files were reused.)
+
+### Source register
+
+- ✅ **FSCJ Coursedog (`b273_fscj.py`) gives the outcomes and an hour-by-unit outline** (ETS1531C 4 × 15, ETS1680C
+  5 × 12, ETS1681C 4 × 15 = 60 h each); public pages `catalog.fscj.edu/courses/<groupId>` (1096231, 1222811, 1222821).
+- ✅ **Valencia** `catalog.valenciacollege.edu/coursedescriptions/coursesoffered/eti/` now answers (6 KB, hour splits
+  shown as "3 2 2"); the search route `catalog.valenciacollege.edu/search/?P=ETI%202542C` gives the same block.
+- ✅ **UWF** `catalog.uwf.edu/search/?P=ETD%202320` (3 sh, Civil Engineering and Construction Management).
+- ✅ **Indian River** smartcatalogiq `.../ets-engineering-technology/2000/ets-2550` (prereq ETS 2676 C, $20 lab fee).
+- ✅ **Pasco-Hernando** 2026-27 `.../etd-engineering-technology-drafting/2000/etd-2320` (45 class hours, lab fee).
+- ✅ **SPC** `courses.spcollege.edu/description/ETS-2424C/expopup`; ✅ **Chipola archived syllabi**
+  `chipola.edu/archived-course-syllabi/etm1401c/` (Amatrol Mechanical Drives 1, course-level outcomes) — the pattern noted
+  for ETI 2622 works for ETM too.
+- ✅ Gulf Coast `courses/ets/index.html`: **no ETS 2680C or 2681C** in the current catalogue (ETS 2604/2604L, 2606C).
+- ✅ VCCS ELE 237 (HMI), ELE 239 (PLCs), MEC 140 (mechatronics), MEC 113 (materials and processes), DRF 231 read.
+- ❌ **FAMU** and **Santa Fe** catalogue searches return 202 with an empty body (bot wall); both written from the
+  statewide inventory. ❌ cisa.gov 403 (left out). O*NET 49-9062, 49-9041, 49-9071, 17-3024.01, 17-3023, 17-3026,
+  51-8031, 51-9161, 19-4021 read (2025 medians, 2025-35 outlooks); 49-2062 does not exist (medical equipment repairers
+  are 49-9062).
+
+### Findings
+
+- **`ETI2411`**: two subjects — FAMU *Manufacturing Process* (materials, traditional and non-traditional processes,
+  machine tools) and Santa Fe *Introduction to Manufacturing* (biomanufacturing, cGMP, cleanrooms; with ETI 2411L; new
+  2026-07-27). Written as two sections.
+- **`ETD2320`**: PHSC (45 class hours) and UWF, 3 cr; `ETD2320C` PBSC 3, DSC 3, EFSC 4.
+- **`ETS2681C`**: Gulf Coast's capstone *Mechatronics II* (prereq EML 2804C) is retired; written as a retired guide. Not
+  the same course as FSCJ's new `ETS1681C` *Mechatronics II* (machine elements, hydraulics, motors).
+- **`ETS2424C`**: SPC's *Electro-Mechanical Systems* is a biomedical equipment course; the title is in the guide's name.
+- **`ETM1401C`**: Chipola, 3 cr at 5 contact hours a week (75), one of four courses in its Pneumatics, Hydraulics and
+  Motors for Industry CCC.

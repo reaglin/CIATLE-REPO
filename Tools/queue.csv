@@ -2829,6 +2829,7 @@ GLY4244C,BIOGEOCHEMISTRY,1,queued,999,2026-09-04T01:12:12Z,,,"UWF build 2026-09-
 INP3004C,INDUSTRIAL PSYCHOLOGY,1,queued,999,2026-09-04T01:12:12Z,,,"HELD batch 178 - inventory carries the C suffix but UWF and FIU both carry INP3004 (no C). Subject is NOT in doubt (industrial/organisational psychology, consistent at both). Third instance of the same class problem after TPA3230C and COP3014C. See REVIEW_QUEUE item 28, which asks for one decision covering all three."
 STA3162C,APPLIED STATISTICS,1,queued,999,2026-09-04T01:12:13Z,,,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 TPA3230C,COSTUME DESIGN,1,queued,999,2026-09-04T01:12:12Z,,,HELD for Ron - batch 173. THREE subjects under one number: UWF TPA3230 = Costume Construction; FGCU TPA3230 = Costume Design; FIU TPA3230 = Costume History; FSU TPA3230 = Costuming I (sewing). Also NO institution carries the C suffix. Statewide title (Costume Design) matches only the FGCU minority reading. See REVIEW_QUEUE item 25.
+ETS2424C,BIOMEDICAL ELECTRONICS,1,pushed,999,2026-12-02T21:12:32Z,2026-12-02T21:12:15Z,2026-12-02T21:12:49Z,(added by reconcile from orphan draft)
 BCN3731C,CONSTRUCTION SAFETY,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T09:53:10Z,2026-09-15T09:53:29Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 BCN4564,CONSTRUCTION MECHANICS II,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T09:53:10Z,2026-09-15T09:53:29Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 CES3100C,STRUCTURAL ANALYSIS,1,pushed,999,2026-09-04T01:12:11Z,2026-09-12T00:45:01Z,2026-09-12T00:45:16Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -2862,11 +2863,15 @@ TPA4045C,COSTUME DESIGN I,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T21:38:44Z
 TPA4077C,SCENE PAINTING,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T21:38:44Z,2026-09-15T21:39:11Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 TTE3004C,TRANSPORTATION ENGINEERING,1,pushed,999,2026-09-04T01:12:12Z,2026-09-12T02:27:38Z,2026-09-12T02:27:51Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 COM4564C,SOCIAL MEDIA MANAGEMENT,1,skipped,999,2026-09-04T01:12:12Z,,,"No PUBLIC carrier: only carrier is Keiser (private), and the public-institution scope rule applies. Guide written at the bare number COM4564 (UWF), same statewide title and description."
-ETD1320,Introduction to CAD (AutoCAD),,pushed,1000,2026-12-02T16:07:51Z,2026-12-02T16:07:43Z,2026-12-02T16:07:53Z,(added by reconcile from orphan draft)
-ETD2371,Additive Manufacturing (3D Printing),,pushed,1000,2026-12-02T16:07:51Z,2026-12-02T16:07:43Z,2026-12-02T16:07:54Z,(added by reconcile from orphan draft)
-ETI1701,Industrial Safety,,pushed,1000,2026-12-02T16:07:51Z,2026-12-02T16:07:43Z,2026-12-02T16:07:54Z,(added by reconcile from orphan draft)
-ETI1843,Motors and Controls,,pushed,1000,2026-12-02T16:07:51Z,2026-12-02T16:07:43Z,2026-12-02T16:07:54Z,(added by reconcile from orphan draft)
-ETS1511,Motors and Controls,,pushed,1000,2026-12-02T16:07:51Z,2026-12-02T16:07:43Z,2026-12-02T16:07:54Z,(added by reconcile from orphan draft)
+ETD2320,Computer Aided Drafting I (AutoCAD),,pushed,1000,2026-12-02T21:12:30Z,2026-12-02T21:12:15Z,2026-12-02T21:12:49Z,(added by reconcile from orphan draft)
+ETI2411,Manufacturing Process,,pushed,1000,2026-12-02T21:12:31Z,2026-12-02T21:12:15Z,2026-12-02T21:12:50Z,(added by reconcile from orphan draft)
+ETI2542C,Industry 4.0 and Automation Control with PLCs,,pushed,1000,2026-12-02T21:12:31Z,2026-12-02T21:12:15Z,2026-12-02T21:12:50Z,(added by reconcile from orphan draft)
+ETM1401C,Mechanical Drive Systems,,pushed,1000,2026-12-02T21:12:31Z,2026-12-02T21:12:15Z,2026-12-02T21:12:50Z,(added by reconcile from orphan draft)
+ETS1531C,Human Machine Interface and Systems Graphics,,pushed,1000,2026-12-02T21:12:32Z,2026-12-02T21:12:15Z,2026-12-02T21:12:50Z,(added by reconcile from orphan draft)
+ETS1680C,Mechatronics I,,pushed,1000,2026-12-02T21:12:32Z,2026-12-02T21:12:15Z,2026-12-02T21:12:50Z,(added by reconcile from orphan draft)
+ETS1681C,Mechatronics II,,pushed,1000,2026-12-02T21:12:32Z,2026-12-02T21:12:15Z,2026-12-02T21:12:51Z,(added by reconcile from orphan draft)
+ETS2550,SCADA Systems,,pushed,1000,2026-12-02T21:12:32Z,2026-12-02T21:12:15Z,2026-12-02T21:12:51Z,(added by reconcile from orphan draft)
+ETS2681C,Mechatronics II (retired),,pushed,1000,2026-12-02T21:12:32Z,2026-12-02T21:12:15Z,2026-12-02T21:12:51Z,(added by reconcile from orphan draft)
 ACG2021,Principles of Financial Accounting,,pushed,1000,2026-10-01T21:24:02Z,2026-10-01T21:23:56Z,2026-10-01T21:24:10Z,(added by reconcile from orphan draft)
 ACG2061,Computers and Accounting,,pushed,1000,2026-11-24T22:55:33Z,2026-11-24T22:54:31Z,2026-11-24T22:56:06Z,(added by reconcile from orphan draft)
 ACG2071,Managerial Accounting,,pushed,1000,2026-11-22T16:43:31Z,2026-11-22T16:43:10Z,2026-11-22T16:43:39Z,(added by reconcile from orphan draft)
@@ -3058,6 +3063,8 @@ ESI3312,Deterministic Operations Research,,pushed,1000,2026-09-18T11:00:38Z,2026
 ESI4221,Industrial Quality Control,,pushed,1000,2026-09-18T11:00:38Z,2026-09-18T10:58:43Z,2026-09-18T11:00:54Z,(added by reconcile from orphan draft)
 ETC2207,Construction Planning and Estimating,,pushed,1000,2026-05-04T00:33:00Z,2026-05-02T10:28:02Z,2026-05-02T10:28:02.763426+00:00,(added by reconcile from orphan draft)
 ETD1100,Engineering Drawing (ETD1100),,pushed,1000,2026-05-04T00:33:00Z,2026-05-02T10:28:03Z,2026-05-02T10:28:03.463489+00:00,(added by reconcile from orphan draft)
+ETD1320,Introduction to CAD (AutoCAD),,pushed,1000,2026-12-02T16:07:51Z,2026-12-02T16:07:43Z,2026-12-02T16:07:53Z,(added by reconcile from orphan draft)
+ETD2371,Additive Manufacturing (3D Printing),,pushed,1000,2026-12-02T16:07:51Z,2026-12-02T16:07:43Z,2026-12-02T16:07:54Z,(added by reconcile from orphan draft)
 ETD2390,3D AutoCAD / Revit,,pushed,1000,2026-05-04T00:33:00Z,2026-05-02T10:29:08Z,2026-05-02T10:29:08.380869+00:00,(added by reconcile from orphan draft)
 ETG2530,Strength of Materials I,,pushed,1000,2026-05-04T00:33:00Z,2026-05-02T10:55:12Z,2026-05-02T10:55:12.312760+00:00,(added by reconcile from orphan draft)
 ETI0481,Production Worker,,pushed,1000,2026-05-04T00:33:00Z,2026-05-02T11:06:04Z,2026-05-04T00:33:40Z,(added by reconcile from orphan draft)
@@ -3071,7 +3078,9 @@ ETI1152C,Mechanical Measurement and Instrumentation,,pushed,1000,2026-12-01T02:1
 ETI1172,Introduction to Quality Assurance (Biotechnology: Quality Systems and Regulatory Affairs),,pushed,1000,2026-12-02T12:34:37Z,2026-12-02T12:34:20Z,2026-12-02T12:34:52Z,(added by reconcile from orphan draft)
 ETI1420,Manufacturing Processes and Materials,,pushed,1000,2026-12-02T13:36:40Z,2026-12-02T13:36:01Z,2026-12-02T13:36:45Z,(added by reconcile from orphan draft)
 ETI1622,Concepts of Lean and Six Sigma,,pushed,1000,2026-12-02T12:59:36Z,2026-12-02T12:59:31Z,2026-12-02T12:59:39Z,(added by reconcile from orphan draft)
+ETI1701,Industrial Safety,,pushed,1000,2026-12-02T16:07:51Z,2026-12-02T16:07:43Z,2026-12-02T16:07:54Z,(added by reconcile from orphan draft)
 ETI1710,Occupational Safety,,pushed,1000,2026-12-02T13:36:40Z,2026-12-02T13:36:01Z,2026-12-02T13:36:45Z,(added by reconcile from orphan draft)
+ETI1843,Motors and Controls,,pushed,1000,2026-12-02T16:07:51Z,2026-12-02T16:07:43Z,2026-12-02T16:07:54Z,(added by reconcile from orphan draft)
 ETI1949,Co-Op Education Training Assignment in Manufacturing,,pushed,1000,2026-05-06T11:24:57Z,2026-05-02T11:38:39Z,2026-05-02T11:38:39.324217+00:00,(added by reconcile from orphan draft)
 ETI2110,Introduction to Quality Assurance,,pushed,1000,2026-05-04T00:33:00Z,2026-05-02T11:42:26Z,2026-05-02T11:42:26.475444+00:00,(added by reconcile from orphan draft)
 ETI2151C,Process Metrology,,pushed,1000,2026-12-01T01:40:16Z,2026-12-01T01:39:34Z,2026-12-01T01:40:34Z,(added by reconcile from orphan draft)
@@ -3093,6 +3102,7 @@ ETM3311C,Fluid Mechanics II,,pushed,1000,2026-12-01T01:40:16Z,2026-12-01T01:39:3
 ETM3312,Applied Fluid Mechanics,,pushed,1000,2026-12-01T01:40:16Z,2026-12-01T01:39:34Z,2026-12-01T01:40:35Z,(added by reconcile from orphan draft)
 ETM3316,Hydraulics (Hydrostatic Forces),,pushed,1000,2026-10-02T20:43:23Z,2026-10-02T20:43:13Z,2026-10-02T20:43:45Z,(added by reconcile from orphan draft)
 ETP4240,Power Systems,,pushed,1000,2026-09-03T18:52:01Z,2026-09-03T18:51:56Z,2026-09-03T18:52:14Z,(added by reconcile from orphan draft)
+ETS1511,Motors and Controls,,pushed,1000,2026-12-02T16:07:51Z,2026-12-02T16:07:43Z,2026-12-02T16:07:54Z,(added by reconcile from orphan draft)
 ETS1520,Instrumentation Fundamentals,,pushed,1000,2026-12-01T01:40:16Z,2026-12-01T01:39:34Z,2026-12-01T01:40:35Z,(added by reconcile from orphan draft)
 ETS1535,Automated Process Control,,pushed,1000,2026-12-01T01:40:16Z,2026-12-01T01:39:34Z,2026-12-01T01:40:35Z,(added by reconcile from orphan draft)
 ETS1539C,Instrumentation Systems Safety,,pushed,1000,2026-12-01T02:16:59Z,2026-12-01T02:16:49Z,2026-12-01T02:17:04Z,(added by reconcile from orphan draft)
