@@ -23,14 +23,20 @@
 .PARAMETER CheckOnly
   List what is waiting, offer the held decisions, and stop. Claude is not started.
 
+.PARAMETER Unattended
+  For the scheduled 4 AM run (Task Scheduler task "FCR check-requests (daily 4 AM)"): never asks
+  anything. Held requests are listed, not decided; decide them later with decide-requests.cmd.
+
 .EXAMPLE
   .\check_requests.ps1                 # the normal check
   .\check_requests.ps1 -Batch 5
   .\check_requests.ps1 -CheckOnly
+  .\check_requests.ps1 -Unattended    # the scheduled run: no questions
 #>
 param(
     [int]$Batch = 10,
-    [switch]$CheckOnly
+    [switch]$CheckOnly,
+    [switch]$Unattended
 )
 
 $ErrorActionPreference = 'Stop'
@@ -53,6 +59,10 @@ $held = @($guides.items | Where-Object { $_.status -eq 'Held' })
 
 function Invoke-HeldDecisions {
     if ($held.Count -eq 0) { return }
+    if ($Unattended) {
+        Write-Host "On hold for your decision: $((@($held | ForEach-Object { $_.courseId })) -join ', '). Run decide-requests.cmd to decide them." -ForegroundColor Yellow
+        return
+    }
     Push-Location $Tools
     try { python guide_requests.py decide } finally { Pop-Location }
 }
