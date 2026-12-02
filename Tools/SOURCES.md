@@ -25968,3 +25968,39 @@ listed checks `b270_live.py`, `b270_listed.py`; live guide as text `b270_dump.py
   lean and MSSC CPT at PHSC). Seminole State carries both `ETI1420` and `ETI1420C` at 3 cr under one title.
 - **`ETI1710`**: NWFSC only (3 cr, 3 lecture hours, every term), statewide label *Observed Safety Engineering*; limited-information
   guide pointing to `ETI1701` Industrial Safety (21 carriers). Florida has no state OSHA plan; workers' compensation is ch. 440 F.S.
+
+## Batch 271 — scheduled request check (five robotics guides), 2026-12-02
+
+Five requests waiting (`ETS2676`, `ETS1633C`, `ETS1633`, `ETS1603`, `ETS2604L`), none held; `ETS2604L` was mentioned in
+REVIEW_QUEUE 155 (informational). No re-request of a declined course. **All five written, validated clean (after one fix:
+`ETS1633` needed its former carrier in `offering_notes.offerings`), pushed and confirmed live**; none declined or held. Base
+data sent for all five (5 updated, 0 failed; `ETS1633` title and hours only, `replaceOfferings: false`). 0 requests waiting
+at the end; no career-path requests. Build `scratchpad/b271_build.py` on `b262_common.py`; base data `b271_base.py`; live
+checks `b271_live.py`; FSCJ Coursedog full record (outcomes, outline hours) `b271_fscj.py`; page text after keywords
+`b271_fetch.py`; statewide inventory lookup by course code `b271_inv.py`; cache regex search `b271_cache.py`.
+
+### Source register
+
+- ✅✅ **`docs/All_StatewideInventory.xlsx` answers a course with no flat-file carrier.** `scratchpad/b271_inv.py "ETS 1633"`
+  (column D is the course code, `"PFX NNNN"` with a space) gave PHSC's title, prerequisite, description and objectives for a
+  number the SCNS flat file no longer lists. It also carries filed objectives and textbooks (IRSC `ETS 2676`).
+- ✅ **FSCJ Coursedog** (`coursedog.py find fscj ETS1633C`, cache current): `customFields.4NUhC` = outcomes,
+  `jz9Ff` = topic outline with hours per unit, `XpDln` = weekly hours, `preRequisites`, `applicablePrograms`. Public
+  page `catalog.fscj.edu/courses/<courseGroupId>` (1222801 for ETS1633C) answers 200.
+- ✅ **Indian River** `irsc.smartcatalogiq.com/en/current/.../ets-engineering-technology/2000/ets-2676`; ❌ the `2026-2027`
+  path 404s, use `current`.
+- ✅ Gulf Coast `courses/ets/` page (ETS 1603, 2604, 2604L). ✅ PHSC 2025-26 ETS list and ETS 1535; ❌ PHSC `ets-1633` 404
+  in 2023-24 through 2026-27.
+- ✅ O*NET 17-3024.01, OSHA robotics, Sinclair EGR 2252 re-read. ❌ `nc3.net` answers 202 with an empty body (left out).
+
+### Findings
+
+- **`ETS1633`**: retired; Pasco-Hernando only (prereq ETS 1542), process control, PLCs and CIM with robotics. Not the
+  same course as FSCJ's `ETS1633C` (REVIEW_QUEUE 156).
+- **`ETS1633C`**: FSCJ, 3 cr / 60 h published, prereqs ETS 1542C and ETS 1603C, A.S.; NC3 Festo certifications in the
+  outline (Sensors, Applied Robotics, Mechatronics).
+- **`ETS1603`**: Gulf Coast, 3 cr, 3 lecture hours, fall; description nearly identical to FSCJ's `ETS1603C`. Nine
+  `ETS1603C` carriers: 3 cr except LSSC 2 and MDC 4.
+- **`ETS2604L`**: Gulf Coast, 2 cr, 4 lab hours, corequisite ETS 2604 (1 cr), prerequisite ETS 1603.
+- **`ETS2676`**: Indian River only, effective 2026-08-15, prereq ETS 2542 (C), $20 lab fee; small-platform robotics
+  (motors, encoders, IR/ultrasonic, PID); text M. Miller, *Robots and Robotics* (McGraw Hill, 1st ed.).

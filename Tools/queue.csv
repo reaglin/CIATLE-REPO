@@ -2839,6 +2839,7 @@ DIG2040C,HISTORY OF VIDEO GAMES,1,pushed,999,2026-11-24T22:55:39Z,2026-11-24T22:
 EEL3004C,LINEAR CIRCUITS I,1,pushed,999,2026-11-21T22:42:53Z,2026-11-21T22:42:21Z,2026-11-21T22:42:59Z,(added by reconcile from orphan draft)
 EEL4242C,POWER ELECTRONIC CIRCUITS,1,pushed,999,2026-11-21T22:14:20Z,2026-11-21T22:14:15Z,2026-11-21T22:14:23Z,(added by reconcile from orphan draft)
 ENV4514C,WATER & WASTEWATER ENGINEERING,1,pushed,999,2026-09-04T01:12:12Z,2026-09-12T02:07:07Z,2026-09-12T02:07:22Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
+ETS1633C,APPLIED ROBOTICS,1,pushed,999,2026-12-02T13:50:55Z,2026-12-02T13:50:53Z,2026-12-02T13:50:57Z,(added by reconcile from orphan draft)
 ETS2520C,PROCESS MANAGEMENT FUNDAMENTALS,1,pushed,999,2026-12-01T01:40:17Z,2026-12-01T01:39:34Z,2026-12-01T01:40:33Z,(added by reconcile from orphan draft)
 ETS2530C,PROCESS CONTROL TECHNOLOGY,1,pushed,999,2026-12-01T02:17:00Z,2026-12-01T02:16:49Z,2026-12-01T02:17:04Z,(added by reconcile from orphan draft)
 ETS2550C,SCADA SYSTEMS,1,pushed,999,2026-11-02T18:57:30Z,2026-11-02T18:54:42Z,2026-11-02T19:07:35Z,(added by reconcile from orphan draft)
@@ -2861,10 +2862,6 @@ TPA4045C,COSTUME DESIGN I,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T21:38:44Z
 TPA4077C,SCENE PAINTING,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T21:38:44Z,2026-09-15T21:39:11Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 TTE3004C,TRANSPORTATION ENGINEERING,1,pushed,999,2026-09-04T01:12:12Z,2026-09-12T02:27:38Z,2026-09-12T02:27:51Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 COM4564C,SOCIAL MEDIA MANAGEMENT,1,skipped,999,2026-09-04T01:12:12Z,,,"No PUBLIC carrier: only carrier is Keiser (private), and the public-institution scope rule applies. Guide written at the bare number COM4564 (UWF), same statewide title and description."
-ETI1420,Manufacturing Processes and Materials,,pushed,1000,2026-12-02T13:36:40Z,2026-12-02T13:36:01Z,2026-12-02T13:36:45Z,(added by reconcile from orphan draft)
-ETI1710,Occupational Safety,,pushed,1000,2026-12-02T13:36:40Z,2026-12-02T13:36:01Z,2026-12-02T13:36:45Z,(added by reconcile from orphan draft)
-ETS2527,Electromechanical Components and Mechanisms,,pushed,1000,2026-12-02T13:36:40Z,2026-12-02T13:36:01Z,2026-12-02T13:36:45Z,(added by reconcile from orphan draft)
-ETS2604,Robotics Applications,,pushed,1000,2026-12-02T13:36:40Z,2026-12-02T13:36:01Z,2026-12-02T13:36:45Z,(added by reconcile from orphan draft)
 ACG2021,Principles of Financial Accounting,,pushed,1000,2026-10-01T21:24:02Z,2026-10-01T21:23:56Z,2026-10-01T21:24:10Z,(added by reconcile from orphan draft)
 ACG2061,Computers and Accounting,,pushed,1000,2026-11-24T22:55:33Z,2026-11-24T22:54:31Z,2026-11-24T22:56:06Z,(added by reconcile from orphan draft)
 ACG2071,Managerial Accounting,,pushed,1000,2026-11-22T16:43:31Z,2026-11-22T16:43:10Z,2026-11-22T16:43:39Z,(added by reconcile from orphan draft)
@@ -3067,7 +3064,9 @@ ETI1110,Introduction to Quality Assurance,,pushed,1000,2026-12-02T12:59:36Z,2026
 ETI1151,Instrument Techniques and Measurement,,pushed,1000,2026-12-01T01:40:16Z,2026-12-01T01:39:34Z,2026-12-01T01:40:33Z,(added by reconcile from orphan draft)
 ETI1152C,Mechanical Measurement and Instrumentation,,pushed,1000,2026-12-01T02:16:59Z,2026-12-01T02:16:49Z,2026-12-01T02:17:04Z,(added by reconcile from orphan draft)
 ETI1172,Introduction to Quality Assurance (Biotechnology: Quality Systems and Regulatory Affairs),,pushed,1000,2026-12-02T12:34:37Z,2026-12-02T12:34:20Z,2026-12-02T12:34:52Z,(added by reconcile from orphan draft)
+ETI1420,Manufacturing Processes and Materials,,pushed,1000,2026-12-02T13:36:40Z,2026-12-02T13:36:01Z,2026-12-02T13:36:45Z,(added by reconcile from orphan draft)
 ETI1622,Concepts of Lean and Six Sigma,,pushed,1000,2026-12-02T12:59:36Z,2026-12-02T12:59:31Z,2026-12-02T12:59:39Z,(added by reconcile from orphan draft)
+ETI1710,Occupational Safety,,pushed,1000,2026-12-02T13:36:40Z,2026-12-02T13:36:01Z,2026-12-02T13:36:45Z,(added by reconcile from orphan draft)
 ETI1949,Co-Op Education Training Assignment in Manufacturing,,pushed,1000,2026-05-06T11:24:57Z,2026-05-02T11:38:39Z,2026-05-02T11:38:39.324217+00:00,(added by reconcile from orphan draft)
 ETI2110,Introduction to Quality Assurance,,pushed,1000,2026-05-04T00:33:00Z,2026-05-02T11:42:26Z,2026-05-02T11:42:26.475444+00:00,(added by reconcile from orphan draft)
 ETI2151C,Process Metrology,,pushed,1000,2026-12-01T01:40:16Z,2026-12-01T01:39:34Z,2026-12-01T01:40:34Z,(added by reconcile from orphan draft)
@@ -3094,8 +3093,14 @@ ETS1535,Automated Process Control,,pushed,1000,2026-12-01T01:40:16Z,2026-12-01T0
 ETS1539C,Instrumentation Systems Safety,,pushed,1000,2026-12-01T02:16:59Z,2026-12-01T02:16:49Z,2026-12-01T02:17:04Z,(added by reconcile from orphan draft)
 ETS1540,Industrial Applications Using PLCs and Robotics,,pushed,1000,2026-12-01T13:25:04Z,2026-12-01T13:25:01Z,2026-12-01T13:25:09Z,(added by reconcile from orphan draft)
 ETS1542,Introduction to Programmable Logic Controllers,,pushed,1000,2026-11-21T23:13:09Z,2026-11-21T23:13:01Z,2026-11-21T23:13:12Z,(added by reconcile from orphan draft)
+ETS1603,Introduction to Robotics,,pushed,1000,2026-12-02T13:50:55Z,2026-12-02T13:50:53Z,2026-12-02T13:50:57Z,(added by reconcile from orphan draft)
+ETS1633,Industrial Applications Using PLC and Robotics,,pushed,1000,2026-12-02T13:50:55Z,2026-12-02T13:50:53Z,2026-12-02T13:50:57Z,(added by reconcile from orphan draft)
+ETS2527,Electromechanical Components and Mechanisms,,pushed,1000,2026-12-02T13:36:40Z,2026-12-02T13:36:01Z,2026-12-02T13:36:45Z,(added by reconcile from orphan draft)
 ETS2542,Programmable Logic Controllers I,,pushed,1000,2026-11-21T23:13:09Z,2026-11-21T23:13:01Z,2026-11-21T23:13:12Z,(added by reconcile from orphan draft)
 ETS2544,Programmable Logic Controllers II,,pushed,1000,2026-11-21T23:13:09Z,2026-11-21T23:13:01Z,2026-11-21T23:13:12Z,(added by reconcile from orphan draft)
+ETS2604,Robotics Applications,,pushed,1000,2026-12-02T13:36:40Z,2026-12-02T13:36:01Z,2026-12-02T13:36:45Z,(added by reconcile from orphan draft)
+ETS2604L,Robotics Applications Lab (Capstone),,pushed,1000,2026-12-02T13:50:55Z,2026-12-02T13:50:53Z,2026-12-02T13:50:57Z,(added by reconcile from orphan draft)
+ETS2676,Introduction to Robotics,,pushed,1000,2026-12-02T13:50:55Z,2026-12-02T13:50:53Z,2026-12-02T13:50:58Z,(added by reconcile from orphan draft)
 ETS2940,Biomedical Engineering Technology Internship,,pushed,1000,2026-05-06T11:24:58Z,2026-05-02T14:39:32Z,2026-05-02T14:39:32.841432+00:00,(added by reconcile from orphan draft)
 ETS3543,Programmable Logic Controllers,,pushed,1000,2026-05-04T00:33:01Z,2026-05-02T14:43:58Z,2026-05-02T14:43:58.353700+00:00,(added by reconcile from orphan draft)
 ETS3543L,Introduction to Programmable Logic Controllers Lab,,pushed,1000,2026-11-24T22:55:43Z,2026-11-24T22:54:08Z,2026-11-24T22:56:10Z,(added by reconcile from orphan draft)

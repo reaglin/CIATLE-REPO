@@ -27,9 +27,9 @@ continues around every one of them.
 | | Count |
 |---|---|
 | ⏳ **Awaiting a decision from Ron** | **93** |
-| Informational — recorded, no decision needed | 31 |
+| Informational — recorded, no decision needed | 32 |
 | ✅ Resolved | 31 |
-| **Total items** | **155** |
+| **Total items** | **156** |
 
 ---
 
@@ -131,7 +131,7 @@ continues around every one of them.
 | **133** | ℹ️ Power electronics under four numbers; UF prints a prerequisite that does not exist; UWF dropped `EEL4610` (batch 248) |
 | **143** | `STA3024` — one number, two subjects: Statistics II vs SAS programming (found 2026-11-23, batch 254) — **split candidate** |
 
-### Informational — no decision needed (31)
+### Informational — no decision needed (32)
 
 | # | Item |
 |---|---|
@@ -166,6 +166,7 @@ continues around every one of them.
 | 153 | ℹ️ Batch 265 findings (informational, found 2026-12-01) |
 | 154 | ℹ️ Batch 266 findings (informational, found 2026-12-01) |
 | 155 | ℹ️ Batch 270 findings (informational, found 2026-12-02) |
+| 156 | ℹ️ Batch 271 findings (informational, found 2026-12-02) |
 
 ### ✅ Resolved (31)
 
@@ -4206,6 +4207,21 @@ None blocks anything; points for Ron when convenient.
   Safety*; Florida's widely carried course on that subject is `ETI1701` (21 colleges, no guide yet).
 - **Pasco-Hernando's `ETI1420` is a manufacturing-operations course** (lean, Six Sigma, supply chain, MSSC CPT), not
   the materials-and-processes course the other carriers describe. Shown in the guide's emphasis table.
+
+## 156. ℹ️ Batch 271 findings (informational, found 2026-12-02)
+
+None blocks anything; points for Ron when convenient.
+
+- **`ETS1633` has no current carrier.** It was Pasco-Hernando's *Industrial Applications Using PLC and Robotics* (statewide
+  inventory); PHSC's 2023-24 to 2026-27 catalogues do not list it and the SCNS flat file has no row. Published as a
+  **retired** limited-information guide pointing to PHSC's `ETS1535` and to `ETS1603C`/`ETS2604`/`ETS1633C`. The course
+  record is still active; whether to set `isActive: false` is Ron's call (a guide now hangs on it, and the request came in).
+- **`ETS1633` and `ETS1633C` are different courses** (PHSC process control and CIM vs FSCJ applied robotics). Both guides
+  say so.
+- **`ETS1603` (Gulf Coast, 3 lecture hours) uses nearly the same description as FSCJ's `ETS1603C`**: same subject, lecture
+  packaging. Written as a packaging note, not a divergence.
+- **`ETS2676` (Indian River, new August 2026) starts from small robotic platforms** (DC motors, encoders, IR and
+  ultrasonic sensing, PID), not the industrial arm `ETS1603C` teaches; the guide says transfer is by content.
 
 ## Resolved
 
