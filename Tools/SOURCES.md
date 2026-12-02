@@ -25929,3 +25929,42 @@ written, validated clean, pushed and confirmed live**; none declined or held. Ba
   lean; the 2019-20 entry described lean. Looks like a catalogue copy error; the guide flags it and tells students to ask.
 - **`EIN4172`**: USF's version covers ISO 9000 **and ISO 14000** (summer elective); FAMU-FSU's is ISO 9001 only (one of the IE
   electives; earlier run as Selected Topics EIN 4936, so older transcripts may show that number).
+
+## Batch 270 — scheduled request check (four guides and one correction), 2026-12-02
+
+Four requests waiting (`ETS2604`, `ETS2527`, `ETI1710`, `ETI1420`), none held, no REVIEW_QUEUE item, no re-request of a declined
+course. **All four written, validated clean, pushed and confirmed live**; none declined or held. **`ETI1420C` corrected and
+republished (v1.1)** from 4 cr / 80 h to 3 / 60 (the 4 was Keiser's, a private carrier). Base data sent for all five (5 updated,
+0 failed). 0 requests waiting at the end; no career-path requests. Build `scratchpad/b270_build.py` on `b262_common.py`; base data
+`b270_base.py`; flat-file rows with institution names `b270_look.py`; Coursedog caches by id `b270_cache.py`; page fetch with a
+browser UA and keyword context `b270_fetch.py`; every match in one PDF (or `PAGE` to print pages) `b270_pdfall.py`; live and
+listed checks `b270_live.py`, `b270_listed.py`; live guide as text `b270_dump.py`.
+
+### Source register
+
+- ✅ **Hillsborough 2026-27 catalogue**: `hcfl.edu/doc/2026-2027-hc-catalog` redirects to
+  `hcfl.edu/sites/default/files/docs/2026-07/2026-2027_HC_Catalog_508_0.pdf` (343 pp.; descriptions p.259 ETI 1420, p.261 ETS 2527
+  and ETS 2604; programmes pp.139, 164, 174, 182). ⚠ `scratchpad/b260dl/hc.pdf` is the **2025-26** edition, not 2026-27.
+- ✅ North Florida 2026-27 PDF (`b249`) p.233 ETS 2527. ✅ St. Petersburg 2024-25 PDF (`b260dl/spc.pdf`) p.358 ETI 1420.
+- ✅ Gulf Coast `courses/ets/` and `courses/eti/` pages; ✅ Seminole State `seminolestate.edu/catalog/courses/ets2604` (❌ `eti1420`
+  404); ✅ SCF Banner course detail for ETS 2604; ✅ Daytona State, Pensacola State and PHSC smartcatalogs for ETI 1420.
+- ✅ **O*NET summaries answer plain requests** (`onetonline.org/link/summary/<soc>`: 17-3024.00/.01, 17-3026.01, 49-9041.00,
+  19-5011.00, 19-5012.00; 2025 wages, 2025-35 projections). ❌ **BLS OOH 403 to requests with a browser UA** this run (WebFetch got
+  the industrial machinery mechanics page: $64,100, +14%, high school diploma).
+- ✅ OSHA robotics page and Technical Manual IV-4; 29 CFR 1910.147 and 1910.219; outreach, safety-management, recordkeeping and
+  Florida area-office pages; Florida DFS Division of Workers' Compensation; MSSC CPT 4.0.
+- ✅ Outside courses read: Sinclair EGR 2252; PCC MT 155 (CCOG); VCCS MEC 112 and SAF 126 (`courses.vccs.edu/courses/<ID>-<Title>`);
+  QCC MT-122; IVCC MET 1202. ❌ NCTC RBTC 1305 404, HFCC TAMT-110 404, MIT OCW 2.008 and 2.810 404, cdc.gov NIOSH 403,
+  automate.org 403, Broward 403.
+
+### Findings
+
+- **`ETS2604`**: one statewide record with `ETS2604C` (SJR, VC, SPC, SFC); **Gulf Coast splits it 1 + 2** with `ETS2604L` (capstone
+  lab, 4 lab hours). Seminole State requires ETS 1535C. Hillsborough uses it in the Automation and Mechatronics CCCs.
+- ⚠ **`ETS2527` is taught as mechanical power transmission** (Hillsborough and North Florida, identical text) despite its
+  "electromechanical" title; the live `ETS2527C` guide describes motors and controls (REVIEW_QUEUE 155). FSCJ's cached `ETS2527C`
+  outline is a capstone across mechanical, fluid power, PLCs, motors and robotics; FSCJ is no longer a flat-file carrier.
+- **`ETI1420`**: 13 carriers, all 3 cr, three emphases (materials and processes; processes only at Gulf Coast and NWFSC; operations,
+  lean and MSSC CPT at PHSC). Seminole State carries both `ETI1420` and `ETI1420C` at 3 cr under one title.
+- **`ETI1710`**: NWFSC only (3 cr, 3 lecture hours, every term), statewide label *Observed Safety Engineering*; limited-information
+  guide pointing to `ETI1701` Industrial Safety (21 carriers). Florida has no state OSHA plan; workers' compensation is ch. 440 F.S.

@@ -27,9 +27,9 @@ continues around every one of them.
 | | Count |
 |---|---|
 | ⏳ **Awaiting a decision from Ron** | **93** |
-| Informational — recorded, no decision needed | 30 |
+| Informational — recorded, no decision needed | 31 |
 | ✅ Resolved | 31 |
-| **Total items** | **154** |
+| **Total items** | **155** |
 
 ---
 
@@ -131,7 +131,7 @@ continues around every one of them.
 | **133** | ℹ️ Power electronics under four numbers; UF prints a prerequisite that does not exist; UWF dropped `EEL4610` (batch 248) |
 | **143** | `STA3024` — one number, two subjects: Statistics II vs SAS programming (found 2026-11-23, batch 254) — **split candidate** |
 
-### Informational — no decision needed (30)
+### Informational — no decision needed (31)
 
 | # | Item |
 |---|---|
@@ -165,6 +165,7 @@ continues around every one of them.
 | 152 | ℹ️ Batch 264 findings (informational, found 2026-12-01) |
 | 153 | ℹ️ Batch 265 findings (informational, found 2026-12-01) |
 | 154 | ℹ️ Batch 266 findings (informational, found 2026-12-01) |
+| 155 | ℹ️ Batch 270 findings (informational, found 2026-12-02) |
 
 ### ✅ Resolved (31)
 
@@ -4187,6 +4188,24 @@ None blocks anything; points for Ron when convenient.
   programme page titles it *Scripting for the Web* where SCNS has *CGI Programming for the Web*.
 - **`MUT1242`**: Daytona State adds `MUT1242C` in its 2026–2027 catalogue; IRSC and Seminole State list no MUT1242.
   Miami Dade's competencies give 1–2 credits.
+
+## 155. ℹ️ Batch 270 findings (informational, found 2026-12-02)
+
+None blocks anything; points for Ron when convenient.
+
+- ✅ **`ETI1420C` corrected and republished (v1.1): 4 credits / 80 hours → 3 / 60.** The 4 came from Keiser, a private
+  carrier; all seven public carriers list 3. A line naming them was added to the guide; the course record was resent.
+- ⚠ **`ETS2527C`'s live guide may describe the wrong half of the subject.** It is written around motors, relays,
+  solenoids and sensors. Both catalogues that describe the bare `ETS2527` (Hillsborough, North Florida) teach
+  mechanical power transmission only (gears, belts, chains, alignment). The `C` carriers' own descriptions (St. Johns
+  River, Santa Fe) were not read (catalogues 403). The new `ETS2527` guide states the difference. **Decision for Ron:**
+  leave it, or have the `C` guide rewritten once a St. Johns River or Santa Fe description is obtained.
+- **`ETS2604` at Gulf Coast is 1 credit** with a 2-credit corequisite lab, `ETS 2604L` (capstone, 4 lab hours), the
+  only `ETS2604L` carrier; the pair equals the 3-credit form. `ETS2604L` is not listed on the site.
+- **`ETI1710`'s statewide title is *Observed Safety Engineering*** while its one carrier (NWFSC) teaches *Occupational
+  Safety*; Florida's widely carried course on that subject is `ETI1701` (21 colleges, no guide yet).
+- **Pasco-Hernando's `ETI1420` is a manufacturing-operations course** (lean, Six Sigma, supply chain, MSSC CPT), not
+  the materials-and-processes course the other carriers describe. Shown in the guide's emphasis table.
 
 ## Resolved
 
