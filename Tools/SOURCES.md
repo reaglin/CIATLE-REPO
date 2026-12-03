@@ -26206,3 +26206,48 @@ failed). 15 requests waiting at the end; no career-path requests. Build `scratch
   and Lindsay text.
 - **`ETI2170`** (Santa Fe, eff. 2026-07-27): biotech QA and regulatory affairs, 3 cr / 3 h, in two A.S. programmes.
 - **`ETI1121`** (FSCJ): NDT survey, 45 h (outline hours sum to 45), Aviation Maintenance Management A.S. students only.
+
+## Batch 277 — scheduled request check (Six Sigma, robotics, linear algebra, algebra, CAD), 2026-12-03
+
+Seventeen requests waiting; the first ten taken in rank order (`ETI2619`, `ETS2633C`, `MAS1305`, `MAS2103`, `MAS4156`,
+`MAS5331`, `MAS6333`, `MAS2930`, `MAS4115`, `ETD2340`), none held, none with a REVIEW_QUEUE note, no re-request of a declined
+course. **All ten written, validated (0 FAIL), pushed and confirmed live**; none declined or held. Base data sent for all ten
+(10 updated, 0 failed). 7 requests waiting at the end; no career-path requests. Build `scratchpad/b277_build.py`; base data
+`b277_base.py`; cache lookup `b277_cache.py` (FAU, FSU, FIU, FSCJ, NWFSC, UCF); outside links `b277_links.py`; live check
+`b277_live.py`.
+
+### Source register
+
+- ✅ **Statewide inventory** (`b271_inv.py`) had descriptions, outcomes and texts for seven of the ten; `MAS1305`, `MAS5331` and
+  `MAS2930` title and credits only.
+- ✅ **FAU Coursedog cache**: `MAS2103` (Matrix Theory and an Honors College version under one number; repeatable to 6),
+  `MAS6333`, `MAS5311`/`MAS5312`. ❌ No `MAS1305` in FAU's catalogue.
+- ✅ **FSU Coursedog cache**: `MAS5331` and `MAS5332` **Inactive**; `MAS5311`/`MAS5312` Abstract Algebra I/II active.
+- ✅ **UNF course cache 2026-27**: MAS 4156 (GM) Vector Analysis, prereq MAC 2313.
+- ✅ **UF** `catalog.ufl.edu/search/?P=MAS%204115` and `/UGRD/courses/mathematics/` (MAS 4115; Data Science B.S.; Build-AI).
+  ❌ MAS 4156: "Results not found", and not on the mathematics page.
+- ❌ **UCF catalogue cache** has no MAS 2930. `www.sciences.ucf.edu/math/` 404s; `www.ucf.edu/catalog/` used instead.
+- ✅ **Palm Beach State smartcatalogiq** lowercase path `.../catalog/courses/ets-engineering/2000/ets2633c/` (and ets2606c):
+  description, prerequisite, credits, no hours. ❌ The uppercase `/Catalog/Courses/ETS-…/ETS2633C` form 404s.
+- ✅ **Pasco-Hernando** `phsc.smartcatalogiq.com/en/2026-2027/…/etd-2340` (45 class hours, lab fee, prereq ETD 2320);
+  **Chipola** `www.chipola.edu/archived-course-syllabi/etd2340/`. ❌ Indian River smartcatalogiq `etd-2340` 404s (current and
+  2025-2026).
+- ✅ **St. Petersburg** `courses.spcollege.edu/description/ETI-2619/expopup` (description; credits blank).
+- ✅ Links read: O*NET 15-2021, 15-2051, 15-2041, 25-1022, 25-2021, 17-3013, 17-3011, 17-3024.01, 49-9041, 13-1082, 15-2031,
+  17-3026, 17-2141, 17-2072 (2025 medians); MIT OCW 18.06, 18.065, 18.02SC, 18.703, 18.705; LibreTexts linear algebra; ASQ
+  CSSGB; automate.org; adda.org. ❌ Not used: OpenStax Calculus Volume 3 (client-rendered, title only), abstract.pugetsound.edu
+  (DNS failure), pmi.org and autodesk.com (403), fldoe.org (403).
+
+### Findings (REVIEW_QUEUE item 162)
+
+- **`ETI2619`** (SPC): Six Sigma project management, 3 cr, 45 h derived, no prerequisite listed.
+- **`ETS2633C`** (Palm Beach State): second robotics course after ETS 2606C; title names PLCs, description does not; 60 h derived.
+- **`MAS1305`** (FAU): title only, not in the current catalogue; limited information.
+- **`MAS2103`**: nine public carriers; CF 4 cr; prerequisites precalculus (Broward) to Calculus II (FAMU, CF).
+- **`MAS4156`**: UNF (GM), UF dropped from its 2026-27 catalogue.
+- **`MAS5331`** (FSU): retired; *Retired* guide pointing to MAS 5311/5312.
+- **`MAS6333`** (FAU): graduate commutative algebra, Atiyah–Macdonald.
+- **`MAS2930`** (UCF): special topics, variable credit; variable-content guide.
+- **`MAS4115`** (UF): Strang's *Linear Algebra and Learning from Data*, MATLAB.
+- **`ETD2340`**: six colleges, all 3 cr; PHSC 45 class hours; Pensacola's version omits 3D. `ETD2340C` live at 4/80 for all
+  is a correction candidate (only EFSC lists 4).

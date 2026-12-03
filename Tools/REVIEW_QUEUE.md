@@ -172,6 +172,7 @@ continues around every one of them.
 | 159 | ℹ️ Batch 274 findings (informational, found 2026-12-02) |
 | 160 | ℹ️ Batch 275 findings (informational, found 2026-12-02) |
 | 161 | ℹ️ Batch 276 findings (informational, found 2026-12-03) |
+| 162 | ℹ️ Batch 277 findings (informational, found 2026-12-03) |
 
 ### ✅ Resolved (31)
 
@@ -4311,6 +4312,24 @@ None blocks anything; points for Ron when convenient.
   when Florida Poly's 2026-27 catalogue becomes readable.
 - **`ETI2170` (Santa Fe, new 2026-07-27)**: the statewide record names ETI 2110 in its requisites field, which Santa Fe does
   not carry; the guide tells the reader to check the catalogue.
+
+## 162. ℹ️ Batch 277 findings (informational, found 2026-12-03)
+
+None blocks anything; points for Ron when convenient.
+
+- **`ETD2340C` is live at 4 credits / 80 hours for every college**, but only Eastern Florida lists 4; Palm Beach State and
+  Daytona State list 3 (SCNS flat file). The same pattern `ETD2320C` had before its v1.1 correction (item 158). A
+  correction candidate (3 / 60 with each college's figure); not republished in this run.
+- **`MAS5331` (FSU) is retired but still on the state list**: FSU's bulletin shows it and `MAS5332` inactive; the active
+  graduate algebra is MAS 5311/5312. *Retired* guide. A candidate for `isActive: false`.
+- **`MAS1305` (FAU, title only, no effective date) is not in FAU's current catalogue**; limited-information guide pointing
+  to `MAE2801`. Probably retired; another `isActive: false` candidate.
+- **`MAS4156`**: UNF lists it for 2026-27; **UF's 2026-27 catalogue no longer does** though the state record keeps UF.
+- **`MAS2930` (UCF special topics, variable credit)** is not in UCF's catalogue course list; written as a variable-content
+  guide shown at 3 credits / 45 hours because the field needs one figure.
+- **`MAS2103` prerequisites run from precalculus (Broward) to Calculus II (FAMU, CF)**, and CF carries it at 4 credits. The
+  guide warns that MAS 2103 is not an automatic SCNS equivalent of the universities' `MAS3105`.
+- **`ETS2633C` (Palm Beach State)**: the title names PLCs, the description only robotics; the guide says so.
 
 ## Resolved
 
