@@ -26298,3 +26298,26 @@ with an `@file` list, `links.txt` the outside links, `twins.py` title search ove
   course under the same number. 30 h derived.
 - **`CIS1352`** (Chipola; Keiser private, left out): the content is ethical hacking (CEH), not the survey its title
   suggests; most colleges use `CIS2352`.
+
+## Batch 279 — scheduled request check (additive manufacturing II), 2026-12-03
+
+One request waiting (`ETD2372`), not held; `review_lookup.py` matched it only through its twins (no item about it). No
+re-request of a declined course. **Written, validated clean, pushed and confirmed live**; none declined or held. Base data
+sent (1 updated, 0 failed). 0 requests waiting at the end; no career-path requests. Build `scratchpad/b279_build.py`; base
+data `scratchpad/b279_base.py`.
+
+### Source register
+
+- ✅ **The statewide inventory (`b271_inv.py "ETD 2372" "ETD 2372C"`)** carried descriptions and outcomes for both carriers
+  (DSC, CF) and all five `C` carriers (GCSC, NWFSC, PBSC, SPC, VC).
+- ✅ Gulf Coast `courses/etd/index.html`: ETD 2372C Advanced Rapid Prototyping, $74 lab fee, offered spring.
+- ✅ VCCS MEC 122 (link re-read). O*NET 17-3013 and 17-3026 figures as in batch 272.
+- ❌ **Daytona State smartcatalogiq for ETD 2372 404s** under both `etd-engineering-technology-drafting` and
+  `etd-engineering-tech-draft` (2025-26 and 2026-27); not needed, the inventory had DSC's description.
+
+### Findings
+
+- **`ETD2372`**: DSC *Additive Manufacturing II* (product development, reverse engineering, inspection with CMM; prereq
+  ETD 2371 and ETD 2357C or 2364C) and CF *Rapid Prototyping Level II* (design-process project course; NWFSC's `ETD2372C`
+  uses CF's description word for word; no prereq in the record). Both 3 cr; 45 h derived. Guide gives a two-column
+  syllabus test.
