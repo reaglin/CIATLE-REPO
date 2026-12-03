@@ -173,6 +173,7 @@ continues around every one of them.
 | 160 | ℹ️ Batch 275 findings (informational, found 2026-12-02) |
 | 161 | ℹ️ Batch 276 findings (informational, found 2026-12-03) |
 | 162 | ℹ️ Batch 277 findings (informational, found 2026-12-03) |
+| 163 | ℹ️ Batch 278 findings (informational, found 2026-12-03) |
 
 ### ✅ Resolved (31)
 
@@ -4330,6 +4331,22 @@ None blocks anything; points for Ron when convenient.
 - **`MAS2103` prerequisites run from precalculus (Broward) to Calculus II (FAMU, CF)**, and CF carries it at 4 credits. The
   guide warns that MAS 2103 is not an automatic SCNS equivalent of the universities' `MAS3105`.
 - **`ETS2633C` (Palm Beach State)**: the title names PLCs, the description only robotics; the guide says so.
+
+## 163. ℹ️ Batch 278 findings (informational, found 2026-12-03)
+
+None blocks anything; points for Ron when convenient.
+
+- **`MAS4107L` (FIU)**: FIU's catalogue prints the corequisite as **"MAP 4107"**, which is not on the state record; the
+  lecture is `MAS4107`. The guide tells students to register for both and ask the department if blocked.
+- **`MAS4107` carries two different courses**: FIU's applied, computational Linear Algebra II (with the lab) and FAU's
+  proof course (vector spaces over general fields, Jordan form). Noted in the `MAS4107L` guide; a split candidate if
+  `MAS4107` is ever requested.
+- **`EGN1111`**: FAMU's "Graphics for Engineers" (1-2 credits, effective 1991) is likely historical; FAMU's current record
+  is `EGN1110C`. An `isActive`/offering clean-up candidate. Indian River's new record teaches it by hand, the others in
+  AutoCAD.
+- **`CIS1352` (Chipola)**: titled *Introduction to Server and Network Security*, taught as ethical hacking (CEH); the
+  guide title adds "(Ethical Hacking)" so the subject is visible.
+- **`ETD1150C` (EFSC)**: the competency list allocates 48 hours; the guide uses the 60-hour convention and says so.
 
 ## Resolved
 
