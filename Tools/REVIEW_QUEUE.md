@@ -27,9 +27,9 @@ continues around every one of them.
 | | Count |
 |---|---|
 | ⏳ **Awaiting a decision from Ron** | **93** |
-| Informational — recorded, no decision needed | 35 |
+| Informational — recorded, no decision needed | 36 |
 | ✅ Resolved | 31 |
-| **Total items** | **159** |
+| **Total items** | **160** |
 
 ---
 
@@ -131,7 +131,7 @@ continues around every one of them.
 | **133** | ℹ️ Power electronics under four numbers; UF prints a prerequisite that does not exist; UWF dropped `EEL4610` (batch 248) |
 | **143** | `STA3024` — one number, two subjects: Statistics II vs SAS programming (found 2026-11-23, batch 254) — **split candidate** |
 
-### Informational — no decision needed (35)
+### Informational — no decision needed (36)
 
 | # | Item |
 |---|---|
@@ -170,6 +170,7 @@ continues around every one of them.
 | 157 | ℹ️ Batch 272 findings (informational, found 2026-12-02) |
 | 158 | ℹ️ Batch 273 findings (informational, found 2026-12-02) |
 | 159 | ℹ️ Batch 274 findings (informational, found 2026-12-02) |
+| 160 | ℹ️ Batch 275 findings (informational, found 2026-12-02) |
 
 ### ✅ Resolved (31)
 
@@ -4274,6 +4275,25 @@ None blocks anything; points for Ron when convenient.
   from the statewide record.
 - **`CAI2100C` *Machine Learning Foundations* listed for the first time** (six colleges: EFSC, FGC, FSCJ, MDC, PESC,
   TSC), contact hours left blank (checked at FSCJ only).
+
+## 160. ℹ️ Batch 275 findings (informational, found 2026-12-02)
+
+None blocks anything; points for Ron when convenient.
+
+- **`ETI2110C` / `ETI2111C` (FAMU) look dead**: carried since 1991 with title and credits only, and the statewide record
+  notes "not in catalog 3/10/05". Written as limited-information guides that tell the reader to confirm with FAMU and point
+  to the live quality courses. If FAMU confirms they are gone, they are candidates for the *Retired* treatment.
+- **`ETI1700` (North Florida College) is not in the readable text of NFC's 2026-27 catalogue**; the guide says so and
+  asks the reader to confirm it is taught. Its record's description is the shared `ETI1701` one.
+- **`ETI3173C` (Santa Fe, new number 2026-27) sits in the Industrial Biotechnology B.A.S., which Santa Fe has closed to
+  new applicants (teach-out)**. The guide says so. Its prerequisites differ between Santa Fe's catalogue (MAC 1105, STA 2023)
+  and its statewide record (adds BSC 2427C, MAC 2233); both are given.
+- **`EIN4451` is one number, two subjects**: UF and FIU *Lean Production Systems*; USF *Statistical Methods of Lean Six
+  Sigma*. One guide with a section for each (as `STA3024`, item 143). **Split candidate** if Ron wants the `-USF` treatment.
+- **`ETI1180C` has no public carrier** (Keiser only); written as a *No public carrier* guide pointing to `ETI4186` and
+  `EML4234`. No public offering sent with its base data.
+- **`ETI1720C` (CF) and `ETI3173C` (Santa Fe) are `C` courses listed at 3 hours a week**; published at 45 as the
+  colleges list them (the validator warns; expected).
 
 ## Resolved
 

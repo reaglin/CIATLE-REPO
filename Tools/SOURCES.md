@@ -26119,3 +26119,48 @@ probe `b274_irsc.py`; outside links and O*NET `b274_links.py`; page windows `b27
   `ETI1843`, `ETI1843C`, `ETS1511`, `ETS1511C`); the guides link it.
 - **`ETI1486C`**: Valencia, supply chain automation technician course; written as a limited-information guide.
 - **`EET2271C`**: FSCJ's AI A.S.; prereqs CAI 2100C and COP 2034C.
+
+## Batch 275 — scheduled request check (industrial safety, quality, lean, materials, reliability), 2026-12-02
+
+Ten requests waiting (`ETI1720C`, `ETI1700`, `ETI2420`, `EIN4451`, `ETI1100`, `ETI1117`, `ETI2110C`, `ETI2111C`,
+`ETI3173C`, `ETI1180C`), none held, none with a REVIEW_QUEUE item (review_lookup printed `ETI1700` with an empty note; a
+grep found nothing), no re-request of a declined course. **All ten written, validated (0 FAIL), pushed and confirmed
+live**; none declined or held. Base data sent for all ten (10 updated, 0 failed; `ETI1180C` without offerings, its only
+carrier being private). 0 requests waiting at the end; no career-path requests. Build `scratchpad/b275_build.py`; base
+data `b275_base.py`; live records `b275_live.py`; page text `b275_fetch.py`; mirror source links `b275_src.py`; PDF
+download into its own folder `b275_dl.py` (→ `scratchpad/b275/`).
+
+### Source register
+
+- ✅ **CampusAnswers mirror** `campusanswers.org/<college>/courses/<id lowercase>` (cf, santafe; nfc and famu 404 for these
+  courses) gives the current catalogue description, credits and weekly hours, the programmes the course sits in, and the
+  official Acalog link. ⚠ **The CF links it gives (`catoid=24`) now 404**, and every CF/Santa Fe Acalog course page renders
+  only its title to a script (`preview_course.php …&print` and `/ajax/preview_course.php` too), so the mirror is the only
+  readable copy. Santa Fe's live catalogue is `catoid=28`. Quote it as the college's catalogue; cite the official page.
+- ❌ `catalog.cf.edu` and `catalog.famu.edu` search/filter URLs return **HTTP 202 with an empty body** (bot screen).
+- ✅ **SPC** `courses.spcollege.edu/description/ETI-1100/expopup`: description only, credits blank.
+- ✅ **North Florida College 2026-27 catalogue PDF** reads with `b260_pdf.py` (269 text streams); ETI 1700 not found.
+- ✅ UF `catalog.ufl.edu/UGRD/courses/industrial_and_systems_engineering/` (EIN 4451) and the ISE Fall 2025 syllabus PDF.
+- ✅ Santa Fe programme pages `sfcollege.edu/academics/programs/5250.html` (Industrial Biotechnology B.A.S., **closed to
+  new applicants, teach-out**) and `3621.html` (Biotechnology Laboratory Technology A.S.).
+- ✅ Links read: OSHA 1910 and Outreach Training; BCSP; `usfsafetyflorida.com` (now USF SCORE, with the OSHA Training
+  Institute Education Center); **`www.asq.org/cert/<slug>` works where `asq.org/cert/…` returns 403** (quality-technician,
+  quality-inspector, six-sigma-green-belt, reliability-engineer); NIST/SEMATECH handbook ch. 6; MIT OCW 2.854, 2.830J,
+  3.091; eCFR 21 CFR 820 and 211; ICH quality guidelines; lean.org. ❌ MIT OCW 2.008 (spring 2004) 404s; ❌ OpenStax
+  renders no text to a script; `floridaosha.org` does not resolve. O*NET 19-5011, 19-5012, 17-2111, 17-3026, 51-9061,
+  19-4099.01, 11-3051.01, 17-2112, 17-2112.03, 49-9041, 51-4041, 17-2131, 19-4021, 13-1041.07 read (2025 medians, 2025-35).
+
+### Findings
+
+- **`ETI1720C`** (CF): OSHA 29 CFR 1910-centred; 3 cr, 3 hours a week despite the `C` (45); in CF's Engineering
+  Technology Support Specialist and Mechatronics CCCs.
+- **`ETI1700`** (NFC): the shared ETI 1701 description; not in NFC's 2026-27 catalogue text; limited-information guide.
+- **`ETI2420`** (Valencia): catalogue title *Manufacturing Materials and Processes*, 3/3/0 (45), no prerequisite.
+- **`EIN4451`**: UF and FIU *Lean Production Systems*, USF *Statistical Methods of Lean Six Sigma*; one guide, two sections.
+- **`ETI1100`** (SPC): SPC as a stand-alone course; hours not published (45 derived).
+- **`ETI1117`** (CF): current description is QC and continuous improvement (SPC, QFD, Taguchi, ABC); the old statewide
+  description (reliability programmes, welding, machining) is superseded. In CF's Supply Chain Management A.S.
+- **`ETI2110C` / `ETI2111C`** (FAMU, 3 and 4 cr): title only since 1991; "not in catalog 3/10/05"; limited-information
+  guides, 60 and 80 h by the `C` convention.
+- **`ETI3173C`** (Santa Fe, eff. 2026-07-27): a biotechnology regulatory/QA course in a B.A.S. being taught out.
+- **`ETI1180C`** (Keiser only, 4 cr): *No public carrier* guide; public equivalents `ETI4186` and `EML4234`.
