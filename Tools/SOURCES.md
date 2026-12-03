@@ -26164,3 +26164,45 @@ download into its own folder `b275_dl.py` (→ `scratchpad/b275/`).
   guides, 60 and 80 h by the `C` convention.
 - **`ETI3173C`** (Santa Fe, eff. 2026-07-27): a biotechnology regulatory/QA course in a B.A.S. being taught out.
 - **`ETI1180C`** (Keiser only, 4 cr): *No public carrier* guide; public equivalents `ETI4186` and `EML4234`.
+
+## Batch 276 — scheduled request check (quality, Six Sigma, reliability, NDT), 2026-12-03
+
+Twenty-five requests waiting; the first ten taken in rank order (`ESI3221`, `ESI4230`, `ETI2626`, `ETI2610C`, `ETI1181`,
+`ETI1181C`, `EIN4170`, `EIN4173`, `ETI2170`, `ETI1121`), none held, none with a REVIEW_QUEUE item (review_lookup printed
+`ETI1181`/`ETI1181C` with an empty note: item 160 names their twin `ETI1180C`), no re-request of a declined course. **All ten
+written, validated (0 FAIL), pushed and confirmed live**; none declined or held. Base data sent for all ten (10 updated, 0
+failed). 15 requests waiting at the end; no career-path requests. Build `scratchpad/b276_build.py`; base data
+`b276_base.py`; Coursedog cache lookup `b276_cache.py`; page window `b276_win.py`.
+
+### Source register
+
+- ✅ **Broward 2026-27** `catalog.broward.edu/course-descriptions/eti/` publishes **total, lecture and lab hours** per course
+  (ETI 2610C 64 = 32 + 32; ETI 1622 4 cr, 64 lecture); `catalog.broward.edu/search/?search=<ID>` also answers; technical
+  certificate pages `catalog.broward.edu/technical-certificates/<slug>/` list the courses. Not rate-blocked this session.
+- ✅ **FIU** `catalog.fiu.edu/courses/<courseGroupId>` (from the Coursedog cache, e.g. `0319521` EIN 4220) renders the
+  description and credits to a script. ⚠ **FIU's catalogue numbers do not always match SCNS**: EIN4170 is FIU's EIN 4220,
+  and ESI3221's description sits on FIU's inactive EIN 3331; EIN 3235 became ESI 3215.
+- ✅ **FSCJ** `catalog.fscj.edu/courses/<courseGroupId>` (1218791 = ETI 1121): credits, contact hours, programme type.
+- ✅ CampusAnswers mirror for **polk** (`eti1181c`: 2 lecture + 2 lab hours, 3 cr), **santafe** and **fscj**; ❌ `spc` and
+  `hc` 404 for these courses.
+- ✅ Hillsborough 2026-27 PDF (`scratchpad/b272/hc_2026_27.pdf`, b260_pdf.py): no ETI 1181.
+- ❌ Florida Poly: Acalog `content.php?catoid=39` returns 202 empty; web search found nothing for ESI 4230.
+- ❌ SPC programme pages render no course lists to a script.
+- ✅ Links read: ASQ `www.asq.org/cert/` quality-improvement-associate, six-sigma-black-belt, quality-engineer,
+  manager-of-quality (plus green belt, reliability engineer); asnt.org; nde-ed.org; NIST/SEMATECH ch. 8
+  (`div898/handbook/apr/apr.htm`); nist.gov/baldrige; UMD ENRE447 (`me.umd.edu/course-schedule/course/ENRE447`; the
+  enme.umd.edu address redirects). O*NET 49-3011 (2025 median $79,870; 5–6%, 11,400 openings to 2035).
+
+### Findings
+
+- **`ESI3221`** (FIU): retired since summer 2010 (FIU EIN 3331); *Retired* guide → `ESI4234`, EIN 4220, `EIN5226C`.
+- **`ESI4230`** (Florida Poly, eff. 2026-08-17): title and credits only; limited-information guide.
+- **`ETI2626`** (SPC): Six Sigma project capstone; 3 cr on record, 45 h derived.
+- **`ETI2610C`** (Broward): 4 cr, 64 h with lab; pre/coreq ETI 1622 grade C; in the 12-cr Lean Six Sigma Green certificate.
+  The lecture form `ETI2610` is 3 cr at CF, SCF and SPC.
+- **`ETI1181`** (HC, 2 cr): not in the 2026-27 catalogue; limited information, 30 h derived. **`ETI1181C`** (Polk): 3 cr,
+  60 h, Engineering Technology A.S. (Advanced Manufacturing), CQIA preparation plus workplace communication and leadership.
+- **`EIN4170`** (FIU = EIN 4220): one-sentence description; limited information. **`EIN4173`** (USF): full outcomes, Evans
+  and Lindsay text.
+- **`ETI2170`** (Santa Fe, eff. 2026-07-27): biotech QA and regulatory affairs, 3 cr / 3 h, in two A.S. programmes.
+- **`ETI1121`** (FSCJ): NDT survey, 45 h (outline hours sum to 45), Aviation Maintenance Management A.S. students only.

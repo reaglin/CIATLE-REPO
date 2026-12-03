@@ -27,9 +27,9 @@ continues around every one of them.
 | | Count |
 |---|---|
 | ⏳ **Awaiting a decision from Ron** | **93** |
-| Informational — recorded, no decision needed | 36 |
+| Informational — recorded, no decision needed | 37 |
 | ✅ Resolved | 31 |
-| **Total items** | **160** |
+| **Total items** | **161** |
 
 ---
 
@@ -131,7 +131,7 @@ continues around every one of them.
 | **133** | ℹ️ Power electronics under four numbers; UF prints a prerequisite that does not exist; UWF dropped `EEL4610` (batch 248) |
 | **143** | `STA3024` — one number, two subjects: Statistics II vs SAS programming (found 2026-11-23, batch 254) — **split candidate** |
 
-### Informational — no decision needed (36)
+### Informational — no decision needed (37)
 
 | # | Item |
 |---|---|
@@ -171,6 +171,7 @@ continues around every one of them.
 | 158 | ℹ️ Batch 273 findings (informational, found 2026-12-02) |
 | 159 | ℹ️ Batch 274 findings (informational, found 2026-12-02) |
 | 160 | ℹ️ Batch 275 findings (informational, found 2026-12-02) |
+| 161 | ℹ️ Batch 276 findings (informational, found 2026-12-03) |
 
 ### ✅ Resolved (31)
 
@@ -4294,6 +4295,22 @@ None blocks anything; points for Ron when convenient.
   `EML4234`. No public offering sent with its base data.
 - **`ETI1720C` (CF) and `ETI3173C` (Santa Fe) are `C` courses listed at 3 hours a week**; published at 45 as the
   colleges list them (the validator warns; expected).
+
+## 161. ℹ️ Batch 276 findings (informational, found 2026-12-03)
+
+None blocks anything; points for Ron when convenient.
+
+- **`ESI3221` (FIU) is retired but still on the state list**: FIU's catalogue files its description under EIN 3331 *Quality
+  Control*, inactive, "last term offered Summer term 2010". Written as a *Retired* guide pointing to `ESI4234` and FIU's
+  EIN 4220 / `EIN5226C`. A candidate for `isActive: false` on the course record if Ron wants that.
+- **`EIN4170` is EIN 4220 in FIU's own catalogue** (same description, active 2026-08-01; EIN 4220 has no SCNS carrier). The
+  guide warns that a transcript and a transfer evaluation may show different numbers.
+- **`ETI1181` (Hillsborough, 2 cr, record from 2000) is not in Hillsborough's 2026-27 catalogue**, whose programmes use
+  `ETI1110` instead; limited-information guide asking the reader to confirm. Polk's `ETI1181C` (3 cr, 2+2 hours) is live.
+- **`ESI4230` (Florida Poly, new 2026-08-17)**: no description could be found; limited-information guide. Worth a rewrite
+  when Florida Poly's 2026-27 catalogue becomes readable.
+- **`ETI2170` (Santa Fe, new 2026-07-27)**: the statewide record names ETI 2110 in its requisites field, which Santa Fe does
+  not carry; the guide tells the reader to check the catalogue.
 
 ## Resolved
 
