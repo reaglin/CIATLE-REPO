@@ -1773,6 +1773,7 @@ MVS4343,APP MUS PRIN CELLO,6,skipped,994,2026-09-04T01:12:11Z,,,Applied music: i
 NUR3065L,HEALTH ASSESSMENT,6,skipped,994,2026-09-04T01:12:11Z,,,No UWF equivalent; UWF publishes NUR3067 Health Assessment and Promotion instead (published batch 128). Batch 129.
 NUR4828C,PROFESSIONAL NURSING III,6,skipped,994,2026-09-04T01:12:11Z,,,UWF publishes lecture-only NUR4828; covered by NUR4828 (published batch 128). Batch 129.
 PGY2905C,INDEPENDENT STUDY,6,skipped,994,2026-08-31T00:09:01Z,,,Daytona State College project - skipped: shell course (internship/special topics/thesis etc.)
+ENC4930,SELECTED TOPICS IN WRITING,5,pushed,995,2026-12-07T14:18:44Z,2026-12-07T14:18:21Z,2026-12-07T14:19:01Z,(added by reconcile from orphan draft)
 ADV2000C,ADVERTISING,5,pushed,995,2026-09-04T01:12:12Z,2026-09-07T15:04:22Z,2026-09-07T15:04:35Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 AMH4575,THE CIVIL RIGHTS MOVEMENT,5,pushed,995,2026-09-04T01:12:12Z,2026-09-07T01:08:06Z,2026-09-07T01:08:16Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 AMS2010,CIVIL DISCOURSE AND THE AMERICAN POLITICAL ORDER,5,pushed,995,2026-09-04T01:12:12Z,2026-09-07T01:46:47Z,2026-09-07T01:46:57Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -1875,6 +1876,7 @@ PGY2930C,SELECTED TOPICS IN PHOTOGRAPHY,5,skipped,995,2026-08-31T00:09:01Z,,,Day
 THE2905,DIRECTED STUDY,5,skipped,995,2026-08-31T00:09:01Z,,,Daytona State College project - skipped: shell course (internship/special topics/thesis etc.)
 TPP2500C,MOVEMENT FOR THE ACTOR,5,skipped,995,2026-09-04T01:12:12Z,,,UWF publishes this number without a C suffix; both forms are studio-format and the suffix difference is a filing decision. The UWF form is live. Standing split-family rule.
 TPP3310C,DIRECTING I,5,skipped,995,2026-09-04T01:12:12Z,,,UWF publishes this number without a C suffix; both forms are studio-format and the suffix difference is a filing decision. The UWF form is live. Standing split-family rule.
+ENC2905,DIRECTED STUDY,4,pushed,996,2026-12-07T14:18:44Z,2026-12-07T14:18:21Z,2026-12-07T14:19:01Z,(added by reconcile from orphan draft)
 ACG3343,COST ACCOUNTING,4,pushed,996,2026-09-04T01:12:12Z,2026-09-07T21:58:07Z,2026-09-07T21:58:18Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 ACG4940,ACCOUNTING INTERNSHIP,4,pushed,996,2026-11-24T22:55:34Z,2026-11-24T22:54:31Z,2026-11-24T22:56:05Z,(added by reconcile from orphan draft)
 ADV3300,MEDIA PLANNING,4,pushed,996,2026-09-04T01:12:12Z,2026-09-07T21:58:07Z,2026-09-07T21:58:18Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -2390,6 +2392,9 @@ THE3112,THEATRE HISTORY I,2,queued,998,2026-09-04T01:12:13Z,,,"UWF build 2026-09
 THE3113,THEATRE HISTORY II,2,queued,998,2026-09-04T01:12:13Z,,,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 THE3243,MUSICAL THEATRE HISTORY,2,queued,998,2026-09-04T01:12:13Z,,,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 TRA4155,SUPPLY CHAIN MANAGEMENT,2,queued,998,2026-09-04T01:12:13Z,,,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
+ENC1133,RESEARCH WRITING,2,pushed,998,2026-12-07T14:18:44Z,2026-12-07T14:18:21Z,2026-12-07T14:19:01Z,(added by reconcile from orphan draft)
+ENC4950,WRITING EPORTFOLIO,2,pushed,998,2026-12-07T14:18:44Z,2026-12-07T14:18:21Z,2026-12-07T14:19:01Z,(added by reconcile from orphan draft)
+MAS3905,DIRECTED STUDY,2,pushed,998,2026-12-07T14:18:49Z,2026-12-07T14:18:21Z,2026-12-07T14:19:01Z,(added by reconcile from orphan draft)
 ACG4151,ACCOUNTING THEORY,2,pushed,998,2026-09-04T01:12:12Z,2026-09-14T20:49:07Z,2026-09-14T20:49:58Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 ADV4802,ADVERTISING CAMPAIGNS,2,pushed,998,2026-09-04T01:12:12Z,2026-09-14T20:49:07Z,2026-09-14T20:49:58Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 AFR1112,HERITAGE AND VALUES II,2,pushed,998,2026-09-04T01:12:12Z,2026-09-14T20:49:07Z,2026-09-14T20:49:58Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -2871,7 +2876,11 @@ TPA4045C,COSTUME DESIGN I,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T21:38:44Z
 TPA4077C,SCENE PAINTING,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T21:38:44Z,2026-09-15T21:39:11Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 TTE3004C,TRANSPORTATION ENGINEERING,1,pushed,999,2026-09-04T01:12:12Z,2026-09-12T02:27:38Z,2026-09-12T02:27:51Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 COM4564C,SOCIAL MEDIA MANAGEMENT,1,skipped,999,2026-09-04T01:12:12Z,,,"No PUBLIC carrier: only carrier is Keiser (private), and the public-institution scope rule applies. Guide written at the bare number COM4564 (UWF), same statewide title and description."
-ETD2372,Additive Manufacturing II (Rapid Prototyping II),,pushed,1000,2026-12-03T17:34:20Z,2026-12-03T17:33:52Z,2026-12-03T17:34:34Z,(added by reconcile from orphan draft)
+ENC3949,Cooperative Education (English),,pushed,1000,2026-12-07T14:18:44Z,2026-12-07T14:18:21Z,2026-12-07T14:19:02Z,(added by reconcile from orphan draft)
+ENC6945,Community Literacy Practicum,,pushed,1000,2026-12-07T14:18:44Z,2026-12-07T14:18:21Z,2026-12-07T14:19:02Z,(added by reconcile from orphan draft)
+ESC2930,Special Topics: Climate Change,,pushed,1000,2026-12-07T14:18:44Z,2026-12-07T14:18:21Z,2026-12-07T14:19:02Z,(added by reconcile from orphan draft)
+MAS4955,Study Abroad (Mathematics),,pushed,1000,2026-12-07T14:18:49Z,2026-12-07T14:18:21Z,2026-12-07T14:19:02Z,(added by reconcile from orphan draft)
+MAS6933,Topics in Algebra,,pushed,1000,2026-12-07T14:18:49Z,2026-12-07T14:18:21Z,2026-12-07T14:19:02Z,(added by reconcile from orphan draft)
 ACG2021,Principles of Financial Accounting,,pushed,1000,2026-10-01T21:24:02Z,2026-10-01T21:23:56Z,2026-10-01T21:24:10Z,(added by reconcile from orphan draft)
 ACG2061,Computers and Accounting,,pushed,1000,2026-11-24T22:55:33Z,2026-11-24T22:54:31Z,2026-11-24T22:56:06Z,(added by reconcile from orphan draft)
 ACG2071,Managerial Accounting,,pushed,1000,2026-11-22T16:43:31Z,2026-11-22T16:43:10Z,2026-11-22T16:43:39Z,(added by reconcile from orphan draft)
@@ -3077,6 +3086,7 @@ ETD2150,Industrial Print Reading,,pushed,1000,2026-12-03T13:09:17Z,2026-12-03T13
 ETD2320,Computer Aided Drafting I (AutoCAD),,pushed,1000,2026-12-02T21:12:30Z,2026-12-02T21:12:15Z,2026-12-02T21:12:49Z,(added by reconcile from orphan draft)
 ETD2340,Computer Aided Drafting II,,pushed,1000,2026-12-03T12:40:38Z,2026-12-03T12:40:33Z,2026-12-03T12:40:40Z,(added by reconcile from orphan draft)
 ETD2371,Additive Manufacturing (3D Printing),,pushed,1000,2026-12-02T16:07:51Z,2026-12-02T16:07:43Z,2026-12-02T16:07:54Z,(added by reconcile from orphan draft)
+ETD2372,Additive Manufacturing II (Rapid Prototyping II),,pushed,1000,2026-12-03T17:34:20Z,2026-12-03T17:33:52Z,2026-12-03T17:34:34Z,(added by reconcile from orphan draft)
 ETD2390,3D AutoCAD / Revit,,pushed,1000,2026-05-04T00:33:00Z,2026-05-02T10:29:08Z,2026-05-02T10:29:08.380869+00:00,(added by reconcile from orphan draft)
 ETG2530,Strength of Materials I,,pushed,1000,2026-05-04T00:33:00Z,2026-05-02T10:55:12Z,2026-05-02T10:55:12.312760+00:00,(added by reconcile from orphan draft)
 ETI0481,Production Worker,,pushed,1000,2026-05-04T00:33:00Z,2026-05-02T11:06:04Z,2026-05-04T00:33:40Z,(added by reconcile from orphan draft)

@@ -26321,3 +26321,46 @@ data `scratchpad/b279_base.py`.
   ETD 2371 and ETD 2357C or 2364C) and CF *Rapid Prototyping Level II* (design-process project course; NWFSC's `ETD2372C`
   uses CF's description word for word; no prereq in the record). Both 3 cr; 45 h derived. Guide gives a two-column
   syllabus test.
+
+## Batch 280 — scheduled request check (writing, climate, algebra shells), 2026-12-07
+
+Nineteen requests waiting, none with a `REVIEW_QUEUE` note, none held, no re-request of a declined course. The first
+ten in rank order were **written, validated clean, pushed and confirmed live**; none declined or held (the 2026-11-24
+rule: shell and one-carrier numbers get a variable-content or limited-information guide). Base data sent (10 updated, 0
+failed). 9 requests waiting at the end (`MAS5957`, `MUL4384`, `MAS5937`, `MAS7396`, `MAS6318`, `MAS6909`, `MAS4934`,
+`MAS4904`, `MAS5117`); no career-path requests. Build `scratchpad/b280_build.py`; base data `scratchpad/b280_base.py`;
+UCF Kuali reader `scratchpad/b280/kuali.py`; link check `scratchpad/b280/links.py`.
+
+### Source register
+
+- ✅ **Statewide inventory (`b271_inv.py`)** carried the descriptions for every non-UCF-shell number: Chipola `ENC1133` (four
+  topics, Gordon Rule 2,000 words) and `ENC2905` (tutoring, 24/48/72 hours for 1/2/3 credits), CF `ENC2905` (student
+  publications), FIU `ENC4950` (capstone outcomes), the five `ENC4930` carriers, TSC `ESC2930` (description and four
+  outcomes), and a **UCF `ENC6945` syllabus excerpt** (about 5 h/week off-campus service, journal, 10–12 pp article; undated).
+- ✅ **UCF Kuali**: 2026-2027 undergraduate `ENC4950` and `ENC4379`, 2026-2027 graduate catalogue
+  (`69f8a823d7e6fbc6da4e875b`) `ENC6945`. UCF's `ENC2905`, `ENC3949`, `MAS3905`, `MAS4955` are not in either catalogue (VAR shells).
+- ✅ **UNF 2026-2027 cache**: `ENC4930` (senior standing or POI, repeatable to 12 credits), `MAS6933` (MAS 4301 or POI; six
+  listed areas; 1–3 credits).
+- ✅ **UWF prefix PDFs** `enc.pdf` and `mas.pdf` (lowercase, 32 KB and 18 KB): `ENC 2905`, `MAS 3905` Directed Study, 1–12 sh,
+  *may be repeated indefinitely for credit*.
+- ✅ Outside links read: UCF Experiential Learning, UCF Financial Aid Study Abroad, `cah.ucf.edu/writingrhetoric/`
+  (`writingandrhetoric.cah.ucf.edu` redirects there), UNF Mathematics and Statistics, UWF English, Chipola and TSC home
+  pages, NASA Science climate, `noaa.gov/climate` (`climate.gov` redirects there), MIT OCW 18.702 and 18.705, AMS,
+  s. 1009.286 F.S. on flsenate.gov.
+- ❌ `abroad.ucf.edu` does not resolve; **bls.gov answers 403** to scripted fetches; ipcc.ch 403 (Cloudflare); the OpenStax
+  book page is client-rendered (no text). None used.
+
+### Findings
+
+- **`ENC4950` names two different courses.** FIU: *Capstone: Writing and Rhetoric*, 3 cr. UCF: *Professional Identities and
+  Portfolios*, 1–3 cr from the 2026-2027 catalogue (before that a 0-credit S/U *Writing ePortfolio*). **UCF's required
+  capstone is `ENC4379`**, a different number. Guide covers both and warns against matching by number.
+- **`ENC2905` has four carriers using it four ways** (tutoring at Chipola, student publications at CF, open independent
+  study at UCF and UWF). Placeholder 3 cr / 45 h; Chipola's tutoring hours stated.
+- **`ENC4930`**: all five at 3 cr; two kinds of course under one number (advanced writing at FIU/FGCU/UF, composition theory
+  and pedagogy at UNF/FAU).
+- **`ENC3949`**: UCF only (UWF's entry deleted); 1 cr / 15 h as the smallest credit-bearing registration, as for `SOW2949`;
+  UCF allows zero-credit co-op.
+- **`ENC1133`**: Chipola only among public carriers (PHSC's and Valencia's `ENC1133L` deleted; FNU private), 1 cr / 15 h.
+- **`MAS6933`** first draft named the master's as "Mathematical Sciences" — **not on UNF's page**, caught after the push and
+  corrected (re-pushed): UNF says a Master of Science with concentrations in mathematics and statistics.
