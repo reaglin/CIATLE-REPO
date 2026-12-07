@@ -26364,3 +26364,45 @@ UCF Kuali reader `scratchpad/b280/kuali.py`; link check `scratchpad/b280/links.p
 - **`ENC1133`**: Chipola only among public carriers (PHSC's and Valencia's `ENC1133L` deleted; FNU private), 1 cr / 15 h.
 - **`MAS6933`** first draft named the master's as "Mathematical Sciences" — **not on UNF's page**, caught after the push and
   corrected (re-pushed): UNF says a Master of Science with concentrations in mathematics and statistics.
+
+## Batch 281 — scheduled request check (graduate algebra shells, machine learning, jazz/pop literature), 2026-12-07
+
+Nine requests waiting, all taken in rank order (`MAS5957`, `MUL4384`, `MAS5937`, `MAS7396`, `MAS6318`, `MAS6909`,
+`MAS4934`, `MAS4904`, `MAS5117`); none had a REVIEW_QUEUE note and none was a re-request of a declined course. **All nine
+written, validated (0 FAIL, 0 warnings), pushed and confirmed live**; none declined or held. Every course has one public
+carrier. Base data sent (9 updated, 0 failed). 0 guide requests and 0 career-path requests waiting at the end.
+Scripts: `scratchpad/b281_build.py`, `b281_base.py`, `scratchpad/b281/` (flat-file, Kuali, link and site checks).
+
+### Source register
+
+- ✅ **SCNS flat file, all statuses** (`scratchpad/b281/flat.py`, new: prints deleted rows and statewide titles too).
+- ✅ **UCF Kuali 2026-2027 graduate catalogue**: the search endpoint returns nothing useful; **list
+  `/api/v1/catalog/courses/<catalogId>` and filter by `__catalogCourseId`** (`scratchpad/b281/kuali_find.py`), then read the
+  course with `b280/kuali.py`. Programme text: `/api/v1/catalog/programs/<catalogId>` and `/catalog/program/<cat>/<pid>`
+  (`b281/kuali_prog.py`). `MAS5937` 3 cr fixed, repeatable; `MAS6909` 1–99 cr, repeatable; neither has a description.
+  `MAS4903`/`MAS4904`/`MAS5957` are in neither 2026-27 catalogue.
+- ✅ **UF catalogue search** `catalog.ufl.edu/search/?P=MAS%207396`: 3 cr, max 6, prerequisites MAA 6407, MAA 6617, MAS 6332
+  or MTG 6347.
+- ✅ **FAU / FSU Coursedog** (`coursedog.py find fau|fsu`): `MAS6318` live; **`MUL4384` not found at FAU at all**, though the
+  cache (which keeps inactive rows) holds `MUL4383` Inactive since 201705. FSU `MAS4934` 1–3 cr, repeatable to 12.
+- ✅ **FGCU** `catalog.fgcu.edu/courses/mas/mas.pdf`: `MAS 5117`, 3 cr, no prerequisite.
+- ✅ Outside links read (`b281/links.py`): UCF Financial Aid Study Abroad, UCF Experiential Learning, UCF Mathematics
+  (`sciences.ucf.edu/math/`), Burnett Honors College, UF Mathematics, FAU Mathematical Sciences (`math.fau.edu` redirects
+  to `fau.edu/science/departments/math/`), FAU Music, FSU Mathematics (`mathematics.fsu.edu`), Stanford VMLS (Boyd and
+  Vandenberghe), MIT OCW 18.065, 18.702, 18.705, AMS, s. 1009.286 F.S.
+- ❌ FGCU's maths department page (`fgcu.edu/cas/departments/mathematicsandstatistics/`) 404s; `loc.gov` 403
+  (Cloudflare). Neither used. FAU's `catalog.fau.edu/search/?P=` returns the generic page (Coursedog, client-rendered).
+
+### Findings
+
+- **`MUL4384`** (FAU): still Active in SCNS, but **absent from FAU's catalogue** and its first half `MUL4383` was discontinued
+  2017-05-01. Written as a *Retired* guide (2 cr / 30 h derived) pointing to `MUN4015` Commercial Music Ensemble and FAU's
+  jazz/popular history surveys (MUH 3801, MUH 3521). A correction candidate for the state record, not for the site.
+- **`MAS4934`**: UCF's entry was **discontinued 2026-08-01**, leaving FSU (1–3 cr, repeatable to 12, even in the same
+  semester). UCF's old description (abstract algebra and discrete mathematics, max 3 times) is quoted as a picture of the number.
+- **`MAS5937`**: UCF's catalogue says 3 cr fixed while SCNS still says VAR; both stated.
+- **`MAS6909`**: UCF's Mathematical Science MS (Master Along the Way) names the applied twin `MAP 6909` as a non-thesis
+  research option; MAS 6909 is the algebra-prefix counterpart. Guide says so and links `MAP6909`.
+- **`MAS6318`** (FAU): excluded from the Ph.D.; texts (Bewersdorff, Durell and Robson) suggest a master's / teachers'
+  course. Stated as an inference. 45 h from FAU's 3 lecture hours a week (`hours_source: published`).
+- **`MAS5117`** (FGCU, 2024): full description used; AI section included (generated least-squares code vs ill conditioning).
