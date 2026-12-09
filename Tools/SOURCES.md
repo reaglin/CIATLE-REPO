@@ -26482,3 +26482,34 @@ window). Findings for Ron: `REVIEW_QUEUE.md` item 164.
   Lake-Sumter's and Hillsborough's prerequisites added.
 - **`CAI4805`**: statewide title, DSC title and DSC description name three different emphases.
 - **`CAI2020C`** at 60 hours and **`CAI4824C`** at 60 (4 cr at 15 an hour) are derived, and the guides say so.
+
+## Batch 284 — scheduled request check (graduate AI), 2026-12-09
+
+Three requests waiting at the start (`CAI5005`, `CAI5133`, `CAI5720`), none held, no REVIEW_QUEUE notes. **All three
+written, validated clean, pushed and confirmed live**; none declined or held. Base data already on the site (batch 282).
+0 guide requests and 0 career-path requests waiting at the end. Script: `scratchpad/b284_build.py`. Findings for Ron:
+`REVIEW_QUEUE.md` item 165.
+
+### Source register
+
+- ✅ **SCNS flat file** (`scratchpad/b281/flat.py`): `CAI5005` at USF (*Introduction to Artificial Intelligence*, 3.0, eff
+  2024-08) and UNF (*AI for All*, 3, eff 2025-08); `CAI5133` USF only (3; `id_course_old` set, so renumbered onto CAI);
+  `CAI5720` UF only (3, eff 2024-08), with UF's whole AIBHS series `CAI5721`–`CAI6910` beside it.
+- ✅ **USF course inventory** `cloud.usf.edu/academic-programs/details/prefix/CAI/code/<n>`: `CAI5005`, `CAI5133`
+  (descriptions; "Prerequisites: None").
+- ✅ **UNF AI page** `www.unf.edu/ai/courses.html`: graduate *AI for All* description, **listed there as IDC 5001** (not in
+  the flat file). `catalog.unf.edu/search/?P=` still 404.
+- ❌ **UF graduate catalogue**: `catalog.ufl.edu/search/?P=CAI%205720` finds nothing; `catalog.ufl.edu/graduate/courses-az/cai/`
+  lands on the Graduate Catalog home page.
+- ✅ **UF AIBHS M.S. proposal** (fora.aa.ufl.edu, 39-page PDF, 2024-08-22 update): every course description, the 30-credit
+  structure, sequence and admission standards (3.0 GPA, GRE waived, Python/R desirable). Courses appear as "CAI 5XXX";
+  matched by title and credits. `secure.aa.ufl.edu/Approval/reports/19996` returns a near-empty page.
+- ✅ **UF Jacksonville** `jax.ufl.edu/programs/ai-health-science`: programme facts, featured courses, career outcomes.
+- ✅ Outside links read: Stanford CS224W (`web.stanford.edu/class/cs224w/`, public slides), FDA AI-enabled medical devices
+  list, Elements of AI, Google MLCC. ❌ `dmml.asu.edu/smm/` forwards to `socialmediamining.info`, whose certificate fails;
+  the *Social Media Mining* textbook is cited by name only.
+
+### Findings
+
+- **`CAI5005` is two courses on one number** (USF technical AI survey; UNF AI literacy); one guide, each labelled.
+- **`CAI5720`** written from the degree proposal, as a limited-information guide that says so.

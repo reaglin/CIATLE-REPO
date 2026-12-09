@@ -4366,6 +4366,19 @@ None blocks anything; points for Ron when convenient.
 - **`CAI2511` (SPC)**: no official description found; limited-information guide from the title.
 - **`CAI2000` (Valencia, Hillsborough)**: both publish only the title and credits; limited-information guide.
 
+## 165. ℹ️ Batch 284 findings (informational, found 2026-12-09)
+
+None blocks anything; points for Ron when convenient.
+
+- **`CAI5005` carries two different courses**: USF *Introduction to Artificial Intelligence* (the statewide title; a
+  technical survey: search, constraints, knowledge, natural language) and UNF *AI for All* (AI literacy for graduate
+  students in any field, "without delving into complex programming or mathematical theories"). Published as one guide with
+  each labelled, as `CAI2001` was (item 164); a **split candidate** (`CAI5005-SCNS` / `CAI5005-UNF`), since both halves
+  are sourced. UNF's own AI page still calls its course **IDC 5001**, a number not in the SCNS flat file.
+- **`CAI5720` (UF)**: UF's catalogue entry was not reachable (the graduate courses A-Z route lands on the catalogue home
+  page); the description is from UF's AIBHS M.S. proposal on fora.aa.ufl.edu, written before the number was assigned
+  ("CAI 5XXX"). Matched by title, credits and sequence (CAI5721, CAI5724, CAI5731 all in the flat file).
+
 ## Resolved
 
 *(Nothing yet — items move here with the date and what was decided.)*
