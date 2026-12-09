@@ -27,9 +27,9 @@ continues around every one of them.
 | | Count |
 |---|---|
 | ⏳ **Awaiting a decision from Ron** | **93** |
-| Informational — recorded, no decision needed | 40 |
+| Informational — recorded, no decision needed | 42 |
 | ✅ Resolved | 31 |
-| **Total items** | **164** |
+| **Total items** | **166** |
 
 ---
 
@@ -131,7 +131,7 @@ continues around every one of them.
 | **133** | ℹ️ Power electronics under four numbers; UF prints a prerequisite that does not exist; UWF dropped `EEL4610` (batch 248) |
 | **143** | `STA3024` — one number, two subjects: Statistics II vs SAS programming (found 2026-11-23, batch 254) — **split candidate** |
 
-### Informational — no decision needed (40)
+### Informational — no decision needed (42)
 
 | # | Item |
 |---|---|
@@ -175,6 +175,8 @@ continues around every one of them.
 | 162 | ℹ️ Batch 277 findings (informational, found 2026-12-03) |
 | 163 | ℹ️ Batch 278 findings (informational, found 2026-12-03) |
 | 164 | ℹ️ Batch 283 findings (informational, found 2026-12-09) |
+| 165 | ℹ️ Batch 284 findings (informational, found 2026-12-09) |
+| 166 | ℹ️ Batch 285 findings (informational, found 2026-12-09) |
 
 ### ✅ Resolved (31)
 
@@ -4378,6 +4380,22 @@ None blocks anything; points for Ron when convenient.
 - **`CAI5720` (UF)**: UF's catalogue entry was not reachable (the graduate courses A-Z route lands on the catalogue home
   page); the description is from UF's AIBHS M.S. proposal on fora.aa.ufl.edu, written before the number was assigned
   ("CAI 5XXX"). Matched by title, credits and sequence (CAI5721, CAI5724, CAI5731 all in the flat file).
+
+## 166. ℹ️ Batch 285 findings (informational, found 2026-12-09)
+
+None blocks anything; points for Ron when convenient.
+
+- **`CAI1001` / `CAI1001C` is a packaging pair** (7 lecture carriers, 6 `C` carriers, all 3 cr, no overlap). Written as two
+  guides with a one-sentence notation. `CAI1001C`'s 60 hours is **derived** (no `C` carrier publishes hours); the lecture form's
+  45 is FSCJ's published figure. FSCJ and Pasco-Hernando title `CAI1001` *Introduction to Artificial Intelligence*, the
+  statewide title of `CAI1000`/`CAI2000`, while `CAI2001` carries this course's statewide title *AI Thinking* (item 164).
+  Pasco-Hernando's row is status **P** (pending), effective 2026-12-14.
+- **`CAI2300` and `CAI2840` sit at a different point in every college's sequence**: prerequisites are CAP2751 (Palm Beach
+  State), CAI 1000 as a possible corequisite (Lake-Sumter), CAI 2000 + COP 1000 (Valencia), none listed (NWFSC), and
+  CAI2100C machine learning for the `C` forms (FSCJ, Miami Dade). Each guide carries a per-college table.
+- **Tallahassee State carries `CAI2300C` and `CAI2840C` at 4 credits**; every other carrier of either number at 3.
+- **`CAI2220`** (two carriers): Palm Beach State's description still names BARD (now Gemini); the guide says the course dates
+  quickly. Outcomes beyond the shared description are marked "commonly covered".
 
 ## Resolved
 

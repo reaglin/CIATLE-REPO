@@ -26513,3 +26513,30 @@ written, validated clean, pushed and confirmed live**; none declined or held. Ba
 
 - **`CAI5005` is two courses on one number** (USF technical AI survey; UNF AI literacy); one guide, each labelled.
 - **`CAI5720`** written from the degree proposal, as a limited-information guide that says so.
+
+## Batch 285 — scheduled request check (AI Thinking, prompt engineering, NLP, computer vision), 2026-12-09
+
+Six requests waiting at the start (`CAI1001`, `CAI1001C`, `CAI2220`, `CAI2300`, `CAI2840`, `CAI2840C`), none held; the only
+REVIEW_QUEUE mentions were item 164 (informational). **All six written, validated clean, pushed and confirmed live**; none
+declined or held. Base data already on the site (batch 282). 0 guide requests and 0 career-path requests waiting at the end.
+Scripts: `scratchpad/b285_build.py`, `scratchpad/b285/carr.py` (flat-file carriers with institution names and public flag),
+`scratchpad/b285/live.py` (live check). Findings for Ron: `REVIEW_QUEUE.md` item 166.
+
+### Source register
+
+- ✅ **SCNS flat file**: `CAI1001` EFSC, FSCJ, FSWSC (eff 2026-08), NWFSC, PBSC, PHSC (status P, eff 2026-12-14), SCF (eff
+  2026-08), all 3. `CAI1001C` BC, FGC, MDC, PESC, SSCF, TSC, all 3 (Doral and Keiser private). `CAI2220` LSSC, PBSC 3.
+  `CAI2300` FGC, HC, LSSC, NWFSC, PBSC, VC 3; `CAI2300C` BC, EFSC, FSCJ, MDC, PESC 3, **TSC 4**. `CAI2840` FGC, LSSC, PBSC 3;
+  `CAI2840C` BC, EFSC, FSCJ, MDC, PESC 3, **TSC 4**.
+- ✅ **FSCJ Coursedog cache**: `CAI1001` 45 contact hours, prerequisite "None", C or better; `CAI2300C`/`CAI2840C` 60 hours
+  (Lecture/Laboratory Combination), prerequisite `CAI2100C` (group 1223951).
+- ✅ **NWFSC Coursedog cache** (eff 2026-08-17): `CAI1001` (Five Big Ideas in AI) and `CAI2300` descriptions, 3 lecture / 0 lab.
+- ✅ **MDC competencies PDFs** (Fall 2025), same `<ID>%20<Title>.pdf` pattern as batch 282: `CAI1001C%20Artificial%20Intelligence%20(AI)%20Thinking.pdf`,
+  `CAI2300C%20Introduction%20to%20Natural%20Language%20Processing.pdf`, `CAI2840C%20Introduction%20to%20Computer%20Vision.pdf`.
+- ✅ **Palm Beach State**: the host is `palmbeachstate.smartcatalogiq.com` (⚠ `pbsc.smartcatalogiq.com` 404s):
+  `cai1001` (tagged AA), `cai2220` (CAI1001 C), `cai2300` and `cai2840` (CAP2751 C).
+- ✅ **Lake-Sumter** CAI courseleaf page (`CAI 2220`, `2300`, `2840`); **Valencia** CAI page (`CAI 2300`, 3/3/0, CAI 2000 +
+  COP 1000); **Seminole State** `catalog/courses/cai1001c` (zero-textbook-cost online section, Spring 2027).
+- ✅ Outside links read: Hugging Face LLM Course, Stanford CS224N, NLTK Book, Stanford CS231n, OpenCV 4.x tutorials, Claude
+  prompt engineering overview, promptingguide.ai. Reused from batches 282–283 (same day): Elements of AI, NIST AI RMF, Google
+  MLCC, O*NET 15-2051.00.
