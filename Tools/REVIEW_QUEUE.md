@@ -4452,6 +4452,23 @@ None blocks anything; points for Ron when convenient.
 - **The NIST AI RMF page** (`nist.gov/itl/ai-risk-management-framework`, linked from earlier CAI guides) now leads with a draft
   update released 2026-12-09; not linked in this batch. Earlier guides' links still resolve.
 
+## 170. ℹ️ Batch 289 findings (informational, found 2026-12-09)
+
+None blocks anything; points for Ron when convenient.
+
+- **UWF carries *Artificial Intelligence Enabled Software Development* at two levels** (`CAI4827`, `CAI6828`, both from
+  2026-08-24) with **different descriptions and no concurrent-offering note**, unlike `CAI4606`/`CAI5607`, which UWF lists as
+  offered concurrently. The two guides cross-link and tell students to ask before taking both.
+- **`CAI4606`**: SCNS title *Generative AI*, no effective date; UWF's catalogue titles it *Generative AI Architectures and
+  Algorithms*. UWF also has `CAI4829` *Applications of Generative AI* (a different, lower-bar course); the guide distinguishes them.
+- **Valencia's prerequisite text names `COP 1000`, but the state record has Valencia's `COP1000` rows discontinued (1996, 2014)**
+  and its active course is `COP1000C` (2023-09). Affects `CAI2100`, `CAI2200` and `CAI2300` at Valencia; the `CAI2200` guide says so.
+- **NLP at upper division runs on two numbers**: `CAI4304` (FAU, FIU, Florida Poly, all new in 2026) and `CAP4641` (UCF, UF, USF).
+  USF also has `CAI4332` *Intro to Large Language Models* pending from 2027-08 (not listed on the site; no active carrier).
+- **Placeholder titles on live courses**: `CAI4203` and `CAI4002` show the course id as their title on the site (both have guides).
+  Not changed in this run (a course upsert replaces offerings); worth a base-data pass.
+- **`catalog.uwf.edu` answered again** (search route and the CAI PDF) after refusing in batches 286–287.
+
 ## Resolved
 
 *(Nothing yet — items move here with the date and what was decided.)*

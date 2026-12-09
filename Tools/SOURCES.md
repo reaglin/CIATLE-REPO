@@ -26677,3 +26677,34 @@ entries from every `*_courses.json`, `live.py` listing and guide status). Findin
   `CNT4149` deep learning, `CAI4854` embedded AI and graduate `CAI5858`. The guides link each to the others.
 - **`CAI4525C` is RPA** (UiPath vocabulary in Miami Dade's competencies); USF's pending `CAI4525` is unread.
 - **`CAI5731` at 2 credits**; 30 hours by the credit convention.
+
+## Batch 289 — scheduled request check (LLMs, generative AI, NLP, AI-enabled software development), 2026-12-09
+
+Seven requests waiting at the start (`CAI6602`, `CAI6828`, `CAI4223`, `CAI4606`, `CAI2200`, `CAI4304`, `CAI4827`), none held, no
+REVIEW_QUEUE notes. **All seven written, validated clean, pushed and confirmed live**; none declined or held. All were already
+listed. 0 guide requests and 0 career-path requests waiting at the end. Scripts: `scratchpad/b289_build.py`, `scratchpad/b289/`
+(`cache.py`, `live.py`, `titles.py` public offerings by title regex, `check.py` phrase check on saved outside pages). Findings for
+Ron: `REVIEW_QUEUE.md` item 170.
+
+### Source register
+
+- ✅ **SCNS flat file**: single carriers `CAI6602` FGCU (2026-08), `CAI6828` and `CAI4827` UWF (both 2026-08-24), `CAI4223` FAU
+  (2026-01; Keiser private), `CAI4606` UWF (no date), `CAI2200` Valencia (2025-01). `CAI4304` FAU (2026-01), FIU (2026-08), FLPOLY
+  (2026-08-17); Keiser private since 2023. All 3 cr. Related numbers by title: `CAP4641` UCF, UF, USF; `CAI4313` FGCU; USF `CAI4332`
+  pending (P, 2027-08); `CAI4203` FGCU, FIU, FLPOLY, USF, UWF; UWF `CAI4829`; FIU `CAI4863`; FAU `CAI4742`.
+- ✅ **Coursedog caches**: FAU (`CAI4223`, `CAI4304`: descriptions, prerequisites, 3 lecture/contact hours); FIU (`CAI4304`).
+- ✅✅ **UWF answered again**: `catalog.uwf.edu/search/?P=CAI%204827` (and `%206828`, `%204606`) and
+  `courseinformation/courses/cai/cai.pdf` with a browser user agent (`scratchpad/b286/probe.py`); the PDF also gave `CAI4002`,
+  `CAI4930`/`CAI5931` (concurrent pair, *Emerging Trends in AI*), `CAI6005`, `CAI4829`.
+- ✅ **FGCU** `catalog.fgcu.edu/search/?P=CAI%206602` (browser UA): description, no prerequisite. **Valencia**
+  `coursedescriptions/coursesoffered/cai/`: `CAI 2200` 3/3/0, prereq C in CAI 2000 and COP 1000.
+- ❌ **Florida Poly** acalog search: empty 202 again.
+- ✅ **Outside links read**: course.fast.ai, GitHub Docs *About GitHub Copilot*, genai.owasp.org/llm-top-10/, d2l.ai, HF LLM Course,
+  HF Diffusion Models Course, Stanford CS224N, O*NET 15-1252.00, 15-2051.00, 15-1221.00 (linked, figures not quoted).
+  ❌ Not used: `csrc.nist.gov/pubs/sp/800/218/a/final` (503).
+
+### Findings
+
+- **UWF's AI-enabled software development at two levels** with different descriptions and no concurrent note (item 170).
+- **Valencia's `COP 1000` prerequisite** names a number whose rows are discontinued; its active course is `COP1000C`.
+- **Upper-division NLP on two numbers** (`CAI4304`, `CAP4641`); the guide names both.
