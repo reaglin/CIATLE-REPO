@@ -27,9 +27,9 @@ continues around every one of them.
 | | Count |
 |---|---|
 | ⏳ **Awaiting a decision from Ron** | **93** |
-| Informational — recorded, no decision needed | 43 |
+| Informational — recorded, no decision needed | 44 |
 | ✅ Resolved | 31 |
-| **Total items** | **167** |
+| **Total items** | **168** |
 
 ---
 
@@ -131,7 +131,7 @@ continues around every one of them.
 | **133** | ℹ️ Power electronics under four numbers; UF prints a prerequisite that does not exist; UWF dropped `EEL4610` (batch 248) |
 | **143** | `STA3024` — one number, two subjects: Statistics II vs SAS programming (found 2026-11-23, batch 254) — **split candidate** |
 
-### Informational — no decision needed (43)
+### Informational — no decision needed (44)
 
 | # | Item |
 |---|---|
@@ -178,6 +178,7 @@ continues around every one of them.
 | 165 | ℹ️ Batch 284 findings (informational, found 2026-12-09) |
 | 166 | ℹ️ Batch 285 findings (informational, found 2026-12-09) |
 | 167 | ℹ️ Batch 286 findings (informational, found 2026-12-09) |
+| 168 | ℹ️ Batch 287 findings (informational, found 2026-12-09) |
 
 ### ✅ Resolved (31)
 
@@ -4414,6 +4415,24 @@ None blocks anything; points for Ron when convenient.
 - **`CAI5026`**: FIU, UF and USF each use their own title; UF's is the health-focused AIBHS core course (description from the
   program proposal, as for `CAI5720`, item 165).
 - **`CAI5335`** (USF, UWF) written as limited information: USF's one-sentence description; UWF's catalogue unreachable.
+
+## 168. ℹ️ Batch 287 findings (informational, found 2026-12-09)
+
+None blocks anything; points for Ron when convenient.
+
+- **`CAI6107` carries two different courses**: statewide *Machine Learning (G)*, taught by FGCU (*Advanced Machine Learning*)
+  and UWF (*Machine Learning*); and **FAU *Quantum Machine Learning*** (from 2026-08; graduate standing in EECS, an
+  undergraduate ML course expected). One guide with each labelled, as `CAI4104` (item 167); a **split candidate**
+  (`CAI6107-SCNS` / `CAI6107-FAU`) once UWF's description can be read.
+- **`CAI6803`**: FAU teaches the statewide *Data Analysis and Modeling for Cybersecurity* (investigation, traffic analysis,
+  attribution); UWF (from 2026-08-24) titles it *Deep Learning for Cybersecurity*. Different emphasis, same field; labelled in
+  one guide. UWF's description unread.
+- **Renumbering onto CAI at USF**: `CAP6619` Deep Learning was discontinued on 2024-08-02, the day `CAI5205` began there, and
+  `CAP4410` Computer Vision was discontinued the same month (`CAI4841` at USF from 2026-08). FAU still teaches `CAP6619`.
+  The guides say older transcripts may carry the old numbers.
+- **`CAI3012C`** (Broward only, 4 cr) written as limited information: *Machine Learning with Python II* has no part I on CAI;
+  Broward's `COP2044C` *Machine Learning with Python* is the likely first course by title only. Broward's catalogue 403/404.
+- **`catalog.uwf.edu` refused or timed out all run** (five UWF carriers in this batch), as in batch 286.
 
 ## Resolved
 

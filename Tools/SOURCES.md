@@ -26594,3 +26594,49 @@ fetch, `pdftext.py`, `live.py`). Findings for Ron: `REVIEW_QUEUE.md` item 167.
   graduation"; Palm Beach State the same project) against a broader applications course (NWFSC). **Tallahassee State 4 cr.**
 - **`CAI3821C`/`CAI3822C`**: EFSC's state record dates part II (2026-03) before part I (2026-08); the guides say so.
 - **`CAI5026`**: three titles, one subject; UF's is health-focused with alignment, economics and law.
+
+## Batch 287 — scheduled request check (graduate AI, computer vision, AI for cybersecurity), 2026-12-09
+
+Six requests waiting at the start (`CAI6803`, `CAI6107`, `CAI5607`, `CAI5205`, `CAI4841`, `CAI4802`), none held, no
+REVIEW_QUEUE notes; one more (`CAI3012C`) arrived during the run and was taken. **All seven written, validated clean, pushed
+and confirmed live**; none declined or held. All seven were already listed on the site. 0 guide requests and 0 career-path
+requests waiting at the end. Scripts: `scratchpad/b287_build.py`, `scratchpad/b287/` (`cache.py` cached entries, `probe.py`
+browser-UA fetch, `blocks.py` courseleaf text, `oldid.py` renumbering trail by `id_course_old`, `bcai.py` Broward's CAI
+courses). Findings for Ron: `REVIEW_QUEUE.md` item 168.
+
+### Source register
+
+- ✅ **SCNS flat file**: `CAI6803` FAU (eff 2024-05), UWF (*Deep Learning for Cybersecurity*, eff 2026-08-24). `CAI6107`
+  (statewide *Machine Learning (G)*) UWF (eff 2023-08), FGCU (*Advanced Machine Learning*, 2024-08), **FAU *Quantum Machine
+  Learning*** (2026-08). `CAI5607` FIU, UWF (both eff 2026-08). `CAI5205` (statewide *Deep Learning (G)*) USF (2024-08-02),
+  FGCU (*Adv Neural Net & Deep Learning*, 2024-08), UWF (2026-08-17). `CAI4841` (statewide *Computer Vision (U)*) FIU (2025-08),
+  USF (2026-08). `CAI4802` FAU (2024-08), UWF (*AI and Machine Learning for Cybersecurity*, 2026-08-17). `CAI3012C` Broward
+  only, **4 cr** (2024-12-10). All 3 cr otherwise; no clock hours.
+- ✅ **Related numbers** (same file): USF `CAP6619` Deep Learning discontinued 2024-08-02 (the day `CAI5205` began there); FAU
+  `CAP6619` active; FSU `CAP5619` *Deep and Reinforcement Learning Fundamentals*. USF `CAP4410` Computer Vision discontinued
+  2024-08; `CAP4410` UF, FLPOLY (from 2026-08); `CAP4453` UCF, FIU, FLPOLY; `CAP5415` UCF, FGCU, FLPOLY; `CAP6415` FAU.
+  Graduate ML: `CAP5610` UCF, FIU, FLPOLY, NCF; `CAP6610` UF, FAU, UNF. Broward `COP2044C` *Machine Learning with Python* (3 cr,
+  2022) is the only other "Machine Learning with Python" title in the state.
+- ✅ **FAU Coursedog cache** (`fau_courses.json`): `CAI4802` (prereq CAP 4773 and COP 3410C or COP 3530C, C), `CAI6107` (Quantum
+  ML; graduate standing in EECS), `CAI6803` (permission of instructor); all 3 lecture hours. **FIU Coursedog cache**: `CAI4841`,
+  `CAI5607` descriptions (lecture; no requisites recorded).
+- ✅ **FGCU** `catalog.fgcu.edu/search/?P=CAI%205205` and `?P=CAI%206107` with a browser user agent (descriptions, no prereqs).
+- ✅ **USF course inventory** `cloud.usf.edu/academic-programs/details/prefix/CAI/code/4841` (prereq COP 4530, C) and `/5205`
+  (no prerequisites), via WebFetch.
+- ❌ `catalog.uwf.edu` (connection refused / timeout, both by script and WebFetch) for all five UWF carriers;
+  `catalog.broward.edu/course-descriptions/cai/` 404 by script, 403 by WebFetch.
+- ✅ Outside links read: deeplearningbook.org, d2l.ai, Stanford CS236 (`deepgenerativemodels.github.io`, a Fall 2023 page),
+  Hugging Face Diffusion Models Course, MITRE ATT&CK, NIST CSF 2.0, NIST AI 100-2 E2025, O*NET 15-1212.00 and 15-1221.00 (linked,
+  figures not quoted), UNB CIC datasets, IBM Quantum Learning `quantum.cloud.ibm.com/learning/en/courses/quantum-machine-learning`
+  (the old `learning.quantum.ibm.com/course/machine-learning-with-qiskit` redirects to a 404), Szeliski *Computer Vision* 2nd ed.
+  ❌ Not used: `pennylane.ai/qml` and `atlas.mitre.org` (only a title loaded). Reused (same day): CS231n, OpenCV tutorials, HF LLM
+  Course, CS229, scikit-learn, Google MLCC, NIST AI RMF, O*NET 15-2051.00 and 15-1252.00.
+
+### Findings
+
+- **`CAI6107` is two courses on one number**: graduate machine learning (FGCU, UWF) and FAU's quantum machine learning. One
+  guide, each labelled; split candidate.
+- **`CAI6803`**: FAU's investigation-and-attribution course against UWF's *Deep Learning for Cybersecurity*; labelled.
+- **USF moved deep learning and computer vision from CAP to CAI** (`CAP6619` → `CAI5205`, `CAP4410` → `CAI4841`); the guides
+  tell students that older transcripts may carry the old numbers.
+- **`CAI3012C`** limited information: Broward only, 4 cr, part II with no part I on CAI; 60 hours as the credit-hour minimum.
