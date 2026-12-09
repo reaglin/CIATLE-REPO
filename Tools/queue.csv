@@ -1701,6 +1701,7 @@ ANT2511L,BIOLOGICAL ANTHROPOLOGY LAB,6,pushed,994,2026-09-04T01:12:11Z,2026-09-0
 ANT3241,ANTHROPOLOGY OF RELIGION,6,pushed,994,2026-09-04T01:12:11Z,2026-09-04T09:39:27Z,2026-09-04T09:50:26Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 APK3110C,EXERCISE PHYSIOLOGY,6,pushed,994,2026-09-04T01:12:11Z,2026-09-06T03:42:25Z,2026-09-06T03:42:52Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 APK4125C,EXERCISE PRESCRIPTION,6,pushed,994,2026-09-04T01:12:11Z,2026-09-06T03:42:25Z,2026-09-06T03:42:52Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
+CAI2300C,INTRODUCTION TO NATURAL LANGUAGE PROCESSING,6,pushed,994,2026-12-09T18:51:23Z,2026-12-09T18:51:22Z,2026-12-09T18:51:35Z,(added by reconcile from orphan draft)
 CAI2840C,INTRODUCTION TO COMPUTER VISION,6,pushed,994,2026-12-09T13:36:48Z,2026-12-09T13:36:45Z,2026-12-09T13:36:50Z,(added by reconcile from orphan draft)
 CAI4105,MACHINE LEARNING,6,pushed,994,2026-12-09T15:45:42Z,2026-12-09T15:45:38Z,2026-12-09T15:45:45Z,(added by reconcile from orphan draft)
 CET1112C,LOGIC CIRCUITS I,6,pushed,994,2026-05-04T00:32:59Z,2026-05-02T02:25:40Z,2026-05-04T00:33:34Z,(added by reconcile from orphan draft)
@@ -2862,6 +2863,7 @@ STA3162C,APPLIED STATISTICS,1,queued,999,2026-09-04T01:12:13Z,,,"UWF build 2026-
 TPA3230C,COSTUME DESIGN,1,queued,999,2026-09-04T01:12:12Z,,,HELD for Ron - batch 173. THREE subjects under one number: UWF TPA3230 = Costume Construction; FGCU TPA3230 = Costume Design; FIU TPA3230 = Costume History; FSU TPA3230 = Costuming I (sewing). Also NO institution carries the C suffix. Statewide title (Costume Design) matches only the FGCU minority reading. See REVIEW_QUEUE item 25.
 BCN3731C,CONSTRUCTION SAFETY,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T09:53:10Z,2026-09-15T09:53:29Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 BCN4564,CONSTRUCTION MECHANICS II,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T09:53:10Z,2026-09-15T09:53:29Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
+CAI4525C,ARTIFICIAL INTELLIGENCE SYSTEMS AUTOMATION,1,pushed,999,2026-12-09T18:51:23Z,2026-12-09T18:51:22Z,2026-12-09T18:51:35Z,(added by reconcile from orphan draft)
 CES3100C,STRUCTURAL ANALYSIS,1,pushed,999,2026-09-04T01:12:11Z,2026-09-12T00:45:01Z,2026-09-12T00:45:16Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 CES4605C,STEEL DESIGN,1,pushed,999,2026-09-04T01:12:11Z,2026-09-12T00:45:01Z,2026-09-12T00:45:16Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 CGN2328C,TECHNICAL DRAWING AND VISUALIZATION,1,pushed,999,2026-09-04T01:12:12Z,2026-09-12T02:27:38Z,2026-09-12T02:27:51Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -2899,7 +2901,7 @@ TPA4045C,COSTUME DESIGN I,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T21:38:44Z
 TPA4077C,SCENE PAINTING,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T21:38:44Z,2026-09-15T21:39:11Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 TTE3004C,TRANSPORTATION ENGINEERING,1,pushed,999,2026-09-04T01:12:12Z,2026-09-12T02:27:38Z,2026-09-12T02:27:51Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 COM4564C,SOCIAL MEDIA MANAGEMENT,1,skipped,999,2026-09-04T01:12:12Z,,,"No PUBLIC carrier: only carrier is Keiser (private), and the public-institution scope rule applies. Guide written at the bare number COM4564 (UWF), same statewide title and description."
-CAI3012C,Machine Learning with Python II,,pushed,1000,2026-12-09T16:13:28Z,2026-12-09T16:13:27Z,2026-12-09T16:13:33Z,(added by reconcile from orphan draft)
+CAI6528,Agentic AI,,pushed,1000,2026-12-09T18:52:27Z,2026-12-09T18:52:26Z,2026-12-09T18:52:32Z,(added by reconcile from orphan draft)
 ACG2021,Principles of Financial Accounting,,pushed,1000,2026-10-01T21:24:02Z,2026-10-01T21:23:56Z,2026-10-01T21:24:10Z,(added by reconcile from orphan draft)
 ACG2061,Computers and Accounting,,pushed,1000,2026-11-24T22:55:33Z,2026-11-24T22:54:31Z,2026-11-24T22:56:06Z,(added by reconcile from orphan draft)
 ACG2071,Managerial Accounting,,pushed,1000,2026-11-22T16:43:31Z,2026-11-22T16:43:10Z,2026-11-22T16:43:39Z,(added by reconcile from orphan draft)
@@ -2966,10 +2968,18 @@ CAI2511,Artificial Intelligence Systems,,pushed,1000,2026-12-09T12:57:10Z,2026-1
 CAI2702,AI-Enhanced Project Management,,pushed,1000,2026-12-09T12:57:10Z,2026-12-09T12:57:03Z,2026-12-09T12:57:13Z,(added by reconcile from orphan draft)
 CAI2820,Artificial Intelligence Applications Solutions,,pushed,1000,2026-12-09T15:45:42Z,2026-12-09T15:45:38Z,2026-12-09T15:45:46Z,(added by reconcile from orphan draft)
 CAI2840,Introduction to Computer Vision,,pushed,1000,2026-12-09T13:36:48Z,2026-12-09T13:36:45Z,2026-12-09T13:36:51Z,(added by reconcile from orphan draft)
+CAI3012C,Machine Learning with Python II,,pushed,1000,2026-12-09T16:13:28Z,2026-12-09T16:13:27Z,2026-12-09T16:13:33Z,(added by reconcile from orphan draft)
+CAI3801,Artificial Intelligence and Analytics for Organizations,,pushed,1000,2026-12-09T18:51:23Z,2026-12-09T18:51:22Z,2026-12-09T18:51:35Z,(added by reconcile from orphan draft)
+CAI3864,Data Engineering in ECE,,pushed,1000,2026-12-09T18:51:23Z,2026-12-09T18:51:22Z,2026-12-09T18:51:35Z,(added by reconcile from orphan draft)
+CAI3865,Applied AI Fundamentals in ECE,,pushed,1000,2026-12-09T18:51:23Z,2026-12-09T18:51:22Z,2026-12-09T18:51:36Z,(added by reconcile from orphan draft)
+CAI4714,Low Code Application Development,,pushed,1000,2026-12-09T18:51:23Z,2026-12-09T18:51:22Z,2026-12-09T18:51:36Z,(added by reconcile from orphan draft)
 CAI4805,Artificial Intelligence Implementation and Maintenance,,pushed,1000,2026-12-09T12:57:10Z,2026-12-09T12:57:03Z,2026-12-09T12:57:13Z,(added by reconcile from orphan draft)
 CAI4824C,Artificial Intelligence for Business,,pushed,1000,2026-12-09T12:57:10Z,2026-12-09T12:57:03Z,2026-12-09T12:57:13Z,(added by reconcile from orphan draft)
+CAI4854,Embedded AI,,pushed,1000,2026-12-09T18:51:23Z,2026-12-09T18:51:22Z,2026-12-09T18:51:36Z,(added by reconcile from orphan draft)
 CAI5133,Social Media Mining (Graduate),,pushed,1000,2026-12-09T13:04:32Z,2026-12-09T13:04:28Z,2026-12-09T13:04:33Z,(added by reconcile from orphan draft)
 CAI5720,Fundamentals of Artificial Intelligence in Medicine I,,pushed,1000,2026-12-09T13:04:32Z,2026-12-09T13:04:28Z,2026-12-09T13:04:34Z,(added by reconcile from orphan draft)
+CAI5731,Biostatistics for AI,,pushed,1000,2026-12-09T18:51:23Z,2026-12-09T18:51:22Z,2026-12-09T18:51:36Z,(added by reconcile from orphan draft)
+CAI5858,Advanced Embedded AI,,pushed,1000,2026-12-09T18:51:23Z,2026-12-09T18:51:22Z,2026-12-09T18:51:36Z,(added by reconcile from orphan draft)
 CEN6030,Agile Software Engineering,,pushed,1000,2026-11-23T18:55:07Z,2026-11-23T18:54:43Z,2026-11-23T18:55:27Z,(added by reconcile from orphan draft)
 CET1112,Digital Electronics & Microprocessors (no public carrier — see CET1112C),,pushed,1000,2026-11-24T22:55:37Z,2026-11-24T22:45:19Z,2026-11-24T22:56:07Z,(added by reconcile from orphan draft)
 CET1178,A+ Certification Hardware,,pushed,1000,2026-10-02T17:30:29Z,2026-10-02T17:30:19Z,2026-10-02T17:30:45Z,(added by reconcile from orphan draft)

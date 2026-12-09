@@ -26640,3 +26640,40 @@ courses). Findings for Ron: `REVIEW_QUEUE.md` item 168.
 - **USF moved deep learning and computer vision from CAP to CAI** (`CAP6619` → `CAI5205`, `CAP4410` → `CAI4841`); the guides
   tell students that older transcripts may carry the old numbers.
 - **`CAI3012C`** limited information: Broward only, 4 cr, part II with no part I on CAI; 60 hours as the credit-hour minimum.
+
+## Batch 288 — scheduled request check (NLP lab form, embedded AI, automation, biostatistics, agentic AI), 2026-12-09
+
+Nine requests waiting at the start (`CAI2300C`, `CAI3801`, `CAI3864`, `CAI3865`, `CAI4525C`, `CAI4714`, `CAI4854`, `CAI5731`,
+`CAI5858`), none held; `CAI2300C` and `CAI5731` were mentioned (informationally) by items 166 and 165. Three more arrived during the
+run (`CAI6528`, `CAI6602`, `CAI6828`); the first was taken to reach ten. **All ten written, validated clean, pushed and confirmed
+live**; none declined or held. All were already listed. Scripts: `scratchpad/b288_build.py`, `scratchpad/b288/` (`cache.py` cached
+entries from every `*_courses.json`, `live.py` listing and guide status). Findings for Ron: `REVIEW_QUEUE.md` item 169.
+
+### Source register
+
+- ✅ **SCNS flat file**: `CAI2300C` BC (2025-08-08), EFSC (2026-03-17), FSCJ (2024-08), MDC (2023-05), PESC (2025-08-11) at 3,
+  **TSC 4** (2024-07-16). Single carriers: `CAI3801` USF (2025-08), `CAI3864` FIU (2025-08), `CAI3865` FIU (2026-08), `CAI4854` FIU
+  (2025-08), `CAI5858` FIU (no date), `CAI4525C` MDC (2023-09), `CAI4714` FSU (2025-08-25), **`CAI5731` UF at 2 cr** (2025-08),
+  `CAI6528` USF (2026-08). USF `CAI4525` *Intelligent Process and Systems Automation* pending (P, 2027-08). Related: FIU `CNT4149`
+  *Deep Learning in ECE*, `EEL2880`; MDC `CAI4505C`, `CAI4510C`.
+- ✅ **Coursedog caches**: FIU (`CAI3864`, `CAI3865`, `CAI4854`, `CAI5858`: one-sentence descriptions with prerequisites in the
+  text; lecture), FSU (`CAI4714`: description, 3 contact hours), FSCJ (`CAI2300C`: description, 60 hours, prereq `CAI2100C`).
+- ✅ **USF course inventory** `cloud.usf.edu/academic-programs/details/prefix/CAI/code/3801` and `/6528` (WebFetch; descriptions
+  partly summarised, prerequisites verbatim). ❌ `/code/4525` returns an "Unhandled Global Application Error" page.
+- ✅ **Miami Dade competencies** `mdc.edu/asa/documents/competencies/pdf/CAI4525C%20Artificial%20Intelligence%20Systems%20Automation.pdf`
+  (WebFetch saves the PDF; text with pypdf, `scratchpad/b286/pdftext.py`, run without `-I` so pypdf loads).
+- ✅ **UF AIBHS M.S. proposal** (fora.aa.ufl.edu, the batch-284 PDF): *Biostatistics for AI in Medicine* (2 cr) description, first
+  fall term, transfer by petition (max 15 cr, B or better), face-to-face/hybrid/synchronous online.
+- ✅ **Outside links read**: TinyMLedu `tinyml.seas.harvard.edu`, Edge Impulse docs, LiteRT for Microcontrollers (now at
+  `developers.google.com/edge/litert/microcontrollers/overview`), Power Apps overview, Power Automate getting started, UiPath
+  Academy, statlearning.com, OpenIntro Statistics, Apache Spark docs, Anthropic *Building effective AI agents*, Hugging Face AI
+  Agents Course, O*NET 17-2061.00, 15-2041.00, 15-1211.00, 15-1243.00. Reused (same day): NLTK book, CS224N, HF LLM Course, Google
+  MLCC, O*NET 15-2051.00 and 15-1252.00, MDC `CAI2300C` competencies. ❌ Not used: `tinyml.org` (redirects to the Edge AI
+  Foundation's site); `nist.gov/itl/ai-risk-management-framework` (its content had changed; see item 169).
+
+### Findings
+
+- **FIU builds an AI sequence for ECE students on `CAI`**: `CAI3865` survey (from 2026-08) and `CAI3864` data engineering, then
+  `CNT4149` deep learning, `CAI4854` embedded AI and graduate `CAI5858`. The guides link each to the others.
+- **`CAI4525C` is RPA** (UiPath vocabulary in Miami Dade's competencies); USF's pending `CAI4525` is unread.
+- **`CAI5731` at 2 credits**; 30 hours by the credit convention.

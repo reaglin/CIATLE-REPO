@@ -27,9 +27,9 @@ continues around every one of them.
 | | Count |
 |---|---|
 | ⏳ **Awaiting a decision from Ron** | **93** |
-| Informational — recorded, no decision needed | 44 |
+| Informational — recorded, no decision needed | 45 |
 | ✅ Resolved | 31 |
-| **Total items** | **168** |
+| **Total items** | **169** |
 
 ---
 
@@ -131,7 +131,7 @@ continues around every one of them.
 | **133** | ℹ️ Power electronics under four numbers; UF prints a prerequisite that does not exist; UWF dropped `EEL4610` (batch 248) |
 | **143** | `STA3024` — one number, two subjects: Statistics II vs SAS programming (found 2026-11-23, batch 254) — **split candidate** |
 
-### Informational — no decision needed (44)
+### Informational — no decision needed (45)
 
 | # | Item |
 |---|---|
@@ -179,6 +179,7 @@ continues around every one of them.
 | 166 | ℹ️ Batch 285 findings (informational, found 2026-12-09) |
 | 167 | ℹ️ Batch 286 findings (informational, found 2026-12-09) |
 | 168 | ℹ️ Batch 287 findings (informational, found 2026-12-09) |
+| 169 | ℹ️ Batch 288 findings (informational, found 2026-12-09) |
 
 ### ✅ Resolved (31)
 
@@ -4433,6 +4434,23 @@ None blocks anything; points for Ron when convenient.
 - **`CAI3012C`** (Broward only, 4 cr) written as limited information: *Machine Learning with Python II* has no part I on CAI;
   Broward's `COP2044C` *Machine Learning with Python* is the likely first course by title only. Broward's catalogue 403/404.
 - **`catalog.uwf.edu` refused or timed out all run** (five UWF carriers in this batch), as in batch 286.
+
+## 169. ℹ️ Batch 288 findings (informational, found 2026-12-09)
+
+None blocks anything; points for Ron when convenient.
+
+- **Seven of ten were single-carrier courses** (FIU `CAI3864`, `CAI3865`, `CAI4854`, `CAI5858`; USF `CAI3801`, `CAI6528`; FSU
+  `CAI4714`; MDC `CAI4525C`; UF `CAI5731`). The four FIU courses and USF `CAI6528` publish one or two sentences and were written as
+  limited information; the others had enough for a guide hedged to one institution.
+- **`CAI4525C` (Miami Dade) and `CAI4525` (USF, pending from 2027-08, *Intelligent Process and Systems Automation*)**: USF's page
+  returned an application error, so whether the two teach the same subject is unknown. Miami Dade's competencies describe UiPath
+  robotic process automation. `CAI4525` is not listed on the site (no active carrier yet).
+- **`CAI5731` is 2 credits** (UF's AIBHS core); description from the programme proposal ("Biostatistics for AI in Medicine",
+  written before the number), as for `CAI5720` (item 165). Its flat-file date is 2025-08, a year after the other AIBHS core courses.
+- **`CAI5858`** has no effective date in the SCNS flat file; FIU's own record says 2025-08.
+- **`CAI2300C`** written as the combined form of `CAI2300` (item 166); 60 hours is FSCJ's published figure.
+- **The NIST AI RMF page** (`nist.gov/itl/ai-risk-management-framework`, linked from earlier CAI guides) now leads with a draft
+  update released 2026-12-09; not linked in this batch. Earlier guides' links still resolve.
 
 ## Resolved
 
