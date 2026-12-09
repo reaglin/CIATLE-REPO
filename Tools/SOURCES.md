@@ -26439,3 +26439,46 @@ the end. Scripts: `scratchpad/b282_build.py`, `b282_base.py`, `scratchpad/b282/`
   form 3 lecture / 0 lab at Valencia and NWFSC. Written as one course, one-sentence notation (2026-09-17 rule).
 - **Prerequisites differ at every college read** (CAI1001 / CAI1001C / CAI2000 and COP2034C / COP1047C / COP2030 / COP1000 /
   CAP2751): the guide carries a per-college table and a mid-sequence transfer warning.
+
+## Batch 283 — scheduled request check (introductory and applied AI), 2026-12-09
+
+Five requests waiting at the start (`CAI1000`, `CAI2000`, `CAI2001`, `CAI2004`, `CAI2100`), none held; eight more arrived
+during the run and the first five of those (`CAI2020C`, `CAI2511`, `CAI2702`, `CAI4805`, `CAI4824C`) were taken to reach ten.
+**All ten written, validated clean, pushed and confirmed live**; none declined or held. Base data was already on the site
+(batch 282 listed every public CAI course). 3 guide requests (`CAI5005`, `CAI5133`, `CAI5720`) and 0 career-path requests
+waiting at the end. Scripts: `scratchpad/b283_build.py`, `b283_build2.py`, `scratchpad/b283/win.py` (fetch and print a text
+window). Findings for Ron: `REVIEW_QUEUE.md` item 164.
+
+### Source register
+
+- ✅ **SCNS flat file** (`scratchpad/b281/flat.py`): `CAI1000` at CF, FGC, IRSC (**1 cr**, *Overview of AI*), LSSC, SPC, USF
+  (*AI Fundamentals*), all others 3 cr; Keiser and Barry private. `CAI2000` HC, VC (same statewide title as `CAI1000`).
+  `CAI2001` (statewide *AI Thinking*) HC, IRSC, USF; Keiser's `CAI2001C` discontinued 2026-03. `CAI2004` UWF (eff 2026-08-17).
+  `CAI4805` DSC (statewide *AI for Data*); `CAI4805C` and `CAI4824C` Broward, 4 cr.
+- ✅ **USF course inventory** `cloud.usf.edu/academic-programs/details/prefix/CAI/code/<n>`: `CAI1000`, `CAI2001` (with graded
+  prerequisites).
+- ✅ **UWF** `catalog.uwf.edu/search/?P=CAI%202004`: full description, "may not be repeated for credit".
+- ✅ **Indian River smartcatalogiq** `irsc.smartcatalogiq.com/en/current/catalog/courses/cai-computing-artificial-intelligence/<level>/cai-<n>`
+  (2026-2027): `CAI1000` (1 credit), `CAI2001`.
+- ✅ **Lake-Sumter courseleaf** `lssc-public.courseleaf.com/courses/cai/`: `CAI1000`, and `CAI1020`/`CAI2100`/`CAI2300` with
+  "C or higher in CAI 1000 (may also be taken as a corequisite)".
+- ✅ **Seminole State** `seminolestate.edu/catalog/courses/<id lowercase>`: `CAI2020C` description, terms, credits.
+- ✅ **Palm Beach State smartcatalogiq** `cai-computers/2000/cai2702/`: description, prerequisite CIS2513 (C).
+- ✅ **Daytona State smartcatalogiq** `daytonastate.smartcatalogiq.com/en/2026-2027/college-catalog/course-descriptions/cai-computing-artificial-intel/4000/cai4805`:
+  description, CAP3744 prerequisite or corequisite, spring.
+- ⚠ **Valencia**: `CAI 2000` is listed with title and hours only (3 credits, 3 contact, 0 lab) on the prefix page and in search.
+- ⚠ **Hillsborough** `hcfl.edu/academics/subjects/information-technology/artificial-intelligence` answers 200 with the A.S.
+  sequence (CAI 2000, CAI 2100, CAI 2001 placement) but no descriptions.
+- ❌ **Broward** `catalog.broward.edu/search/?P=...` returns "Results not found" for every course tried, including ENC 1101;
+  the course-descriptions index has no followable prefix links. No route to Broward course text this batch.
+- ❌ **SPC**: no official page found for `CAI2511` (an unofficial aggregator was not used); `spcollege.smartcatalogiq.com` 404.
+- ✅ Outside links read: Elements of AI (elementsofai.com, free, University of Helsinki and MinnaLearn); NIST AI RMF, O*NET
+  15-2051.00 and Google MLCC reused from batch 282 (read the same day).
+
+### Findings
+
+- **`CAI2001` is three courses on one number** (USF applied LLM apps, IRSC survey, HC systems course); one guide, each labelled.
+- **`CAI2100` (bare) guide derived from `CAI2100C`'s** with the bare framing, 45 hours (Valencia and NWFSC: 3 lecture, 0 lab), and
+  Lake-Sumter's and Hillsborough's prerequisites added.
+- **`CAI4805`**: statewide title, DSC title and DSC description name three different emphases.
+- **`CAI2020C`** at 60 hours and **`CAI4824C`** at 60 (4 cr at 15 an hour) are derived, and the guides say so.

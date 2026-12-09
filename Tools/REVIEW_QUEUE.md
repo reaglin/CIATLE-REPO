@@ -27,9 +27,9 @@ continues around every one of them.
 | | Count |
 |---|---|
 | ⏳ **Awaiting a decision from Ron** | **93** |
-| Informational — recorded, no decision needed | 37 |
+| Informational — recorded, no decision needed | 40 |
 | ✅ Resolved | 31 |
-| **Total items** | **161** |
+| **Total items** | **164** |
 
 ---
 
@@ -131,7 +131,7 @@ continues around every one of them.
 | **133** | ℹ️ Power electronics under four numbers; UF prints a prerequisite that does not exist; UWF dropped `EEL4610` (batch 248) |
 | **143** | `STA3024` — one number, two subjects: Statistics II vs SAS programming (found 2026-11-23, batch 254) — **split candidate** |
 
-### Informational — no decision needed (37)
+### Informational — no decision needed (40)
 
 | # | Item |
 |---|---|
@@ -174,6 +174,7 @@ continues around every one of them.
 | 161 | ℹ️ Batch 276 findings (informational, found 2026-12-03) |
 | 162 | ℹ️ Batch 277 findings (informational, found 2026-12-03) |
 | 163 | ℹ️ Batch 278 findings (informational, found 2026-12-03) |
+| 164 | ℹ️ Batch 283 findings (informational, found 2026-12-09) |
 
 ### ✅ Resolved (31)
 
@@ -4347,6 +4348,23 @@ None blocks anything; points for Ron when convenient.
 - **`CIS1352` (Chipola)**: titled *Introduction to Server and Network Security*, taught as ethical hacking (CEH); the
   guide title adds "(Ethical Hacking)" so the subject is visible.
 - **`ETD1150C` (EFSC)**: the competency list allocates 48 hours; the guide uses the 60-hour convention and says so.
+
+## 164. ℹ️ Batch 283 findings (informational, found 2026-12-09)
+
+None blocks anything; points for Ron when convenient.
+
+- **`CAI2001` carries three different courses**: USF *Artificial Intelligence Applications* (LLM workflows, RAG, agents;
+  prerequisite CAI 1000 and COP 2510/CGS 2060 with a B), Indian River *Artificial Intelligence for All* (a survey) and
+  Hillsborough *Introduction to AI-Driven Systems* (final semester of its A.S.; no description). None uses the statewide
+  title *AI Thinking*, which is also `CAI1001`'s. Published as one guide with each version labelled; a **split candidate**.
+- **The first AI course runs under three numbers**: `CAI1000` (six institutions; same statewide title as `CAI2000`),
+  `CAI2000` (Hillsborough, Valencia) and `CAI1001`/`CAI1001C`. Indian River's `CAI1000` is **1 credit**; the others 3.
+- **`CAI4805` (Daytona State)**: statewide title *AI for Data*, DSC title *Implementation and Maintenance*, DSC description
+  AI for business problems. The guide says all three and tells students to keep the syllabus.
+- **`CAI4824C` (Broward)**: no description found; Broward's catalogue search route returned "Results not found" for every
+  course tried (ENC 1101 too). Written as a limited-information guide that asks the reader to confirm it is taught.
+- **`CAI2511` (SPC)**: no official description found; limited-information guide from the title.
+- **`CAI2000` (Valencia, Hillsborough)**: both publish only the title and credits; limited-information guide.
 
 ## Resolved
 
