@@ -27,9 +27,9 @@ continues around every one of them.
 | | Count |
 |---|---|
 | ⏳ **Awaiting a decision from Ron** | **93** |
-| Informational — recorded, no decision needed | 42 |
+| Informational — recorded, no decision needed | 43 |
 | ✅ Resolved | 31 |
-| **Total items** | **166** |
+| **Total items** | **167** |
 
 ---
 
@@ -131,7 +131,7 @@ continues around every one of them.
 | **133** | ℹ️ Power electronics under four numbers; UF prints a prerequisite that does not exist; UWF dropped `EEL4610` (batch 248) |
 | **143** | `STA3024` — one number, two subjects: Statistics II vs SAS programming (found 2026-11-23, batch 254) — **split candidate** |
 
-### Informational — no decision needed (42)
+### Informational — no decision needed (43)
 
 | # | Item |
 |---|---|
@@ -177,6 +177,7 @@ continues around every one of them.
 | 164 | ℹ️ Batch 283 findings (informational, found 2026-12-09) |
 | 165 | ℹ️ Batch 284 findings (informational, found 2026-12-09) |
 | 166 | ℹ️ Batch 285 findings (informational, found 2026-12-09) |
+| 167 | ℹ️ Batch 286 findings (informational, found 2026-12-09) |
 
 ### ✅ Resolved (31)
 
@@ -4396,6 +4397,23 @@ None blocks anything; points for Ron when convenient.
 - **Tallahassee State carries `CAI2300C` and `CAI2840C` at 4 credits**; every other carrier of either number at 3.
 - **`CAI2220`** (two carriers): Palm Beach State's description still names BARD (now Gemini); the guide says the course dates
   quickly. Outcomes beyond the shared description are marked "commonly covered".
+
+## 167. ℹ️ Batch 286 findings (informational, found 2026-12-09)
+
+None blocks anything; points for Ron when convenient.
+
+- **`CAI4104` carries two different courses**: statewide *Machine Learning Hardware* (Florida Poly since 2023; USF pending,
+  eff 2027-08, as *Hardware for Machine Learning*) and UF *Machine Learning Engineering* (applied ML programming in Python,
+  scikit-learn and TensorFlow; prereq COP 3530). Published as one guide with each labelled, as `CAI2001` and `CAI5005` were;
+  a **split candidate** (`CAI4104-SCNS` / `CAI4104-UF`) once a hardware description can be read (Florida Poly's catalogue and
+  USF's page did not answer).
+- **`CAI2820C` at Tallahassee State is 4 credits**, every other carrier of `CAI2820`/`CAI2820C` 3 (the same TSC pattern as
+  `CAI2300C`/`CAI2840C`, item 166). The course is Miami Dade's last-semester capstone but a broader applications course at NWFSC.
+- **Eastern Florida's catalogue lists only CAI 1001**, while SCNS has EFSC on `CAI2100C`, `CAI2820C`, `CAI3821C` and
+  `CAI3822C`; and its state record dates `CAI3822C` (2026-03) before its prerequisite `CAI3821C` (2026-08).
+- **`CAI5026`**: FIU, UF and USF each use their own title; UF's is the health-focused AIBHS core course (description from the
+  program proposal, as for `CAI5720`, item 165).
+- **`CAI5335`** (USF, UWF) written as limited information: USF's one-sentence description; UWF's catalogue unreachable.
 
 ## Resolved
 

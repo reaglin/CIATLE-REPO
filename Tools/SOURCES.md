@@ -26540,3 +26540,57 @@ Scripts: `scratchpad/b285_build.py`, `scratchpad/b285/carr.py` (flat-file carrie
 - ✅ Outside links read: Hugging Face LLM Course, Stanford CS224N, NLTK Book, Stanford CS231n, OpenCV 4.x tutorials, Claude
   prompt engineering overview, promptingguide.ai. Reused from batches 282–283 (same day): Elements of AI, NIST AI RMF, Google
   MLCC, O*NET 15-2051.00.
+
+## Batch 286 — scheduled request check (machine learning, applied AI, AI ethics, LLMs), 2026-12-09
+
+Eight requests waiting at the start (`CAI4105`, `CAI4104`, `CAI3821C`, `CAI3822C`, `CAI2820C`, `CAI2820`, `CAI2800`,
+`CAI1020`), none held, no REVIEW_QUEUE notes; three more arrived during the run and the first two (`CAI5026`, `CAI5335`) were
+taken to reach ten. **All ten written, validated clean, pushed and confirmed live**; none declined or held. Base data already
+on the site (batch 282). 1 guide request (`CAI6803`) and 0 career-path requests waiting at the end. Scripts:
+`scratchpad/b286_build.py`, `scratchpad/b286/` (`cache.py` cached entries, `flags.py` GE/Gordon flags, `probe.py` browser-UA
+fetch, `pdftext.py`, `live.py`). Findings for Ron: `REVIEW_QUEUE.md` item 167.
+
+### Source register
+
+- ✅ **SCNS flat file**: `CAI4105` (statewide *Machine Learning*, renumbered onto CAI) FGCU, FSWSC (both eff 2026-08), FIU, UCF
+  (*Current Topics in Machine Learning I*), UNF (eff 2026-05-18), USF, all 3; Keiser (private) carries `CAI3105` with the same old
+  id. `CAI4104` (statewide *Machine Learning Hardware*) FLPOLY, **UF *Machine Learning Engineering***, USF (status P, eff
+  2027-08). `CAI3821C`/`CAI3822C` MDC, EFSC. `CAI2820C` EFSC (*AI Applications Solutions 1*), MDC, PESC 3, **TSC 4**; `CAI2820`
+  FGC, NWFSC, PBSC 3. `CAI2800` HC, LSSC. `CAI1020` FGC, LSSC (*Philosophy of AI*), NWFSC. `CAI5026` FIU, UF (*AI Ethics and
+  Alignment in Health*), USF. `CAI5335` USF, UWF (eff 2026-08-24). **None carries a general-education or Gordon flag.**
+- ✅ **Caches**: FIU Coursedog (`CAI4105`, `CAI5026` descriptions, lecture, 5026 fall only); UNF 2026-2027 (`CAI4105`, prereqs
+  COP3530, CAP3784, MAS3105 or PHZ3113C); NWFSC Coursedog (`CAI1020` — its text is headed "CAI 1001", a slip — and `CAI2820`,
+  3 lecture / 0 lab).
+- ✅ **UCF Kuali** `ucf.kuali.co/api/v1/catalog/course/688b8960ddeb091644d2b1ca/B14JUs1uod` (`CAI4105`: description, prereqs,
+  0 lab hours). The pid comes from `ucf_courses.json`.
+- ✅✅ **UF Schedule of Courses API** `one.ufl.edu/apix/soc/schedule/?category=CWSP&term=2271&course-code=CAI4104` — **a working
+  UF route while `catalog.ufl.edu` times out**: description, prerequisites and registration notes for any course with a section
+  that term (term 2271 = Spring 2027). Empty (70 bytes) for a course with no section (`CAI5026`).
+- ✅ **UF AIBHS M.S. proposal** (fora.aa.ufl.edu, batch 284's PDF): the *AI Ethics and Alignment in Health* description (`CAI5026`).
+- ✅ **USF course inventory**: `CAI4105`, `CAI5026`, `CAI5335` (via WebFetch; a plain request gets an 18 KB shell). ❌ `CAI4104`
+  page errors ("Unhandled Global Application Error").
+- ✅ **FGCU** `catalog.fgcu.edu/search/?P=CAI%204105` with a browser user agent (WebFetch got 403).
+- ✅ **MDC competencies**: ⚠ these use **Arabic numerals** — `CAI3821C%20Computational%20Methods%20and%20Applications%20for%20Artificial%20Intelligence%201.pdf`
+  (and `...2.pdf`); the Roman-numeral names 404. Also `CAI2820C%20Artificial%20Intelligence%20Applications%20Solutions.pdf`.
+- ✅ **EFSC CAI catalogue PDF** `catalog.easternflorida.edu/course-descriptions-information/cai/cai.pdf` (published 2026-08-19):
+  lists **only CAI 1001**, though SCNS has EFSC on `CAI2820C`, `CAI3821C`, `CAI3822C` (and `CAI2100C`, batch 282).
+- ✅ **Palm Beach State** `cai-computers/2000/cai2820/`; **Lake-Sumter** CAI courseleaf page (`CAI 1020`, `CAI 2800`) with a
+  browser user agent (WebFetch got 403).
+- ❌ Not reachable this run: `catalog.ufl.edu` (timeout), Florida Poly (smartcatalogiq 404, acalog search empty 202), FSW, TSC,
+  PESC, FGC (403/404), Hillsborough (`catalog.hccfl.edu` DNS failure), `catalog.uwf.edu` (connection refused / timeout).
+- ✅ Outside links read: Stanford CS229, MIT Eyeriss DNN-accelerator tutorial (`eyeriss.mit.edu/tutorial.html`;
+  `hardwarefordeeplearning.mit.edu` does not resolve), SEP *Ethics of AI and Robotics*, UNESCO Recommendation, Made With ML,
+  scikit-learn User Guide, AI For Everyone (Coursera), MIT OCW 6.036, O*NET 15-1252.00 and 17-2061.00. Reused (same day):
+  NIST AI RMF, Google MLCC, Elements of AI, O*NET 15-2051.00, Stanford CS224N, Hugging Face LLM Course, promptingguide.ai.
+
+### Findings
+
+- **`CAI4104` is two courses on one number**: Florida Poly (and USF from 2027) *Machine Learning Hardware*, the statewide title;
+  UF *Machine Learning Engineering*, applied ML programming (Python, scikit-learn, TensorFlow; prereq COP 3530). One guide,
+  each labelled; the hardware half is limited information (no description readable).
+- **`CAI4105` prerequisites differ at every university**, from one statistics course (FIU) to data structures plus linear
+  algebra (UNF) and computer organization (UCF); UCF's version is neural-network-centred. Table in the guide.
+- **`CAI2820`/`CAI2820C` is a packaging pair** with an emphasis split: a capstone (Miami Dade, "last semester before
+  graduation"; Palm Beach State the same project) against a broader applications course (NWFSC). **Tallahassee State 4 cr.**
+- **`CAI3821C`/`CAI3822C`**: EFSC's state record dates part II (2026-03) before part I (2026-08); the guides say so.
+- **`CAI5026`**: three titles, one subject; UF's is health-focused with alignment, economics and law.

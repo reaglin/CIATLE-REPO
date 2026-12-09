@@ -1568,12 +1568,12 @@ MVW3331,PRINCIPAL APPLIED FLUTE,9,skipped,991,2026-09-04T01:12:11Z,,,Applied mus
 MVW3332,PRINCIPAL APPLIED OBOE,9,skipped,991,2026-09-04T01:12:11Z,,,Applied music: individual studio instruction - out of scope per Ron 2026-09-04
 MVW4341,PRINCIPAL APPLIED FLUTE,9,skipped,991,2026-09-04T01:12:11Z,,,Applied music: individual studio instruction - out of scope per Ron 2026-09-04
 MVW4342,PRINCIPAL APPLIED OBOE,9,skipped,991,2026-09-04T01:12:11Z,,,Applied music: individual studio instruction - out of scope per Ron 2026-09-04
-CAI1001C,ARTIFICIAL INTELLIGENCE (AI) THINKING,8,pushed,992,2026-12-09T13:36:48Z,2026-12-09T13:36:45Z,2026-12-09T13:36:50Z,(added by reconcile from orphan draft)
 ACG3401,ACCOUNTING INFORMATION SYSTEMS,8,pushed,992,2026-09-04T01:12:11Z,2026-09-05T18:42:30Z,2026-09-05T18:42:43Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 ART2203C,THREE-DIMENSIONAL DESIGN,8,pushed,992,2026-09-04T01:12:11Z,2026-09-04T14:36:41Z,2026-09-04T14:36:54Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 ATT1100C,PRIVATE PILOT GROUND SCHOOL,8,pushed,992,2026-09-04T01:12:11Z,2026-09-05T18:58:41Z,2026-09-05T18:58:52Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 BOT2010C,GENERAL BOTANY,8,pushed,992,2026-09-04T01:12:11Z,2026-09-05T18:58:41Z,2026-09-05T18:58:52Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 CAI1000,INTRODUCTION TO ARTIFICIAL INTELLIGENCE,8,pushed,992,2026-12-09T12:54:31Z,2026-12-09T12:54:17Z,2026-12-09T12:54:33Z,(added by reconcile from orphan draft)
+CAI1001C,ARTIFICIAL INTELLIGENCE (AI) THINKING,8,pushed,992,2026-12-09T13:36:48Z,2026-12-09T13:36:45Z,2026-12-09T13:36:50Z,(added by reconcile from orphan draft)
 CCJ3024,THE CRIMINAL JUSTICE SYSTEM,8,pushed,992,2026-09-04T01:12:11Z,2026-09-05T18:58:41Z,2026-09-05T18:58:53Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 CCJ4644,WHITE COLLAR CRIME,8,pushed,992,2026-09-04T01:12:11Z,2026-09-05T18:58:41Z,2026-09-05T18:58:53Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 CET1178C,A+ FUNDAMENTALS,8,pushed,992,2026-05-04T00:32:59Z,2026-05-02T02:49:36Z,2026-05-04T00:33:33Z,(added by reconcile from orphan draft)
@@ -1694,7 +1694,6 @@ MVW4345,PRINCIPAL APPLIED SAXOPHONE,7,skipped,993,2026-09-04T01:12:11Z,,,Applied
 PCB4723C,ANIMAL PHYSIOLOGY,7,skipped,993,2026-09-04T01:12:11Z,,,"UWF publishes no C-suffix entry for this number. The UWF halves are published separately and both are live: the lecture and the L laboratory (batches 134-135). Standing split-family rule, Tools/CLAUDE.md."
 SLS2940,SERVICE LEARNING,7,skipped,993,2026-08-31T00:09:01Z,,,Daytona State College project - skipped: shell course (internship/special topics/thesis etc.)
 TPP3251C,ACTING THE SONG,7,skipped,993,2026-09-04T01:12:11Z,,,"No UWF equivalent at any suffix. UWF's musical theatre line runs TPP2167C, TPP2715L, TPP3252C, TPP3257L and TPP3250; it publishes no TPP3251. Genuine no-coverage, not a split family."
-CAI2840C,INTRODUCTION TO COMPUTER VISION,6,pushed,994,2026-12-09T13:36:48Z,2026-12-09T13:36:45Z,2026-12-09T13:36:50Z,(added by reconcile from orphan draft)
 ACG1001,PRINCIPLES OF ACCOUNTING,6,pushed,994,2026-10-01T21:18:37Z,2026-10-01T21:18:23Z,2026-10-01T21:19:06Z,(added by reconcile from orphan draft)
 ACG3111,FINANCIAL ACCOUNTING & REPORTING II,6,pushed,994,2026-09-04T01:12:11Z,2026-09-06T03:07:13Z,2026-09-06T03:07:51Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 AFR4211,U.S. DEFENSE POLICY & STRATEG. FORMULAT.,6,pushed,994,2026-09-04T01:12:11Z,2026-09-06T03:42:25Z,2026-09-06T03:42:52Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -1702,6 +1701,8 @@ ANT2511L,BIOLOGICAL ANTHROPOLOGY LAB,6,pushed,994,2026-09-04T01:12:11Z,2026-09-0
 ANT3241,ANTHROPOLOGY OF RELIGION,6,pushed,994,2026-09-04T01:12:11Z,2026-09-04T09:39:27Z,2026-09-04T09:50:26Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 APK3110C,EXERCISE PHYSIOLOGY,6,pushed,994,2026-09-04T01:12:11Z,2026-09-06T03:42:25Z,2026-09-06T03:42:52Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 APK4125C,EXERCISE PRESCRIPTION,6,pushed,994,2026-09-04T01:12:11Z,2026-09-06T03:42:25Z,2026-09-06T03:42:52Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
+CAI2840C,INTRODUCTION TO COMPUTER VISION,6,pushed,994,2026-12-09T13:36:48Z,2026-12-09T13:36:45Z,2026-12-09T13:36:50Z,(added by reconcile from orphan draft)
+CAI4105,MACHINE LEARNING,6,pushed,994,2026-12-09T15:45:42Z,2026-12-09T15:45:38Z,2026-12-09T15:45:45Z,(added by reconcile from orphan draft)
 CET1112C,LOGIC CIRCUITS I,6,pushed,994,2026-05-04T00:32:59Z,2026-05-02T02:25:40Z,2026-05-04T00:33:34Z,(added by reconcile from orphan draft)
 CET1114C,DIGITAL CIRCUITS,6,pushed,994,2026-05-04T00:32:59Z,2026-05-02T02:40:04Z,2026-05-04T00:33:34Z,(added by reconcile from orphan draft)
 CET2113C,ADVANCED DIGITAL CIRCUITS,6,pushed,994,2026-05-04T00:32:59Z,2026-05-02T02:58:32Z,2026-05-04T00:33:34Z,(added by reconcile from orphan draft)
@@ -1905,6 +1906,7 @@ BOT4404C,PHYCOLOGY,4,pushed,996,2026-09-04T01:12:12Z,2026-09-07T23:56:15Z,2026-0
 BOT4503L,PLANT PHYSIOLOGY LAB,4,pushed,996,2026-09-04T01:12:12Z,2026-09-05T20:50:48Z,2026-09-05T20:50:58Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 BSC1050,ENVIRONMENTAL SCIENCE,4,pushed,996,2026-09-04T01:12:12Z,2026-09-08T12:17:56Z,2026-09-08T12:18:03Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 BSC1085L,ANATOMY & PHYSIOLOGY I LABORATORY,4,pushed,996,2026-09-04T01:12:12Z,2026-09-05T19:16:15Z,2026-09-05T19:16:25Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
+CAI2820C,ARTIFICIAL INTELLIGENCE APPLICATION SOLUTIONS,4,pushed,996,2026-12-09T15:45:42Z,2026-12-09T15:45:38Z,2026-12-09T15:45:45Z,(added by reconcile from orphan draft)
 CCJ2002,CRIME IN AMERICA,4,pushed,996,2026-09-04T01:12:12Z,2026-09-08T12:17:56Z,2026-09-08T12:18:04Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 CCJ3651,DRUGS AND CRIME,4,pushed,996,2026-09-04T01:12:12Z,2026-09-07T22:19:40Z,2026-09-07T22:19:49Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 CDA3101,INTRODUCTION TO COMPUTER ORGANIZATION,4,pushed,996,2026-09-04T01:12:12Z,2026-09-07T22:19:40Z,2026-09-07T22:19:49Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -2056,6 +2058,7 @@ SPN2949,COOPERATIVE EDUCATION,4,skipped,996,2026-08-31T00:09:01Z,,,Daytona State
 STS1931,SURGICAL TECHNOLOGY SPECIAL TOPICS SEMINAR,4,skipped,996,2026-08-31T00:09:01Z,,,Daytona State College project - skipped: shell course (internship/special topics/thesis etc.)
 THE2949,THEATRE INTERNSHIP,4,skipped,996,2026-08-31T00:09:01Z,,,Daytona State College project - skipped: shell course (internship/special topics/thesis etc.)
 OCB3108C,MARINE FIELD STUDIES,3,queued,997,2026-09-04T01:12:12Z,,,"HELD for Ron - batch 203. NO institution carries the C suffix, and this is CONFIRMED ABSENT from the SCNS flat file rather than merely unreachable - a stronger finding than COP3014C or INP3004C. The real ids both exist and are carried: OCB3108 (USF, 'Marine Field Studies', 4 cr) and OCB3108L (UNF 'Field Studies in Marine Science' and UWF 'Study Abroad in Florida - Marine Field Studies', both 3-4 cr). Subject is NOT in doubt - statewide title is 'Study Abroad in Florida - Marine Field Studies' - only the suffix. Note the L form runs 3-4 credits, not the usual 1: it is a full field/study-abroad course numbered L because it is all fieldwork, not a lab attached to a lecture. RESOLUTION: OCB3108L promoted to this row's priority (997) so the real course gets written here. See REVIEW_QUEUE item 28, which asks for one decision covering the whole C-nobody-carries class."
+CAI5026,AI ETHICS AND ALIGNMENT IN HEALTH,3,pushed,997,2026-12-09T15:48:12Z,2026-12-09T15:48:08Z,2026-12-09T15:48:14Z,(added by reconcile from orphan draft)
 ACG4180,FINANCIAL STATEMENT ANALYSIS,3,pushed,997,2026-09-04T01:12:12Z,2026-09-08T20:29:23Z,2026-09-08T20:29:34Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 AFR4211L,PROFESSIONAL OFFICER COURSE LABORATORY,3,pushed,997,2026-09-04T01:12:12Z,2026-09-06T03:42:25Z,2026-09-06T03:42:53Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 AMH3540,AMERICAN MILITARY,3,pushed,997,2026-09-04T01:12:12Z,2026-09-09T00:54:21Z,2026-09-09T00:54:45Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -2093,6 +2096,7 @@ BME3009,INTRODUCTION TO BIOMEDICAL ENGINEERING,3,pushed,997,2026-09-19T01:32:51Z
 BME4311,MOLECULAR ENGINEERING,3,pushed,997,2026-11-22T16:38:45Z,2026-11-22T16:38:15Z,2026-11-22T16:39:11Z,(added by reconcile from orphan draft)
 BME4508,BIOSIGNALS & SYSTEMS,3,pushed,997,2026-09-19T01:32:51Z,2026-09-19T01:32:36Z,2026-09-19T01:33:24Z,(added by reconcile from orphan draft)
 BSC1086L,ANATOMY & PHYSIOLOGY II LABORATORY,3,pushed,997,2026-09-04T01:12:12Z,2026-09-05T19:16:15Z,2026-09-05T19:16:25Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
+CAI1020,ARTIFICIAL INTELLIGENCE (AI) ETHICS,3,pushed,997,2026-12-09T15:45:42Z,2026-12-09T15:45:38Z,2026-12-09T15:45:45Z,(added by reconcile from orphan draft)
 CAI2001,ARTIFICIAL INTELLIGENCE FOR ALL,3,pushed,997,2026-12-09T12:54:31Z,2026-12-09T12:54:17Z,2026-12-09T12:54:34Z,(added by reconcile from orphan draft)
 CAP4136,MALWARE ANALYSIS,3,pushed,997,2026-09-04T01:12:12Z,2026-09-08T09:57:32Z,2026-09-08T09:57:44Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 CAP4774,DATA WAREHOUSING,3,pushed,997,2026-09-04T01:12:12Z,2026-09-12T03:36:32Z,2026-09-12T03:37:03Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -2397,7 +2401,7 @@ THE3112,THEATRE HISTORY I,2,queued,998,2026-09-04T01:12:13Z,,,"UWF build 2026-09
 THE3113,THEATRE HISTORY II,2,queued,998,2026-09-04T01:12:13Z,,,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 THE3243,MUSICAL THEATRE HISTORY,2,queued,998,2026-09-04T01:12:13Z,,,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 TRA4155,SUPPLY CHAIN MANAGEMENT,2,queued,998,2026-09-04T01:12:13Z,,,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
-CAI2220,INTRODUCTION TO GENERATIVE AI PROMPT ENGINEERING,2,pushed,998,2026-12-09T13:36:48Z,2026-12-09T13:36:45Z,2026-12-09T13:36:51Z,(added by reconcile from orphan draft)
+CAI5335,INTRODUCTION TO LARGE LANGUAGE MODELS,2,pushed,998,2026-12-09T15:48:12Z,2026-12-09T15:48:08Z,2026-12-09T15:48:14Z,(added by reconcile from orphan draft)
 ACG4151,ACCOUNTING THEORY,2,pushed,998,2026-09-04T01:12:12Z,2026-09-14T20:49:07Z,2026-09-14T20:49:58Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 ADV4802,ADVERTISING CAMPAIGNS,2,pushed,998,2026-09-04T01:12:12Z,2026-09-14T20:49:07Z,2026-09-14T20:49:58Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 AFR1112,HERITAGE AND VALUES II,2,pushed,998,2026-09-04T01:12:12Z,2026-09-14T20:49:07Z,2026-09-14T20:49:58Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -2462,6 +2466,11 @@ BSC2311,INTRODUCTION TO MARINE BIOLOGY,2,pushed,998,2026-09-04T01:12:12Z,2026-09
 BSC4303,BIOGEOGRAPHY,2,pushed,998,2026-09-04T01:12:12Z,2026-09-15T16:08:09Z,2026-09-15T16:08:44Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 BSC4401L,FORENSIC BIOLOGY,2,pushed,998,2026-09-04T01:12:12Z,2026-09-15T16:08:09Z,2026-09-15T16:08:44Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 CAI2000,INTRODUCTION TO ARTIFICIAL INTELLIGENCE,2,pushed,998,2026-12-09T12:54:31Z,2026-12-09T12:54:17Z,2026-12-09T12:54:34Z,(added by reconcile from orphan draft)
+CAI2220,INTRODUCTION TO GENERATIVE AI PROMPT ENGINEERING,2,pushed,998,2026-12-09T13:36:48Z,2026-12-09T13:36:45Z,2026-12-09T13:36:51Z,(added by reconcile from orphan draft)
+CAI2800,ARTIFICIAL INTELLIGENCE FOR BUSINESS SOLUTIONS,2,pushed,998,2026-12-09T15:45:42Z,2026-12-09T15:45:38Z,2026-12-09T15:45:45Z,(added by reconcile from orphan draft)
+CAI3821C,COMPUTATIONAL METHODS & APPLICATIONS 1,2,pushed,998,2026-12-09T15:45:42Z,2026-12-09T15:45:38Z,2026-12-09T15:45:45Z,(added by reconcile from orphan draft)
+CAI3822C,COMPUTATIONAL METHODS & APPLICATIONS 2,2,pushed,998,2026-12-09T15:45:42Z,2026-12-09T15:45:38Z,2026-12-09T15:45:46Z,(added by reconcile from orphan draft)
+CAI4104,MACHINE LEARNING HARDWARE,2,pushed,998,2026-12-09T15:45:42Z,2026-12-09T15:45:38Z,2026-12-09T15:45:46Z,(added by reconcile from orphan draft)
 CAI5005,AI FOR ALL,2,pushed,998,2026-12-09T13:04:32Z,2026-12-09T13:04:28Z,2026-12-09T13:04:33Z,(added by reconcile from orphan draft)
 CCJ3193,CRIME AND MENTAL ILLNESS,2,pushed,998,2026-09-04T01:12:12Z,2026-09-15T23:13:13Z,2026-09-15T23:13:50Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 CCJ3450,THE CRIMINAL JUSTICE MANAGER,2,pushed,998,2026-09-04T01:12:12Z,2026-09-15T23:13:13Z,2026-09-15T23:13:50Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -2885,9 +2894,6 @@ TPA4045C,COSTUME DESIGN I,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T21:38:44Z
 TPA4077C,SCENE PAINTING,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T21:38:44Z,2026-09-15T21:39:11Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 TTE3004C,TRANSPORTATION ENGINEERING,1,pushed,999,2026-09-04T01:12:12Z,2026-09-12T02:27:38Z,2026-09-12T02:27:51Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 COM4564C,SOCIAL MEDIA MANAGEMENT,1,skipped,999,2026-09-04T01:12:12Z,,,"No PUBLIC carrier: only carrier is Keiser (private), and the public-institution scope rule applies. Guide written at the bare number COM4564 (UWF), same statewide title and description."
-CAI1001,Artificial Intelligence (AI) Thinking,,pushed,1000,2026-12-09T13:36:48Z,2026-12-09T13:36:45Z,2026-12-09T13:36:51Z,(added by reconcile from orphan draft)
-CAI2300,Introduction to Natural Language Processing,,pushed,1000,2026-12-09T13:36:48Z,2026-12-09T13:36:45Z,2026-12-09T13:36:51Z,(added by reconcile from orphan draft)
-CAI2840,Introduction to Computer Vision,,pushed,1000,2026-12-09T13:36:48Z,2026-12-09T13:36:45Z,2026-12-09T13:36:51Z,(added by reconcile from orphan draft)
 ACG2021,Principles of Financial Accounting,,pushed,1000,2026-10-01T21:24:02Z,2026-10-01T21:23:56Z,2026-10-01T21:24:10Z,(added by reconcile from orphan draft)
 ACG2061,Computers and Accounting,,pushed,1000,2026-11-24T22:55:33Z,2026-11-24T22:54:31Z,2026-11-24T22:56:06Z,(added by reconcile from orphan draft)
 ACG2071,Managerial Accounting,,pushed,1000,2026-11-22T16:43:31Z,2026-11-22T16:43:10Z,2026-11-22T16:43:39Z,(added by reconcile from orphan draft)
@@ -2945,11 +2951,15 @@ BSC2010,General Biology I (Majors),,pushed,1000,2026-09-19T01:32:51Z,2026-09-19T
 BSC2011,General Biology II (Majors),,pushed,1000,2026-09-19T01:32:51Z,2026-09-19T01:26:32Z,2026-09-19T01:33:26Z,(added by reconcile from orphan draft)
 BSC2085,Anatomy and Physiology I,,pushed,1000,2026-09-17T16:20:02Z,2026-09-17T16:19:46Z,2026-09-17T16:20:27Z,(added by reconcile from orphan draft)
 BSC2086,Anatomy and Physiology II,,pushed,1000,2026-09-17T16:20:02Z,2026-09-17T16:19:46Z,2026-09-17T16:20:27Z,(added by reconcile from orphan draft)
+CAI1001,Artificial Intelligence (AI) Thinking,,pushed,1000,2026-12-09T13:36:48Z,2026-12-09T13:36:45Z,2026-12-09T13:36:51Z,(added by reconcile from orphan draft)
 CAI2004,AI Literacy,,pushed,1000,2026-12-09T12:54:31Z,2026-12-09T12:54:17Z,2026-12-09T12:54:34Z,(added by reconcile from orphan draft)
 CAI2020C,Artificial Intelligence and Implications to Society,,pushed,1000,2026-12-09T12:57:10Z,2026-12-09T12:57:03Z,2026-12-09T12:57:12Z,(added by reconcile from orphan draft)
 CAI2100,Machine Learning Foundations (CAI2100),,pushed,1000,2026-12-09T12:54:31Z,2026-12-09T12:54:17Z,2026-12-09T12:54:34Z,(added by reconcile from orphan draft)
+CAI2300,Introduction to Natural Language Processing,,pushed,1000,2026-12-09T13:36:48Z,2026-12-09T13:36:45Z,2026-12-09T13:36:51Z,(added by reconcile from orphan draft)
 CAI2511,Artificial Intelligence Systems,,pushed,1000,2026-12-09T12:57:10Z,2026-12-09T12:57:03Z,2026-12-09T12:57:12Z,(added by reconcile from orphan draft)
 CAI2702,AI-Enhanced Project Management,,pushed,1000,2026-12-09T12:57:10Z,2026-12-09T12:57:03Z,2026-12-09T12:57:13Z,(added by reconcile from orphan draft)
+CAI2820,Artificial Intelligence Applications Solutions,,pushed,1000,2026-12-09T15:45:42Z,2026-12-09T15:45:38Z,2026-12-09T15:45:46Z,(added by reconcile from orphan draft)
+CAI2840,Introduction to Computer Vision,,pushed,1000,2026-12-09T13:36:48Z,2026-12-09T13:36:45Z,2026-12-09T13:36:51Z,(added by reconcile from orphan draft)
 CAI4805,Artificial Intelligence Implementation and Maintenance,,pushed,1000,2026-12-09T12:57:10Z,2026-12-09T12:57:03Z,2026-12-09T12:57:13Z,(added by reconcile from orphan draft)
 CAI4824C,Artificial Intelligence for Business,,pushed,1000,2026-12-09T12:57:10Z,2026-12-09T12:57:03Z,2026-12-09T12:57:13Z,(added by reconcile from orphan draft)
 CAI5133,Social Media Mining (Graduate),,pushed,1000,2026-12-09T13:04:32Z,2026-12-09T13:04:28Z,2026-12-09T13:04:33Z,(added by reconcile from orphan draft)
