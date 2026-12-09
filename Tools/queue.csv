@@ -1882,7 +1882,6 @@ PGY2930C,SELECTED TOPICS IN PHOTOGRAPHY,5,skipped,995,2026-08-31T00:09:01Z,,,Day
 THE2905,DIRECTED STUDY,5,skipped,995,2026-08-31T00:09:01Z,,,Daytona State College project - skipped: shell course (internship/special topics/thesis etc.)
 TPP2500C,MOVEMENT FOR THE ACTOR,5,skipped,995,2026-09-04T01:12:12Z,,,UWF publishes this number without a C suffix; both forms are studio-format and the suffix difference is a filing decision. The UWF form is live. Standing split-family rule.
 TPP3310C,DIRECTING I,5,skipped,995,2026-09-04T01:12:12Z,,,UWF publishes this number without a C suffix; both forms are studio-format and the suffix difference is a filing decision. The UWF form is live. Standing split-family rule.
-CAI4304,NATURAL LANGUAGE PROCESSING,4,pushed,996,2026-12-09T19:30:26Z,2026-12-09T19:30:23Z,2026-12-09T19:30:31Z,(added by reconcile from orphan draft)
 ACG3343,COST ACCOUNTING,4,pushed,996,2026-09-04T01:12:12Z,2026-09-07T21:58:07Z,2026-09-07T21:58:18Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 ACG4940,ACCOUNTING INTERNSHIP,4,pushed,996,2026-11-24T22:55:34Z,2026-11-24T22:54:31Z,2026-11-24T22:56:05Z,(added by reconcile from orphan draft)
 ADV3300,MEDIA PLANNING,4,pushed,996,2026-09-04T01:12:12Z,2026-09-07T21:58:07Z,2026-09-07T21:58:18Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -1909,6 +1908,7 @@ BOT4503L,PLANT PHYSIOLOGY LAB,4,pushed,996,2026-09-04T01:12:12Z,2026-09-05T20:50
 BSC1050,ENVIRONMENTAL SCIENCE,4,pushed,996,2026-09-04T01:12:12Z,2026-09-08T12:17:56Z,2026-09-08T12:18:03Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 BSC1085L,ANATOMY & PHYSIOLOGY I LABORATORY,4,pushed,996,2026-09-04T01:12:12Z,2026-09-05T19:16:15Z,2026-09-05T19:16:25Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 CAI2820C,ARTIFICIAL INTELLIGENCE APPLICATION SOLUTIONS,4,pushed,996,2026-12-09T15:45:42Z,2026-12-09T15:45:38Z,2026-12-09T15:45:45Z,(added by reconcile from orphan draft)
+CAI4304,NATURAL LANGUAGE PROCESSING,4,pushed,996,2026-12-09T19:30:26Z,2026-12-09T19:30:23Z,2026-12-09T19:30:31Z,(added by reconcile from orphan draft)
 CCJ2002,CRIME IN AMERICA,4,pushed,996,2026-09-04T01:12:12Z,2026-09-08T12:17:56Z,2026-09-08T12:18:04Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 CCJ3651,DRUGS AND CRIME,4,pushed,996,2026-09-04T01:12:12Z,2026-09-07T22:19:40Z,2026-09-07T22:19:49Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 CDA3101,INTRODUCTION TO COMPUTER ORGANIZATION,4,pushed,996,2026-09-04T01:12:12Z,2026-09-07T22:19:40Z,2026-09-07T22:19:49Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -2404,7 +2404,6 @@ THE3112,THEATRE HISTORY I,2,queued,998,2026-09-04T01:12:13Z,,,"UWF build 2026-09
 THE3113,THEATRE HISTORY II,2,queued,998,2026-09-04T01:12:13Z,,,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 THE3243,MUSICAL THEATRE HISTORY,2,queued,998,2026-09-04T01:12:13Z,,,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 TRA4155,SUPPLY CHAIN MANAGEMENT,2,queued,998,2026-09-04T01:12:13Z,,,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
-CAI4223,LARGE LANGUAGE MODELING,2,pushed,998,2026-12-09T19:30:26Z,2026-12-09T19:30:23Z,2026-12-09T19:30:32Z,(added by reconcile from orphan draft)
 ACG4151,ACCOUNTING THEORY,2,pushed,998,2026-09-04T01:12:12Z,2026-09-14T20:49:07Z,2026-09-14T20:49:58Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 ADV4802,ADVERTISING CAMPAIGNS,2,pushed,998,2026-09-04T01:12:12Z,2026-09-14T20:49:07Z,2026-09-14T20:49:58Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 AFR1112,HERITAGE AND VALUES II,2,pushed,998,2026-09-04T01:12:12Z,2026-09-14T20:49:07Z,2026-09-14T20:49:58Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -2474,6 +2473,7 @@ CAI2800,ARTIFICIAL INTELLIGENCE FOR BUSINESS SOLUTIONS,2,pushed,998,2026-12-09T1
 CAI3821C,COMPUTATIONAL METHODS & APPLICATIONS 1,2,pushed,998,2026-12-09T15:45:42Z,2026-12-09T15:45:38Z,2026-12-09T15:45:45Z,(added by reconcile from orphan draft)
 CAI3822C,COMPUTATIONAL METHODS & APPLICATIONS 2,2,pushed,998,2026-12-09T15:45:42Z,2026-12-09T15:45:38Z,2026-12-09T15:45:46Z,(added by reconcile from orphan draft)
 CAI4104,MACHINE LEARNING HARDWARE,2,pushed,998,2026-12-09T15:45:42Z,2026-12-09T15:45:38Z,2026-12-09T15:45:46Z,(added by reconcile from orphan draft)
+CAI4223,LARGE LANGUAGE MODELING,2,pushed,998,2026-12-09T19:30:26Z,2026-12-09T19:30:23Z,2026-12-09T19:30:32Z,(added by reconcile from orphan draft)
 CAI4802,ARTIFICIAL INTELLIGENCE FOR CYBERSECURITY,2,pushed,998,2026-09-04T01:12:12Z,2026-12-09T16:12:01Z,2026-12-09T16:12:07Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 CAI4841,COMPUTER VISION,2,pushed,998,2026-12-09T16:12:04Z,2026-12-09T16:12:01Z,2026-12-09T16:12:07Z,(added by reconcile from orphan draft)
 CAI5005,AI FOR ALL,2,pushed,998,2026-12-09T13:04:32Z,2026-12-09T13:04:28Z,2026-12-09T13:04:33Z,(added by reconcile from orphan draft)
@@ -2903,11 +2903,9 @@ TPA4045C,COSTUME DESIGN I,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T21:38:44Z
 TPA4077C,SCENE PAINTING,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T21:38:44Z,2026-09-15T21:39:11Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 TTE3004C,TRANSPORTATION ENGINEERING,1,pushed,999,2026-09-04T01:12:12Z,2026-09-12T02:27:38Z,2026-09-12T02:27:51Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 COM4564C,SOCIAL MEDIA MANAGEMENT,1,skipped,999,2026-09-04T01:12:12Z,,,"No PUBLIC carrier: only carrier is Keiser (private), and the public-institution scope rule applies. Guide written at the bare number COM4564 (UWF), same statewide title and description."
-CAI2200,Introduction to Practical Deep Learning,,pushed,1000,2026-12-09T19:30:26Z,2026-12-09T19:30:23Z,2026-12-09T19:30:32Z,(added by reconcile from orphan draft)
-CAI4606,Generative AI,,pushed,1000,2026-12-09T19:30:26Z,2026-12-09T19:30:23Z,2026-12-09T19:30:32Z,(added by reconcile from orphan draft)
-CAI4827,Artificial Intelligence Enabled Software Development,,pushed,1000,2026-12-09T19:30:26Z,2026-12-09T19:30:23Z,2026-12-09T19:30:32Z,(added by reconcile from orphan draft)
-CAI6602,AI and Applications,,pushed,1000,2026-12-09T19:30:26Z,2026-12-09T19:30:23Z,2026-12-09T19:30:32Z,(added by reconcile from orphan draft)
-CAI6828,Artificial Intelligence Enabled Software Development,,pushed,1000,2026-12-09T19:30:26Z,2026-12-09T19:30:23Z,2026-12-09T19:30:32Z,(added by reconcile from orphan draft)
+CAI2003C,Artificial Intelligence for Cybersecurity,,pushed,1000,2026-12-09T21:08:33Z,2026-12-09T21:08:30Z,2026-12-09T21:08:36Z,(added by reconcile from orphan draft)
+CAI4775,Advanced Computational Methods in Health and Biomedical Data,,pushed,1000,2026-12-09T21:08:33Z,2026-12-09T21:08:30Z,2026-12-09T21:08:36Z,(added by reconcile from orphan draft)
+CAI4823,Artificial Intelligence for Industrial Engineers,,pushed,1000,2026-12-09T21:08:33Z,2026-12-09T21:08:30Z,2026-12-09T21:08:36Z,(added by reconcile from orphan draft)
 ACG2021,Principles of Financial Accounting,,pushed,1000,2026-10-01T21:24:02Z,2026-10-01T21:23:56Z,2026-10-01T21:24:10Z,(added by reconcile from orphan draft)
 ACG2061,Computers and Accounting,,pushed,1000,2026-11-24T22:55:33Z,2026-11-24T22:54:31Z,2026-11-24T22:56:06Z,(added by reconcile from orphan draft)
 ACG2071,Managerial Accounting,,pushed,1000,2026-11-22T16:43:31Z,2026-11-22T16:43:10Z,2026-11-22T16:43:39Z,(added by reconcile from orphan draft)
@@ -2969,6 +2967,7 @@ CAI1001,Artificial Intelligence (AI) Thinking,,pushed,1000,2026-12-09T13:36:48Z,
 CAI2004,AI Literacy,,pushed,1000,2026-12-09T12:54:31Z,2026-12-09T12:54:17Z,2026-12-09T12:54:34Z,(added by reconcile from orphan draft)
 CAI2020C,Artificial Intelligence and Implications to Society,,pushed,1000,2026-12-09T12:57:10Z,2026-12-09T12:57:03Z,2026-12-09T12:57:12Z,(added by reconcile from orphan draft)
 CAI2100,Machine Learning Foundations (CAI2100),,pushed,1000,2026-12-09T12:54:31Z,2026-12-09T12:54:17Z,2026-12-09T12:54:34Z,(added by reconcile from orphan draft)
+CAI2200,Introduction to Practical Deep Learning,,pushed,1000,2026-12-09T19:30:26Z,2026-12-09T19:30:23Z,2026-12-09T19:30:32Z,(added by reconcile from orphan draft)
 CAI2300,Introduction to Natural Language Processing,,pushed,1000,2026-12-09T13:36:48Z,2026-12-09T13:36:45Z,2026-12-09T13:36:51Z,(added by reconcile from orphan draft)
 CAI2511,Artificial Intelligence Systems,,pushed,1000,2026-12-09T12:57:10Z,2026-12-09T12:57:03Z,2026-12-09T12:57:12Z,(added by reconcile from orphan draft)
 CAI2702,AI-Enhanced Project Management,,pushed,1000,2026-12-09T12:57:10Z,2026-12-09T12:57:03Z,2026-12-09T12:57:13Z,(added by reconcile from orphan draft)
@@ -2978,15 +2977,19 @@ CAI3012C,Machine Learning with Python II,,pushed,1000,2026-12-09T16:13:28Z,2026-
 CAI3801,Artificial Intelligence and Analytics for Organizations,,pushed,1000,2026-12-09T18:51:23Z,2026-12-09T18:51:22Z,2026-12-09T18:51:35Z,(added by reconcile from orphan draft)
 CAI3864,Data Engineering in ECE,,pushed,1000,2026-12-09T18:51:23Z,2026-12-09T18:51:22Z,2026-12-09T18:51:35Z,(added by reconcile from orphan draft)
 CAI3865,Applied AI Fundamentals in ECE,,pushed,1000,2026-12-09T18:51:23Z,2026-12-09T18:51:22Z,2026-12-09T18:51:36Z,(added by reconcile from orphan draft)
+CAI4606,Generative AI,,pushed,1000,2026-12-09T19:30:26Z,2026-12-09T19:30:23Z,2026-12-09T19:30:32Z,(added by reconcile from orphan draft)
 CAI4714,Low Code Application Development,,pushed,1000,2026-12-09T18:51:23Z,2026-12-09T18:51:22Z,2026-12-09T18:51:36Z,(added by reconcile from orphan draft)
 CAI4805,Artificial Intelligence Implementation and Maintenance,,pushed,1000,2026-12-09T12:57:10Z,2026-12-09T12:57:03Z,2026-12-09T12:57:13Z,(added by reconcile from orphan draft)
 CAI4824C,Artificial Intelligence for Business,,pushed,1000,2026-12-09T12:57:10Z,2026-12-09T12:57:03Z,2026-12-09T12:57:13Z,(added by reconcile from orphan draft)
+CAI4827,Artificial Intelligence Enabled Software Development,,pushed,1000,2026-12-09T19:30:26Z,2026-12-09T19:30:23Z,2026-12-09T19:30:32Z,(added by reconcile from orphan draft)
 CAI4854,Embedded AI,,pushed,1000,2026-12-09T18:51:23Z,2026-12-09T18:51:22Z,2026-12-09T18:51:36Z,(added by reconcile from orphan draft)
 CAI5133,Social Media Mining (Graduate),,pushed,1000,2026-12-09T13:04:32Z,2026-12-09T13:04:28Z,2026-12-09T13:04:33Z,(added by reconcile from orphan draft)
 CAI5720,Fundamentals of Artificial Intelligence in Medicine I,,pushed,1000,2026-12-09T13:04:32Z,2026-12-09T13:04:28Z,2026-12-09T13:04:34Z,(added by reconcile from orphan draft)
 CAI5731,Biostatistics for AI,,pushed,1000,2026-12-09T18:51:23Z,2026-12-09T18:51:22Z,2026-12-09T18:51:36Z,(added by reconcile from orphan draft)
 CAI5858,Advanced Embedded AI,,pushed,1000,2026-12-09T18:51:23Z,2026-12-09T18:51:22Z,2026-12-09T18:51:36Z,(added by reconcile from orphan draft)
 CAI6528,Agentic AI,,pushed,1000,2026-12-09T18:52:27Z,2026-12-09T18:52:26Z,2026-12-09T18:52:32Z,(added by reconcile from orphan draft)
+CAI6602,AI and Applications,,pushed,1000,2026-12-09T19:30:26Z,2026-12-09T19:30:23Z,2026-12-09T19:30:32Z,(added by reconcile from orphan draft)
+CAI6828,Artificial Intelligence Enabled Software Development,,pushed,1000,2026-12-09T19:30:26Z,2026-12-09T19:30:23Z,2026-12-09T19:30:32Z,(added by reconcile from orphan draft)
 CEN6030,Agile Software Engineering,,pushed,1000,2026-11-23T18:55:07Z,2026-11-23T18:54:43Z,2026-11-23T18:55:27Z,(added by reconcile from orphan draft)
 CET1112,Digital Electronics & Microprocessors (no public carrier — see CET1112C),,pushed,1000,2026-11-24T22:55:37Z,2026-11-24T22:45:19Z,2026-11-24T22:56:07Z,(added by reconcile from orphan draft)
 CET1178,A+ Certification Hardware,,pushed,1000,2026-10-02T17:30:29Z,2026-10-02T17:30:19Z,2026-10-02T17:30:45Z,(added by reconcile from orphan draft)

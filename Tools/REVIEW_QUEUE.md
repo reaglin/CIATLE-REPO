@@ -4469,6 +4469,18 @@ None blocks anything; points for Ron when convenient.
   Not changed in this run (a course upsert replaces offerings); worth a base-data pass.
 - **`catalog.uwf.edu` answered again** (search route and the CAI PDF) after refusing in batches 286–287.
 
+## 171. ℹ️ Batch 290 findings (informational, found 2026-12-09)
+
+None blocks anything; points for Ron when convenient.
+
+- **`CAI4823` (UCF) is taught in Python but its programming prerequisite is `COP3223C`, Introduction to Programming with C.** The
+  guide tells students to expect to pick up Python. UCF's catalogue records the course's 3 weekly hours as lab/studio/field-work hours
+  with no lecture hours; the guide uses 45.
+- **`CAI2003C` (Polk State) and `CAI4802` (FAU, UWF) teach the same titled subject at 2000 and 4000 level.** The `CAI2003C` guide says a
+  transferring student should expect to take `CAI4802` and ask how `CAI2003C` counts. Polk marks it "AA Elective: No".
+- **`CAI4775` (FIU, from 2026-08)** names five biomedical data types (mass spectrometry, EEG, MRI, PET, EHR); FIU does not publish
+  contact hours, so 45 is derived. FIU's graduate `HIM6705` *Machine Learning for Healthcare Applications* is not listed on the site.
+
 ## Resolved
 
 *(Nothing yet — items move here with the date and what was decided.)*

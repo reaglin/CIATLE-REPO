@@ -26708,3 +26708,35 @@ Ron: `REVIEW_QUEUE.md` item 170.
 - **UWF's AI-enabled software development at two levels** with different descriptions and no concurrent note (item 170).
 - **Valencia's `COP 1000` prerequisite** names a number whose rows are discontinued; its active course is `COP1000C`.
 - **Upper-division NLP on two numbers** (`CAI4304`, `CAP4641`); the guide names both.
+
+## Batch 290 — scheduled request check (AI for industrial engineers, health and biomedical data, cybersecurity), 2026-12-09
+
+Three requests waiting at the start (`CAI4823`, `CAI4775`, `CAI2003C`), none held, no REVIEW_QUEUE notes. **All three written,
+validated clean, pushed and confirmed live**; none declined or held. All were already listed with their one offering, so no base data
+was sent. 0 guide requests and 0 career-path requests waiting at the end. Scripts: `scratchpad/b290_build.py`, `scratchpad/b290/`
+(`run.py` runs a Tools script with Tools/ as the working directory, `rows.py` flat-file rows by id or title regex, `cache.py`,
+`ucf.py` UCF Kuali, `fetch.py`, `check.py`). Findings for Ron: `REVIEW_QUEUE.md` item 171.
+
+### Source register
+
+- ✅ **SCNS flat file**: single carriers `CAI4823` UCF (2024-11-06), `CAI4775` FIU (2026-08-01), `CAI2003C` Polk State (2025-08-01;
+  statewide title carries "(L)"). All 3 cr. Related by title: UCF `ESI6630` (graduate follow-on), UF `ESI6688`, UCF `CAP6545` and
+  `HIM4710`, FIU `HIM6705` (not listed on the site), `CAI4802` FAU and UWF, UWF `CAI6804`, FAU `CAI4742`.
+- ✅ **UCF Kuali** (2026-2027 undergraduate catalogue `688b8960ddeb091644d2b1ca`): `CAI4823` description, prerequisites, Fall only,
+  department IEMS, and ⚠ `labStudioFieldWorkHours: "3"` with no lecture-hours field. `ESI6630` from the graduate catalogue (Spring).
+- ✅ **FIU Coursedog cache** (`fiu_courses.json`): `CAI4775` description and prerequisite (COP3530 or CAP3764), one lecture component,
+  contact hours 0 (not published).
+- ✅✅ **Polk State course page fetches**: web search for `catalog.polk.edu CAI 2003C` gave `catoid=52&coid=84943` (Catalog/Handbook
+  2024-25): 3 lecture + 1 lab, 3 credits, prerequisites CTS 1120C and CTS 2321C, AA Elective: No, full description.
+  ❌ The program page `preview_program.php?catoid=54&poid=3660` returned an empty 202; whether the course is required in any Polk
+  programme was not confirmed, and the guide does not say it is.
+- ✅ **Outside links read**: iems.ucf.edu, iise.org, polk.edu network-systems-engineering-technology, physionet.org (MIMIC-IV credentialed
+  access), unb.ca CIC-IDS2017, nist.gov/cyberframework (CSF 2.0), niccs.cisa.gov NICE Framework, scikit-learn User Guide, Google ML Crash
+  Course, MIT OCW 6.036, O*NET 17-2112.00, 15-1212.00, 19-1029.01 (linked, figures not quoted). ❌ Not used: openneuro.org and
+  atlas.mitre.org (client-rendered; nothing to read).
+
+### Findings
+
+- **`CAI4823` is a Python course gated on C programming** (`COP3223C`); the guide warns. UCF records its 3 weekly hours as
+  lab/studio rather than lecture; 45 hours either way.
+- **`CAI2003C` sits below the university course on the same subject** (`CAI4802`); a 2000-level course cannot supply upper-division hours.
