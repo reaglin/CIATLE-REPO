@@ -1620,6 +1620,7 @@ MVW4344,PRINCIPAL APPLIED BASSOON,8,skipped,992,2026-09-04T01:12:11Z,,,Applied m
 PCB4253C,DEVELOPMENTAL BIOLOGY,8,skipped,992,2026-09-04T01:12:11Z,,,"UWF publishes no C-suffix entry for this number. The UWF halves are published separately and both are live: the lecture and the L laboratory (batches 134-135). Standing split-family rule, Tools/CLAUDE.md."
 PLA2930,SELECTED TOPICS IN PARALEGAL STUDIES,8,skipped,992,2026-08-31T00:09:01Z,,,Daytona State College project - skipped: shell course (internship/special topics/thesis etc.)
 RET2934C,RESPIRATORY CARE SEMINAR,8,skipped,992,2026-08-31T00:09:01Z,,,Daytona State College project - skipped: shell course (internship/special topics/thesis etc.)
+CAI2100C,MACHINE LEARNING FOUNDATIONS,7,pushed,993,2026-12-09T12:46:00Z,2026-12-09T12:45:47Z,2026-12-09T12:46:24Z,(added by reconcile from orphan draft)
 ACG4682,FRAUD EXAMINATION,7,pushed,993,2026-09-04T01:12:11Z,2026-09-05T20:50:48Z,2026-09-05T20:50:57Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 ANT3212,PEOPLES OF THE WORLD,7,pushed,993,2026-09-04T01:12:11Z,2026-09-04T09:35:16Z,2026-09-04T09:50:26Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 ANT3610,LANGUAGE AND CULTURE,7,pushed,993,2026-09-04T01:12:11Z,2026-09-04T09:37:19Z,2026-09-04T09:50:26Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -2838,7 +2839,6 @@ GLY4244C,BIOGEOCHEMISTRY,1,queued,999,2026-09-04T01:12:12Z,,,"UWF build 2026-09-
 INP3004C,INDUSTRIAL PSYCHOLOGY,1,queued,999,2026-09-04T01:12:12Z,,,"HELD batch 178 - inventory carries the C suffix but UWF and FIU both carry INP3004 (no C). Subject is NOT in doubt (industrial/organisational psychology, consistent at both). Third instance of the same class problem after TPA3230C and COP3014C. See REVIEW_QUEUE item 28, which asks for one decision covering all three."
 STA3162C,APPLIED STATISTICS,1,queued,999,2026-09-04T01:12:13Z,,,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 TPA3230C,COSTUME DESIGN,1,queued,999,2026-09-04T01:12:12Z,,,HELD for Ron - batch 173. THREE subjects under one number: UWF TPA3230 = Costume Construction; FGCU TPA3230 = Costume Design; FIU TPA3230 = Costume History; FSU TPA3230 = Costuming I (sewing). Also NO institution carries the C suffix. Statewide title (Costume Design) matches only the FGCU minority reading. See REVIEW_QUEUE item 25.
-MAS4934,TOPICS IN ALGEBRA,1,pushed,999,2026-12-07T14:47:51Z,2026-12-07T14:47:40Z,2026-12-07T14:47:53Z,(added by reconcile from orphan draft)
 BCN3731C,CONSTRUCTION SAFETY,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T09:53:10Z,2026-09-15T09:53:29Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 BCN4564,CONSTRUCTION MECHANICS II,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T09:53:10Z,2026-09-15T09:53:29Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 CES3100C,STRUCTURAL ANALYSIS,1,pushed,999,2026-09-04T01:12:11Z,2026-09-12T00:45:01Z,2026-09-12T00:45:16Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -2865,6 +2865,7 @@ GIS4301C,GIS FOR ENVIRONMENTAL ANALYSIS,1,pushed,999,2026-09-04T01:12:12Z,2026-0
 GRA2508C,COLOR THEORY,1,pushed,999,2026-09-04T01:12:12Z,2026-09-16T15:05:28Z,2026-09-16T15:06:44Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 HFT3814C,FOOD & BEVERAGE OPERATIONS MANAGEMENT,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T19:27:39Z,2026-09-15T19:27:48Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 JOU4313C,SPORTS REPORTING,1,pushed,999,2026-09-04T01:12:12Z,2026-09-16T12:04:30Z,2026-09-16T12:06:08Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
+MAS4934,TOPICS IN ALGEBRA,1,pushed,999,2026-12-07T14:47:51Z,2026-12-07T14:47:40Z,2026-12-07T14:47:53Z,(added by reconcile from orphan draft)
 MUE4344,TEACHING INSTRUMENTAL MUSIC,1,pushed,999,2026-09-04T01:12:12Z,2026-09-16T23:14:06Z,2026-09-16T23:14:36Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 PET3344C,ATHLETIC COACHING METHODS,1,pushed,999,2026-09-04T01:12:12Z,2026-09-16T12:42:52Z,2026-09-16T12:43:01Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 PET3471,SPORT OFFICIATING,1,pushed,999,2026-09-04T01:12:12Z,2026-09-16T12:42:52Z,2026-09-16T12:43:01Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -2877,14 +2878,6 @@ TPA4045C,COSTUME DESIGN I,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T21:38:44Z
 TPA4077C,SCENE PAINTING,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T21:38:44Z,2026-09-15T21:39:11Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 TTE3004C,TRANSPORTATION ENGINEERING,1,pushed,999,2026-09-04T01:12:12Z,2026-09-12T02:27:38Z,2026-09-12T02:27:51Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 COM4564C,SOCIAL MEDIA MANAGEMENT,1,skipped,999,2026-09-04T01:12:12Z,,,"No PUBLIC carrier: only carrier is Keiser (private), and the public-institution scope rule applies. Guide written at the bare number COM4564 (UWF), same statewide title and description."
-MAS4904,Honors Directed Readings II (Mathematics),,pushed,1000,2026-12-07T14:47:51Z,2026-12-07T14:47:40Z,2026-12-07T14:47:53Z,(added by reconcile from orphan draft)
-MAS5117,Math for Machine Learning,,pushed,1000,2026-12-07T14:47:51Z,2026-12-07T14:47:40Z,2026-12-07T14:47:53Z,(added by reconcile from orphan draft)
-MAS5937,Special Topics (Graduate Algebra),,pushed,1000,2026-12-07T14:47:51Z,2026-12-07T14:47:40Z,2026-12-07T14:47:54Z,(added by reconcile from orphan draft)
-MAS5957,Study Abroad (Graduate Mathematics),,pushed,1000,2026-12-07T14:47:51Z,2026-12-07T14:47:40Z,2026-12-07T14:47:54Z,(added by reconcile from orphan draft)
-MAS6318,Advanced Algebra and Geometry,,pushed,1000,2026-12-07T14:47:51Z,2026-12-07T14:47:40Z,2026-12-07T14:47:54Z,(added by reconcile from orphan draft)
-MAS6909,Research Report (Mathematics),,pushed,1000,2026-12-07T14:47:51Z,2026-12-07T14:47:40Z,2026-12-07T14:47:54Z,(added by reconcile from orphan draft)
-MAS7396,Advanced Topics in Algebra I,,pushed,1000,2026-12-07T14:47:51Z,2026-12-07T14:47:40Z,2026-12-07T14:47:54Z,(added by reconcile from orphan draft)
-MUL4384,Jazz/Pop Literature II,,pushed,1000,2026-12-07T14:47:51Z,2026-12-07T14:47:40Z,2026-12-07T14:47:54Z,(added by reconcile from orphan draft)
 ACG2021,Principles of Financial Accounting,,pushed,1000,2026-10-01T21:24:02Z,2026-10-01T21:23:56Z,2026-10-01T21:24:10Z,(added by reconcile from orphan draft)
 ACG2061,Computers and Accounting,,pushed,1000,2026-11-24T22:55:33Z,2026-11-24T22:54:31Z,2026-11-24T22:56:06Z,(added by reconcile from orphan draft)
 ACG2071,Managerial Accounting,,pushed,1000,2026-11-22T16:43:31Z,2026-11-22T16:43:10Z,2026-11-22T16:43:39Z,(added by reconcile from orphan draft)
@@ -3190,10 +3183,17 @@ MAS1906,Independent Study in Algebra,,pushed,1000,2026-12-03T13:09:17Z,2026-12-0
 MAS2930,Special Topics in Algebra,,pushed,1000,2026-12-03T12:40:38Z,2026-12-03T12:40:33Z,2026-12-03T12:40:41Z,(added by reconcile from orphan draft)
 MAS4107L,Linear Algebra II Lab,,pushed,1000,2026-12-03T13:09:17Z,2026-12-03T13:09:02Z,2026-12-03T13:09:22Z,(added by reconcile from orphan draft)
 MAS4115,Linear Algebra for Data Science,,pushed,1000,2026-12-03T12:40:38Z,2026-12-03T12:40:33Z,2026-12-03T12:40:42Z,(added by reconcile from orphan draft)
+MAS4904,Honors Directed Readings II (Mathematics),,pushed,1000,2026-12-07T14:47:51Z,2026-12-07T14:47:40Z,2026-12-07T14:47:53Z,(added by reconcile from orphan draft)
 MAS4955,Study Abroad (Mathematics),,pushed,1000,2026-12-07T14:18:49Z,2026-12-07T14:18:21Z,2026-12-07T14:19:02Z,(added by reconcile from orphan draft)
+MAS5117,Math for Machine Learning,,pushed,1000,2026-12-07T14:47:51Z,2026-12-07T14:47:40Z,2026-12-07T14:47:53Z,(added by reconcile from orphan draft)
 MAS5331,Algebraic Structures I,,pushed,1000,2026-12-03T12:40:38Z,2026-12-03T12:40:33Z,2026-12-03T12:40:42Z,(added by reconcile from orphan draft)
+MAS5937,Special Topics (Graduate Algebra),,pushed,1000,2026-12-07T14:47:51Z,2026-12-07T14:47:40Z,2026-12-07T14:47:54Z,(added by reconcile from orphan draft)
+MAS5957,Study Abroad (Graduate Mathematics),,pushed,1000,2026-12-07T14:47:51Z,2026-12-07T14:47:40Z,2026-12-07T14:47:54Z,(added by reconcile from orphan draft)
+MAS6318,Advanced Algebra and Geometry,,pushed,1000,2026-12-07T14:47:51Z,2026-12-07T14:47:40Z,2026-12-07T14:47:54Z,(added by reconcile from orphan draft)
 MAS6333,Commutative Algebra,,pushed,1000,2026-12-03T12:40:38Z,2026-12-03T12:40:33Z,2026-12-03T12:40:42Z,(added by reconcile from orphan draft)
+MAS6909,Research Report (Mathematics),,pushed,1000,2026-12-07T14:47:51Z,2026-12-07T14:47:40Z,2026-12-07T14:47:54Z,(added by reconcile from orphan draft)
 MAS6933,Topics in Algebra,,pushed,1000,2026-12-07T14:18:49Z,2026-12-07T14:18:21Z,2026-12-07T14:19:02Z,(added by reconcile from orphan draft)
+MAS7396,Advanced Topics in Algebra I,,pushed,1000,2026-12-07T14:47:51Z,2026-12-07T14:47:40Z,2026-12-07T14:47:54Z,(added by reconcile from orphan draft)
 MAT0018,Developmental Mathematics I,,pushed,1000,2026-12-01T13:54:40Z,2026-12-01T13:54:39Z,2026-12-01T13:54:42Z,(added by reconcile from orphan draft)
 MAT0022,Developmental Mathematics Combined,,pushed,1000,2026-12-01T13:54:40Z,2026-12-01T13:54:39Z,2026-12-01T13:54:42Z,(added by reconcile from orphan draft)
 MAT0028,Developmental Mathematics II,,pushed,1000,2026-12-01T13:54:40Z,2026-12-01T13:54:39Z,2026-12-01T13:54:42Z,(added by reconcile from orphan draft)
@@ -3210,6 +3210,7 @@ MLS4463C,Medical Microbiology Professional Track,,pushed,1000,2026-09-04T12:57:0
 MLS4626C,Clinical Chemistry I Professional Track,,pushed,1000,2026-09-04T12:57:04Z,2026-09-04T12:56:47Z,2026-09-04T12:57:07Z,(added by reconcile from orphan draft)
 MLS4631C,Clinical Chemistry II Professional Track,,pushed,1000,2026-09-04T12:57:04Z,2026-09-04T12:56:35Z,2026-09-04T12:57:07Z,(added by reconcile from orphan draft)
 MLS4704,Clinical Management Portfolio Professional Track,,pushed,1000,2026-09-04T12:57:04Z,2026-09-04T12:56:47Z,2026-09-04T12:57:07Z,(added by reconcile from orphan draft)
+MUL4384,Jazz/Pop Literature II,,pushed,1000,2026-12-07T14:47:51Z,2026-12-07T14:47:40Z,2026-12-07T14:47:54Z,(added by reconcile from orphan draft)
 MUT1111,Music Theory I,,pushed,1000,2026-12-01T12:55:00Z,2026-12-01T12:54:35Z,2026-12-01T12:55:11Z,(added by reconcile from orphan draft)
 MUT1112,Music Theory II,,pushed,1000,2026-12-01T12:55:00Z,2026-12-01T12:54:35Z,2026-12-01T12:55:11Z,(added by reconcile from orphan draft)
 MUT1241,Sight Singing and Ear Training I,,pushed,1000,2026-12-01T12:55:00Z,2026-12-01T12:54:35Z,2026-12-01T12:55:11Z,(added by reconcile from orphan draft)

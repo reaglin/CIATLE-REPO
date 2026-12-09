@@ -26406,3 +26406,36 @@ Scripts: `scratchpad/b281_build.py`, `b281_base.py`, `scratchpad/b281/` (flat-fi
 - **`MAS6318`** (FAU): excluded from the Ph.D.; texts (Bewersdorff, Durell and Robson) suggest a master's / teachers'
   course. Stated as an inference. 45 h from FAU's 3 lecture hours a week (`hours_source: published`).
 - **`MAS5117`** (FGCU, 2024): full description used; AI section included (generated least-squares code vs ill conditioning).
+
+## Batch 282 — scheduled request check (machine learning foundations), 2026-12-09
+
+One request waiting (`CAI2100C`), not held; its only REVIEW_QUEUE mention is item 159 (informational: listed in batch 274).
+**Written, validated clean, pushed and confirmed live**; none declined or held. Base data sent for `CAI2100C` and, listing as
+we go, **every CAI course with a public carrier the site did not list: 140 created, 1 updated, 0 failed** (the prefix had 5
+listed courses of 160 in the flat file; 4 ids have no public carrier). 0 guide requests and 0 career-path requests waiting at
+the end. Scripts: `scratchpad/b282_build.py`, `b282_base.py`, `scratchpad/b282/` (fetch, cache, site checks).
+
+### Source register
+
+- ✅ **SCNS flat file**: `CAI2100C` at EFSC, FGC, FSCJ, MDC, PESC, TSC; bare `CAI2100` at HC, LSSC, NWFSC, PBSC, VC (disjoint);
+  all 3 cr, no clock hours.
+- ✅ **FSCJ Coursedog cache**: Lecture/Laboratory Combination, **60 contact hours**, prerequisites CAI1001 + COP2034C (Coursedog
+  course-group ids 1223941 and 1203801, resolved with `b282/fscjid.py`); effective 2024-08-21.
+- ✅ **MDC competencies PDF** `mdc.edu/asa/documents/competencies/pdf/CAI2100C%20Machine%20Learning%20Foundations.pdf`
+  (the file name is `<ID> <Title>`, URL-encoded; `<ID>.pdf` alone 404s). Updated Fall 2025; five competencies incl. design and
+  systems thinking and emotional intelligence; prerequisites CAI1001C and COP1047C.
+- ✅ **Palm Beach State smartcatalogiq**: the CAI folder is `cai-computers` (`/en/current/catalog/courses/cai-computers/2000/cai2100/`);
+  same description as MDC; prerequisite CAP2751 (C).
+- ✅ **NWFSC Coursedog cache** (eff. 2026-08-17): prerequisite COP 2030 Programming in Python (C); 3 lecture, 0 lab.
+- ✅ **Valencia** `catalog.valenciacollege.edu/coursedescriptions/coursesoffered/cai/`: CAI 2100 *Introduction to Practical
+  Machine Learning*, prerequisite CAI 2000 and COP 1000 (C); CAI 2200 deep learning follows.
+- ⚠ **EFSC 2026-2027 catalogue** lists only CAI 1001 under the prefix, though SCNS has EFSC on `CAI2100C`. Said in the guide.
+- ❌ TSC `search_advanced.php` empty 202; MDC `<ID>.pdf` 404; VCCS `ITP259` is an empty shell page (no out-of-state link used).
+- ✅ Outside links read: scikit-learn User Guide (1.9.1), Google ML Crash Course, NIST AI RMF, O*NET 15-2051.00, MIT OCW 6.036.
+
+### Findings
+
+- **`CAI2100C` / `CAI2100` is a packaging pair at the SAME credit value** (3 cr both): the `C` form is 60 h at FSCJ, the bare
+  form 3 lecture / 0 lab at Valencia and NWFSC. Written as one course, one-sentence notation (2026-09-17 rule).
+- **Prerequisites differ at every college read** (CAI1001 / CAI1001C / CAI2000 and COP2034C / COP1047C / COP2030 / COP1000 /
+  CAP2751): the guide carries a per-college table and a mid-sequence transfer warning.
