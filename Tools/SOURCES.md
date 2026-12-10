@@ -27010,3 +27010,56 @@ was sent. 0 guide requests and 0 career-path requests waiting at the end. Script
 - **MDC's networking courses are 4 credits with a 2-hour weekly lab**, every one so far: an institutional pattern, stated once per guide.
 - **MDC `CTS2314` title mismatch** (state record *Network Penetration Testing and Forensics* vs syllabi *Network Defense and
   Countermeasures*) and **`CTS2314C` two subjects** (defence at EFSC/NWFSC, offensive security at FSCJ): item 174.
+
+
+## Batch 295 — scheduled request check (Linux, Network+ lab, security, forensics), 2026-12-10
+
+Five requests waiting at the start (`CTS1111`, `CTS1134C`, `CTS2106`, `CTS2314C`, `CTS2317`), none held; review_lookup matched `CTS1134C`
+and `CTS2314C` only by mentions in item 174. Five more arrived during the run (`CTS2318`, `CTS4348`, `CTS1106`, `CTS1111C`, `CET2880`;
+`CTS4348` mentioned in item 33, not held) and were taken too, inside the run's limit of ten. **All ten written, validated clean, pushed and
+confirmed live**; none declined or held. All were listed; base data was sent for all ten (stateTitle, contact hours, full public offerings;
+`CTS2314C`'s title corrected from FSCJ's minority title). 0 guide requests and 0 career-path requests waiting at the end. Scripts:
+`scratchpad/b295/` (`g_b295.py`, `g_b295b.py` write the drafts; `send_base.py [--second] [--push]`; `ss.py`/`runss.py` Simple Syllabus;
+`fetch.py`; `base.py`, `live.py`). Findings for Ron: `REVIEW_QUEUE.md` item 175.
+
+### Source register
+
+- ✅ **SCNS flat file** (`b292/rows.py`, all statuses): `CTS1111` CC 2, GCSC 3, MDC 4; `CTS1111C` BC 4, TSC 4; `CTS1134C` BC 4, EFSC 3, VC 3
+  (CBT private 2); `CTS2106` IRSC (2025-08), SCFMS, SPC (2024-04), all 3 — statewide *Introduction to UNIX*; `CTS2106C` PESC 3 (KU private);
+  `CTS2314C` EFSC 3 (*…Hardening the Infrastructure*), NWFSC 3, **FSCJ 4 *Offensive Security* (eff 2025-08-01)**, BC discontinued 2024,
+  VC 2021; `CTS2317` FSWSC, SFC, SSCF (3); discontinued MDC (CISSP, 4, 2025-08), FSCJ (CISSP, 2020), VC (2014); `CTS2317C` VC 3; `CTS2318`
+  FGC, PESC, SFC (3); `CTS4348` FIU, USF (**dt_discontinued 2027-08-01**), UWF (3); `CTS4348C` BC 3; `CTS1106` HC, NWFSC (3); `CTS1106C` NFC;
+  `CET2880` LSSC, PHSC (3); `CET2880C` SFSC 3, NWFSC 3, MDC 4, VC 3, TSC 4.
+- ✅ **Simple Syllabus** (`b295/ss.py`): `chipola` CTS 1111 (2 cr, description, prereqs CTS1650 + CTS1390), `gulfcoast` CTS 1111, `mdc`
+  CTS 1111 (4 cr, 3 + 2 hours, competencies), `valenciacollege` CTS 1134C (description, outcomes), `irsc` CTS 2106 (nine outcomes),
+  `nwfsc` CTS 2314C and CTS 1106 (*Fundamentals of Linux*), `fsw` CTS 2317 and CTS 1314, `sfcollege` CTS 2318 (description), `phsc` CET 2880.
+  ⚠ `broward` CTS 1134C records carry no description. ✅ **`easternflorida` and `scf` ARE Simple Syllabus sites** but held no CTS 1134C,
+  2314C or 2106 syllabi (EFSC's library shows mostly its bachelor's courses). ❌ Not sites: `seminolestate`, `efsc`, `fscj`. ❌ `sfcollege`
+  has no CTS 2317 syllabus.
+- ✅ **Broward** `catalog.broward.edu/course-descriptions/cts/`: CTS1111C 4 cr, 64 h (32 + 32), $38 fee; CTS1134C 4 cr, 64 h, $57 fee.
+- ✅ **Valencia** `catalog.valenciacollege.edu/coursedescriptions/coursesoffered/cts/`: CTS 1134C 3/2/1, $66 fee; CTS 2317C description
+  (network defence, SCNP mapping, prereq CIS 1354 or CTS 1120C).
+- ✅ **Gulf Coast** CTS list: CTS 1111 3 cr, 3 lecture, fall and spring; CTS 2370 requires CTS1111 and CTS1390.
+- ✅ **SPC** `courses.spcollege.edu/description/CTS-2106/expopup` (LPI Linux Essentials; prereqs). ✅ **IRSC** smartcatalogiq current
+  `…/cts-computer-science/2000/cts-2106` ($20 lab fee). ✅ **Pensacola** smartcatalogiq 2025-26 `cts-2106c` (Linux+) and `cts-2318` (CISM,
+  prereq CTS 2120C, SP/SU, AS only). ✅ **Seminole State** `seminolestate.edu/catalog/courses/cts2317` (description, prereq CTS 1120, spring,
+  CEH v13 textbook on the Spring 2027 section). ✅ **PHSC** smartcatalogiq 2026-27 `…/cet-computer-engineering-technology/2000/cet-2880`.
+- ✅ **FSCJ Coursedog cache**: CTS2314C description, prereqs, outcomes and topic hours (7 phases, 60 h; 1 lecture + 3 lab). ✅ **FIU cache**:
+  CTS4348 description, prereq CGS3767. ✅ **UWF** `catalog.uwf.edu/courseinformation/courses/cts/` (CTS 4348). ✅ **Hillsborough** 2026-27
+  catalogue PDF (`b272/hc_2026_27.pdf`, p. 236): CTS 1106 description, pre/coreq CGS 1000. ✅ **Florida Gateway** 2026-27 catalogue PDF
+  (saved in batch 292): CTS 2318 description, prereq CTS 1170.
+- ✅ **CampusAnswers mirror** (read, named not linked): `lssc/courses/cet2880` (3 cr, 3 h, description), `fgc/courses/cts2318`. ❌ 404 for
+  `santafe/courses/cts2317`, `scf/courses/cts2106`.
+- ❌ **Not found**: EFSC descriptions for CTS1134C and CTS2314C, SCF for CTS2106, Santa Fe for CTS2317, USF for CTS4348, TSC for CTS1111C.
+  The FIU CTS_4348 syllabus PDF fetched but did not extract.
+- ✅ **Outside links read**: comptia.org Linux+ (**V8, XK0-006, launched 2025-07-15, retirement estimated 2028**); lpi.org Linux Essentials
+  (**2.0, exam 010-200; 010-160 available until April 2027**); linuxcommand.org TLCL; csrc.nist.gov SP 800-86 and SP 800-30 r1;
+  isaca.org CISM; O*NET 15-1299.06 Digital Forensics Analysts. Reused: Network+, Professor Messer, NIST CSF, SP 800-61 r3, SP 800-115,
+  MITRE ATT&CK, kali.org/docs, NICE Framework, O*NET 15-1244/1231/1212/1299.04. ❌ Not used: pentest-standard.org (connection timed out),
+  eccouncil.org CEH (Cloudflare 403).
+
+### Findings
+
+- **`CTS2314C` two subjects** (split candidate), **`CTS2317` three subjects**, **`CTS1111` three credit values**, **`CTS2318` one description
+  under three titles**, USF `CTS4348` end date, Broward `CTS4348C`: item 175.
+- **"Introduction to UNIX" is now taught as Linux everywhere** (`CTS1106`, `CTS2106`); both guides say the skills carry over.

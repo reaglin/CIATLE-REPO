@@ -27,9 +27,9 @@ continues around every one of them.
 | | Count |
 |---|---|
 | ⏳ **Awaiting a decision from Ron** | **93** |
-| Informational — recorded, no decision needed | 50 |
+| Informational — recorded, no decision needed | 51 |
 | ✅ Resolved | 31 |
-| **Total items** | **174** |
+| **Total items** | **175** |
 
 ---
 
@@ -131,7 +131,7 @@ continues around every one of them.
 | **133** | ℹ️ Power electronics under four numbers; UF prints a prerequisite that does not exist; UWF dropped `EEL4610` (batch 248) |
 | **143** | `STA3024` — one number, two subjects: Statistics II vs SAS programming (found 2026-11-23, batch 254) — **split candidate** |
 
-### Informational — no decision needed (50)
+### Informational — no decision needed (51)
 
 | # | Item |
 |---|---|
@@ -185,6 +185,7 @@ continues around every one of them.
 | 172 | ℹ️ Batch 292 findings (informational, found 2026-12-10) |
 | 173 | ℹ️ Batch 293 findings (informational, found 2026-12-10) |
 | 174 | ℹ️ Batch 294 findings (informational, found 2026-12-10) |
+| 175 | ℹ️ Batch 295 findings (informational, found 2026-12-10) |
 
 ### ✅ Resolved (31)
 
@@ -4545,6 +4546,24 @@ None blocks anything; points for Ron when convenient.
   tells students to ask.
 - **Miami Dade runs its networking courses at 4 credits** (`CTS1134`, `CTS1650`, `CTS2314`, and `CTS1120` in batch 293), each with a
   weekly 2-hour lab, against 3 elsewhere: an institutional pattern, named in each guide.
+
+## 175. ℹ️ Batch 295 findings (informational, found 2026-12-10)
+
+None blocks anything; points for Ron when convenient.
+
+- **`CTS2314C` is now a clear `-SCNS` / `-FSCJ` split candidate.** Eastern Florida and Northwest Florida State teach the statewide
+  subject (network defence, 3 cr); FSCJ's *Offensive Security (Advanced Penetration Testing)* (4 cr, 60 h, effective 2025-08) is an
+  attack-side course whose outline follows the penetration-test phases. Both halves are sourced, so the three-page split could be done; this
+  run published one guide covering both, labelled, as for `CTS2126C` (item 173). **Fixed while passing:** the site's course title was FSCJ's
+  minority title; it now reads *Network Defense and Countermeasures* (base data sent).
+- **`CTS2317` carries three subjects**: cloud and network defence at Florida Southwestern (*Network Defense and Countermeasures II*),
+  cryptography and CEH ethical hacking at Seminole State, and Santa Fe's *Advanced Information Security* (description not found). Earlier
+  carriers used it for CISSP courses (MDC 4 cr until 2025-08, FSCJ until 2020). The guide covers each, labelled.
+- **`CTS1111` has three carriers at three credit values** (Chipola 2, Gulf Coast 3, Miami Dade 4). The builder's modal-credit rule would have
+  set the course to 2; it was kept at 3.
+- **USF `CTS4348`** has a future end date (2027-08-01) in the state file; the guide tells students to ask.
+- **Broward carries `CTS4348C`** (*Linux System Administrator*, 3 cr) — a member of item 33's "C nobody carries" class now has a carrier.
+- **`CTS2318`** is one description under three titles (Risk Management, Information Security Management, Information Security Risk Management).
 
 ## Resolved
 
