@@ -27113,3 +27113,42 @@ Findings for Ron: `REVIEW_QUEUE.md` item 176.
   course**; **DSC `CTS2311` stale**; **FSCJ inactive `CTS2371`/`CTS2664`**: item 176.
 - **`CTS2940` is two kinds of course** (capstone project at Gulf Coast, internship at SPC): written as an experiential guide.
 - **`CTS2664`** written as a limited-information guide (no carrier description).
+
+## Batch 297 — scheduled request check (Applied Cybersecurity OCP B, operating systems, Linux, network security, cryptography), 2026-12-10
+
+Fifteen requests waiting at the start, none held; review_lookup flagged `CTS0089` (a mention in item 176) and `CET2614C`/`CET2661C` (no
+item text), none held. The first ten in rank order (`CTS0060`, `CTS0085`, `CTS0089`, `CET4505`, `CTS1102`, `CET1526C`, `CET2614C`,
+`CET2661C`, `CET2662`, `CET2664`) were **all written, validated clean, pushed and confirmed live**; none declined or held. Base data sent for
+all ten (stateTitle, contact hours; `CET1526C` title fixed to Seminole's *Introduction to UNIX (Linux+)*). Five guide requests (`CET2685` …
+`CET2894`) and 0 career-path requests waiting at the end. Scripts: `scratchpad/b297/` (`g_a.py` PSAV three, `g_b.py` seven credit courses,
+both importing `b296/common.py`; `send_base.py [--push]`; `cpinfo.py` CPALMS programme info; `ssall.py` fetch every Simple Syllabus doc for
+a course; `ssdump.py` dump a saved doc). Findings for Ron: `REVIEW_QUEUE.md` items 177 and 178.
+
+### Source register
+
+- ✅ **SCNS flat file** (`b296/rows.py`): every credit course has **one** public carrier — `CET4505` FSWSC 3 (eff 2026-08-01, statewide
+  *Microcomputer Systems in Real Time*), `CTS1102` PSC 3, `CET1526C` SSCF 3 (statewide *UNIX Shell Programming*), `CET2614C` PESC 3
+  (statewide *Routers &amp; Network Security*), `CET2661C` SFC 3 (eff 2026-07-22, statewide *Secure Virtual Private Networks*), `CET2662`
+  SSCF 3 (eff 2026-01-01, statewide *Security Testing and Auditing*), `CET2664` LSSC 3 (eff 2025-08-01). `CTS0060`/`0085`/`0089`: the same
+  13 technical colleges as `CTS0021`, 150 h each.
+- ✅ **CPALMS** (`b292/cpstd.py 0511100302 <id>`): six standards each for `CTS0060` and `CTS0085`, thirteen (project-type) for `CTS0089`;
+  no benchmarks under them; career code 15-1231 on all three.
+- ✅ **Seminole State** `seminolestate.edu/catalog/courses/cet1526c` (description, prereq CET 1179, lab fee, fall) and `.../cet2662`
+  (description, prereq CET 1179, F/S/Su, online).
+- ✅ **Pensacola smartcatalogiq** 2025-26 `.../cet-computer-engineering-technology/2000/cet-2614c` (two sentences, prereqs CNT 2210C + CTS
+  2120C, FA/SP, AS only, lab fee).
+- ✅ **Simple Syllabus**: `sfcollege` CET 2661C (description, prereqs CTS1120 C + CTS1134 C); `fsw` CET 4505 (unit list and objectives, no
+  description). ❌ `polk` CTS 1102: five docs, all empty shells. ❌ `pensacolastate`, `seminolestate`, `lssc`: no tenant (non-JSON reply).
+- ✅ **CampusAnswers mirror** (read, named not linked): `campusanswers.pages.dev/polk/courses/cts1102`, `/lssc/courses/cet-2664`,
+  `/fsw/courses/cet4505`, `/pensacola/courses/cet2614c` (prereq CTS2120C only). Found by web search; ❌ `catalog.fsw.edu` and
+  `catalog.polk.edu` search pages return empty 202; LSSC site search has no course pages.
+- ✅ **Outside links read**: OSTEP (`pages.cs.wisc.edu/~remzi/OSTEP/`), CWE Top 25 (2025 list), RFC 8446, RFC 7568 (June 2015), RFC 4301,
+  RFC 4120, RFC 8551, NIST SP 800-115 (Sept 2008), FIPS 197 (2001, updated 2023-05-09), FIPS 203 (2024-08-13, ML-KEM), OWASP Top 10, O*NET
+  15-1252.00, 15-1254.00, 15-1299.04. ❌ cisco.com retired-exams and CyberOps pages 403; infosecinstitute 403; cbtnuggets article 410 —
+  the CCNA Security retirement (210-260 → 200-301, February 2020) is stated without a link.
+
+### Findings
+
+- **Three statewide titles name a different or narrower subject** (`CET4505`, `CET2661C`, `CET2662`) and **`CET2614C` points at a retired
+  Cisco exam**: item 177.
+- **18 live CET/EET guides contain raw `(cite index=…)</cite>` markup**: item 178 (a decision; not touched in this run).

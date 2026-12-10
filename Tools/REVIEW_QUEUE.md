@@ -26,14 +26,14 @@ continues around every one of them.
 
 | | Count |
 |---|---|
-| ⏳ **Awaiting a decision from Ron** | **93** |
-| Informational — recorded, no decision needed | 52 |
+| ⏳ **Awaiting a decision from Ron** | **94** |
+| Informational — recorded, no decision needed | 53 |
 | ✅ Resolved | 31 |
-| **Total items** | **176** |
+| **Total items** | **178** |
 
 ---
 
-### ⏳ Awaiting a decision (93)
+### ⏳ Awaiting a decision (94)
 
 | # | Item |
 |---|---|
@@ -130,8 +130,9 @@ continues around every one of them.
 | **123** | ℹ️ `EML x234` carries general materials science AND failure analysis (found 2026-11-02, batch 244) |
 | **133** | ℹ️ Power electronics under four numbers; UF prints a prerequisite that does not exist; UWF dropped `EEL4610` (batch 248) |
 | **143** | `STA3024` — one number, two subjects: Statistics II vs SAS programming (found 2026-11-23, batch 254) — **split candidate** |
+| **178** | 18 live CET/EET guides show raw `(cite index="…">…</cite>` markup (found 2026-12-10, batch 297) |
 
-### Informational — no decision needed (52)
+### Informational — no decision needed (53)
 
 | # | Item |
 |---|---|
@@ -187,6 +188,7 @@ continues around every one of them.
 | 174 | ℹ️ Batch 294 findings (informational, found 2026-12-10) |
 | 175 | ℹ️ Batch 295 findings (informational, found 2026-12-10) |
 | 176 | ℹ️ Batch 296 findings (informational, found 2026-12-10) |
+| 177 | ℹ️ Batch 297 findings (informational, found 2026-12-10) |
 
 ### ✅ Resolved (31)
 
@@ -4586,6 +4588,36 @@ None blocks anything; points for Ron when convenient.
   says incident handling is one part of the course.
 - **`CTS2940`** is two kinds of course on one internship number: a capstone project at Gulf Coast, a 180-hour internship at St. Petersburg.
 - **`CTS2127`**: Chipola's description still speaks of "ten network security domains" (the current CISSP outline has eight).
+
+## 177. ℹ️ Batch 297 findings (informational, found 2026-12-10)
+
+None blocks anything; points for Ron when convenient.
+
+- **`CET4505`'s statewide title names a different subject.** SCNS: *Microcomputer Systems in Real Time*; Florida SouthWestern (the only
+  carrier, record from 2026-08-01) teaches general operating systems in its Information Systems Technology B.A.S. The guide says so.
+- **`CET2661C`'s statewide title is *Secure Virtual Private Networks (VPNs)***; Santa Fe (the only carrier, record from 2026-07-22) teaches
+  a broader Security+ network-security course in which VPNs are one topic.
+- **`CET2662`'s statewide title is *Security Testing and Auditing*** (the `CET2662C` subject); Seminole State titles it *Advances in
+  Cybersecurity* with a broader description. Both guides cross-link.
+- **`CET2614C` (Pensacola) still says it "maps to the Cisco CCNA Security exam"**, which Cisco retired in February 2020 (210-260 IINS →
+  200-301 CCNA). Written as a limited-information guide that says so; Pensacola's 2025-26 catalogue lists prerequisites CNT 2210C and CTS
+  2120C, the public mirror only CTS 2120C.
+- **`CTS0085` *Web Security Specialist*** is a secure-protocols course (SSL/TLS, IPsec, S/MIME, Kerberos, identity), not web-application
+  security, and the framework still says SSL (deprecated by RFC 7568, 2015). The guide says both.
+- **Three descriptions came from the CampusAnswers mirror** (`campusanswers.pages.dev/<school>/courses/<id>`): Polk `CTS1102`, Lake-Sumter
+  `CET2664`, Florida SouthWestern `CET4505` (FSW's own Simple Syllabus confirms the topics). Each guide carries a box saying the text is from
+  a copy of the catalogue; the mirror is named in `SOURCES.md`, not linked.
+
+## 178. ⚠ 18 live CET/EET guides show raw `(cite index="…">…</cite>` markup (found 2026-12-10, batch 297)
+
+Found while linking `CET2662C`: its live guide (v1.0) contains 18 copies of a web-search citation wrapper, e.g. *"(cite index="21-3,21-4">The
+course provides…</cite>"*, which renders as visible junk text. The same artefact is in 18 drafts, all apparently live: `CET1114C`,
+`CET1123C`, `CET1171C`, `CET1172C`, `CET1178C`, `CET1179C`, `CET1588`, `CET1600C`, `CET1610C`, `CET2113C`, `CET2123C`, `CET2179C`,
+`CET2544`, `CET2660C`, `CET2662C`, `CET2688C`, `CET2691`, `EET1011C`.
+
+**Decision:** strip the wrapper (keep the quoted text, attribute it to its institution) and republish the 18 as v1.1? Not done in this
+unattended request run because it rewrites 18 pages nobody requested. A one-off script plus `validate_drafts.py` and `--push-draft` covers
+it; `validate_drafts.py` could also learn to FAIL on `cite index`.
 
 ## Resolved
 
