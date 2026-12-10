@@ -27,9 +27,9 @@ continues around every one of them.
 | | Count |
 |---|---|
 | ⏳ **Awaiting a decision from Ron** | **93** |
-| Informational — recorded, no decision needed | 51 |
+| Informational — recorded, no decision needed | 52 |
 | ✅ Resolved | 31 |
-| **Total items** | **175** |
+| **Total items** | **176** |
 
 ---
 
@@ -131,7 +131,7 @@ continues around every one of them.
 | **133** | ℹ️ Power electronics under four numbers; UF prints a prerequisite that does not exist; UWF dropped `EEL4610` (batch 248) |
 | **143** | `STA3024` — one number, two subjects: Statistics II vs SAS programming (found 2026-11-23, batch 254) — **split candidate** |
 
-### Informational — no decision needed (51)
+### Informational — no decision needed (52)
 
 | # | Item |
 |---|---|
@@ -186,6 +186,7 @@ continues around every one of them.
 | 173 | ℹ️ Batch 293 findings (informational, found 2026-12-10) |
 | 174 | ℹ️ Batch 294 findings (informational, found 2026-12-10) |
 | 175 | ℹ️ Batch 295 findings (informational, found 2026-12-10) |
+| 176 | ℹ️ Batch 296 findings (informational, found 2026-12-10) |
 
 ### ✅ Resolved (31)
 
@@ -4564,6 +4565,27 @@ None blocks anything; points for Ron when convenient.
 - **USF `CTS4348`** has a future end date (2027-08-01) in the state file; the guide tells students to ask.
 - **Broward carries `CTS4348C`** (*Linux System Administrator*, 3 cr) — a member of item 33's "C nobody carries" class now has a carrier.
 - **`CTS2318`** is one description under three titles (Risk Management, Information Security Management, Information Security Risk Management).
+
+## 176. ℹ️ Batch 296 findings (informational, found 2026-12-10)
+
+None blocks anything; points for Ron when convenient.
+
+- **`CTS2301`'s statewide title is wrong for both carriers.** SCNS says *Linux Network File System and Automounter*; Palm Beach State
+  (*Linux Fundamentals*) and Tallahassee State (*Linux Administration*) both teach general Linux administration. The guide says so.
+- **`CTS0021`'s SCNS statewide title is stale**: *Information Security Administrator I (150 Hours)*, while the framework and all 13 colleges
+  call it *Data Security Specialist*, and *Information Security Administrator* is now `CTS0089`. The guide warns about the mix-up.
+- **Daytona State `CTS2311`** (4 cr, on the state record since 2003) is not in Daytona State's 2026-27 catalogue (the 2000-level CTS list
+  has only CTS2214, 2321, 2353, 2358, 2375, 2450). Possibly a stale state record, like its `CTS2321` credit mismatch (item 173). The guide
+  and base data use Hillsborough's 3 credits.
+- **`CTS2311`'s queue row was `skipped` on 2026-09-03** ("no Daytona State catalog coverage"). It was requested, Hillsborough's 2026-27
+  catalogue supplied the description, so the row was set to drafted and the guide published.
+- **FSCJ marks `CTS2371` and `CTS2664` inactive** in its catalogue system while SCNS still shows `CTS2371` active there. The `CTS2371` guide
+  tells students to ask; `CTS2664`'s quotes FSCJ's description as the only one published.
+- **`CTS2664` (CCNA Security)**: no description found for Miami Dade or Palm Beach State; written as a limited-information guide.
+- **`CTS4124`**: statewide *Incident Response*, but both carriers' descriptions read as network threat detection and cryptography; the guide
+  says incident handling is one part of the course.
+- **`CTS2940`** is two kinds of course on one internship number: a capstone project at Gulf Coast, a 180-hour internship at St. Petersburg.
+- **`CTS2127`**: Chipola's description still speaks of "ten network security domains" (the current CISSP outline has eight).
 
 ## Resolved
 

@@ -27063,3 +27063,53 @@ confirmed live**; none declined or held. All were listed; base data was sent for
 - **`CTS2314C` two subjects** (split candidate), **`CTS2317` three subjects**, **`CTS1111` three credit values**, **`CTS2318` one description
   under three titles**, USF `CTS4348` end date, Broward `CTS4348C`: item 175.
 - **"Introduction to UNIX" is now taught as Linux everywhere** (`CTS1106`, `CTS2106`); both guides say the skills carry over.
+
+
+## Batch 296 — scheduled request check (network defence, CISSP, Linux, virtualisation, capstone, clock-hour security), 2026-12-10
+
+Twenty-five requests waiting at the start, none held; review_lookup flagged `CTS2127`, `CTS2301`, `CTS0019` (and `CET2614C`, `CET2661C`)
+as carrying a note, but none is held (the only text found is mentions in item 173 and SOURCES). The first ten in rank order (`CTS1314`,
+`CTS2127`, `CTS2301`, `CTS2311`, `CTS2371`, `CTS2664`, `CTS2940`, `CTS4124`, `CTS0019`, `CTS0021`) were **all written, validated clean,
+pushed and confirmed live**; none declined or held. Base data sent for all ten (stateTitle, contact hours; titles fixed for `CTS2127`
+"(CISSP)", `CTS2371` "(Cloud)", and `CTS2311` set to Hillsborough's *Linux Security* at 3 cr). `CTS2311`'s old `skipped` queue row
+(2026-09-03, "no Daytona State catalog coverage") was set to drafted. 15 guide requests (`CTS0060` … `CET2894`) and 0 career-path requests
+waiting at the end. Scripts: `scratchpad/b296/` (`g_a.py`, `g_b.py`, `common.py` write the drafts; `send_base.py [--push]`; `rows.py`
+compact active SCNS rows with the cached institution map; `cache.py` and `fscj_out.py` Coursedog caches; `hcpdf.py` Hillsborough PDF grep;
+`ss.py`/`runss.py`/`urls2.py` Simple Syllabus; `fetch.py`, `urls3.py`, `grepages.py`; `site.py`, `exists.py`, `waiting.py`, `live.py`).
+Findings for Ron: `REVIEW_QUEUE.md` item 176.
+
+### Source register
+
+- ✅ **SCNS flat file** (`b296/rows.py`; ⚠ `b292/rows.py` now 403s on the live institution lookup — run it as
+  `python scratchpad/cached_run.py b292/rows.py …`): `CTS1314` FSWSC (eff 2026-08-01, *…I*), SPC, 3 cr; `CTS2127` CC (*Advanced Network
+  Security*), NWFSC, 3; `CTS2301` PBSC, TSC, 3 (statewide *Linux Network File System and Automounter*); `CTS2311` DSC 4 (2003), HC 3;
+  `CTS2371` EFSC 3 (*…(VMware)*), FSCJ 4; `CTS2664` MDC 4, PBSC 3 (statewide *CCNA Security*); `CTS2940` GCSC, SPC 3 (statewide
+  *Internships/Practicums/Clinical Practice*); `CTS4124` SFC (eff 2026-07-22, *Incident Response*), SPC, 3; `CTS0019` 13 technical colleges +
+  TSC, `CTS0021` 13 technical colleges, 150 h (statewide title of `CTS0021` is still *Information Security Administrator I*).
+- ✅ **Simple Syllabus**: `fsw` CTS 1314 (description, objectives, prereq CTS 2120 C), `chipola` CTS 2127 (description, 3 cr), `pbsc` CTS 2301
+  (⚠ needs a 200 s timeout; description, objectives, coreq CGS1100), `gulfcoast` CTS 2940 (capstone, prereqs, Independent Study). ❌ No hits:
+  `nwfsc` CTS 2127, `daytonastate` CTS 2311, `easternflorida` CTS 2371, `mdc` and `pbsc` CTS 2664, `sfcollege` CTS 4124, `tsc` CTS 2301.
+- ✅ **SPC** `courses.spcollege.edu/description/CTS-1314/expopup`, `…/CTS-2940/…` (180 on-the-job hours), `…/CTS-4124/…` (CySA+
+  foundational; BAS admission).
+- ✅ **Coursedog caches**: NWFSC `CTS2127` (eight CISSP domains, prereq CET 2660, spring, 3 lecture); FSCJ `CTS2371` (4 cr, 60 h, prereq
+  CTS 2370C, outcomes and topic hours, ⚠ status **Inactive**), FSCJ `CTS2664` (description, 4 cr, 60 h, **Inactive**; not on SCNS for FSCJ).
+- ✅ **Hillsborough 2026-27 catalogue PDF** (`b272/hc_2026_27.pdf`, p. 236): `CTS 2311` *Linux Security* description; `CTS 2301C` p. 236.
+- ✅ **CampusAnswers mirror** (read, named not linked): `tsc/courses/cts2301` (description = HC CTS 2301C's, 3 contact hours, prereq CTS2321),
+  `santafe/courses/cts4124` (prereqs CET2661C, CET2883C, CIS2352; one of two CySA+ courses). ❌ 404: `pbsc` cts2301/cts2664, `efsc` cts2371,
+  `dsc` cts2311.
+- ❌ **Daytona State** smartcatalog 2025-26 and 2026-27 `…/cts-computer-science/2000/cts2311` 404; the 2026-27 index lists no CTS2311.
+- ✅ **CPALMS** (`b292/cpstd.py 0511100302`): CTS0019 nine standards, CTS0021 six standards (both updated for 2026-27; career code 15-1231 on
+  CTS0019).
+- ✅ **Outside links read**: isc2.org CISSP and **CISSP experience requirements** (five years in two of eight domains; a degree or one listed
+  credential — Security+, CySA+, CCNA among them — counts for one year; Associate of ISC2 has six years); comptia.org Cloud+ (**V4, CV0-004,
+  launched 2024-09-24**); CySA+ (V4 new, English V3 retires 2026-12-22); csrc SP 800-125 (Jan 2011); cisecurity.org CIS Benchmarks;
+  lockheedmartin.com Cyber Kill Chain; owasp.org Top 10 (2025 current); O*NET 11-3021.00 and 15-1242.00. Reused: Security+, Linux+, TLCL,
+  NIST CSF, SP 800-61 r3, MITRE ATT&CK, NICE, O*NET 15-1212/1244/1231. ❌ Not used: cisco.com CCNA page (403), csrc SP 800-34 (503),
+  en.wikipedia.org (429), netacad.com (client-rendered).
+
+### Findings
+
+- **`CTS2301`'s statewide title names a subject neither carrier teaches**; **`CTS0021`'s statewide title is the old name of another OCP B
+  course**; **DSC `CTS2311` stale**; **FSCJ inactive `CTS2371`/`CTS2664`**: item 176.
+- **`CTS2940` is two kinds of course** (capstone project at Gulf Coast, internship at SPC): written as an experiential guide.
+- **`CTS2664`** written as a limited-information guide (no carrier description).
