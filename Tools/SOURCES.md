@@ -27152,3 +27152,37 @@ a course; `ssdump.py` dump a saved doc). Findings for Ron: `REVIEW_QUEUE.md` ite
 - **Three statewide titles name a different or narrower subject** (`CET4505`, `CET2661C`, `CET2662`) and **`CET2614C` points at a retired
   Cisco exam**: item 177.
 - **18 live CET/EET guides contain raw `(cite index=…)</cite>` markup**: item 178 (a decision; not touched in this run).
+
+## Batch 298 — scheduled request check (Cisco network security, information security, infrastructure security, capstone), 2026-12-10
+
+Five requests waiting at the start (`CET2685`, `CET2685C`, `CET2830C`, `CET2890`, `CET2894`), none held, none with a REVIEW_QUEUE note.
+**All five written, validated clean, pushed and confirmed live**; none declined or held (`CET2685C` as a limited-information guide). Base
+data sent for all five (stateTitle, contact hours; 5 updated). 0 guide requests and 0 career-path requests waiting at the end. Scripts:
+`scratchpad/b298/` (`g.py` writes the drafts, importing `b296/common.py`; `send_base.py [--push]`; `ssall.py`/`ssfield.py` Simple Syllabus;
+`fetch.py`, `txt.py`, `exists.py`). Findings for Ron: `REVIEW_QUEUE.md` item 179.
+
+### Source register
+
+- ✅ **SCNS flat file** (`b296/rows.py`): one public carrier each — `CET2685` SPC 3 (eff 2020-09), `CET2685C` NWFSC 3 (eff 2011-08), both
+  statewide *Managing Cisco Network Security (L)*; `CET2830C` VC 3 (statewide *Information Assurance (L)*); `CET2890` SCFMS 3 (statewide
+  *Network Security*); `CET2894` EFSC 3 (statewide *Projects in Cyber Security Capstone Course (L)*). Twins: `CET2890C` VC, EFSC, PESC;
+  `CET2894C` VC.
+- ✅ **SPC** `courses.spcollege.edu/description/CET-2685/expopup` (description, prereq CET 2615); **Simple Syllabus `spcollege`** CET 2685
+  (prereq CET 2615 grade C *or CCNA certification*, outcomes, Fall 2026 online 8 weeks).
+- ✅ **Valencia** `catalog.valenciacollege.edu/coursedescriptions/coursesoffered/cet/` (CET 2830C 3/2/2; CET 2892C and CET 2942 require it);
+  **Simple Syllabus `valenciacollege`** CET 2830C (description, prereqs CET 2660C + CET 2792C, $53 fee, outcomes).
+- ✅ **SCF** Modern Campus catalogue 2026-27 `catalog.scf.edu/preview_course_nopop.php?catoid=20&coid=32189` (CET 2890; found via the
+  CampusAnswers mirror's source link; the mirror's "3 hours" was not used as published).
+- ✅ **EFSC CourseLeaf** `catalog.easternflorida.edu/course-descriptions-information/cet/` (CET 2894) and `.../cetc/` (⚠ EFSC files C-suffix
+  courses under a separate **`cetc`** page and writes them "CETC 2890"; CETC 2890 *Cybersecurity* prereqs CTS 1321, CTS 1383, CTSC 2120).
+- ❌ **NWFSC** `catalog.nwfsc.edu/courses/CET2685C` 404 "Course not found"; not in the Coursedog cache; no Simple Syllabus hits.
+  ✅ `catalog.nwfsc.edu/courses/CET2660` (*Network Security*, prereqs CTS 1134 + CET 2179C, Security+ prep, fall).
+- ❌ Simple Syllabus `nwfsc`, `scf`, `easternflorida`: no hits for these numbers.
+- ✅ **Outside links read**: csrc SP 800-41 Rev. 1 (September 2009); SP 800-94 (February 2007; NIST notes the 2012 Rev. 1 draft was
+  retired, no replacement); `nationalccdc.org` now redirects to **`ccdc.io`** (NCCDC). Reused: Security+, NIST CSF, SP 800-61 r3, MITRE
+  ATT&CK, NICE, O*NET 15-1212/1244/1231.
+
+### Findings
+
+- **`CET2685C` absent from NWFSC's current catalogue** though SCNS still lists it; **`CET2890` vs `CET2890C` are different courses**;
+  **`CET2894`/`CET2894C` one capstone filed two ways**: item 179.

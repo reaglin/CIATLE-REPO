@@ -27,9 +27,9 @@ continues around every one of them.
 | | Count |
 |---|---|
 | ⏳ **Awaiting a decision from Ron** | **94** |
-| Informational — recorded, no decision needed | 53 |
+| Informational — recorded, no decision needed | 54 |
 | ✅ Resolved | 31 |
-| **Total items** | **178** |
+| **Total items** | **179** |
 
 ---
 
@@ -132,7 +132,7 @@ continues around every one of them.
 | **143** | `STA3024` — one number, two subjects: Statistics II vs SAS programming (found 2026-11-23, batch 254) — **split candidate** |
 | **178** | 18 live CET/EET guides show raw `(cite index="…">…</cite>` markup (found 2026-12-10, batch 297) |
 
-### Informational — no decision needed (53)
+### Informational — no decision needed (54)
 
 | # | Item |
 |---|---|
@@ -189,6 +189,7 @@ continues around every one of them.
 | 175 | ℹ️ Batch 295 findings (informational, found 2026-12-10) |
 | 176 | ℹ️ Batch 296 findings (informational, found 2026-12-10) |
 | 177 | ℹ️ Batch 297 findings (informational, found 2026-12-10) |
+| 179 | ℹ️ Batch 298 findings (informational, found 2026-12-10) |
 
 ### ✅ Resolved (31)
 
@@ -4618,6 +4619,23 @@ course provides…</cite>"*, which renders as visible junk text. The same artefa
 **Decision:** strip the wrapper (keep the quoted text, attribute it to its institution) and republish the 18 as v1.1? Not done in this
 unattended request run because it rewrites 18 pages nobody requested. A one-off script plus `validate_drafts.py` and `--push-draft` covers
 it; `validate_drafts.py` could also learn to FAIL on `cite index`.
+
+## 179. ℹ️ Batch 298 findings (informational, found 2026-12-10)
+
+None blocks anything; points for Ron when convenient.
+
+- **`CET2685C` looks stale at Northwest Florida State.** SCNS still lists it (*Fundamentals of Network Security*, 3 cr, from 2011-08, no
+  end date), but `catalog.nwfsc.edu/courses/CET2685C` returns "Course not found" and the Coursedog cache has no row. NWFSC teaches network
+  security as `CET2660` *Network Security* (Security+ prep), then `CET2892C`. Written as a limited-information guide that says so and points
+  to `CET2660`; if NWFSC confirms it is retired, set the course `isActive: false` and turn the guide into a retired-kind guide.
+- **`CET2890` (State College of Florida) and `CET2890C` are different courses on one statewide number** (*Network Security*): SCF's
+  network-infrastructure hardening course vs Valencia *Advanced Cybersecurity Operations*, Eastern Florida *Cybersecurity* (intrusion
+  detection and hacking basics) and Pensacola *Network Defense and Countermeasures*. Both guides warn.
+- **`CET2894` (Eastern Florida) and `CET2894C` (Valencia) are one capstone filed two ways.** `CET2894C` is listed with no guide; nobody has
+  requested it.
+- **`CET2685` (St. Petersburg) targets "Cisco Certified Specialist"**, and its description dates from the CCNA Security era; the guide asks
+  the reader to confirm which Cisco exam it now prepares for. Eastern Florida's `CET2894` prerequisite is printed as "CETC 2890" (its
+  notation for `CET 2890C`).
 
 ## Resolved
 
