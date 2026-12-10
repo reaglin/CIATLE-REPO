@@ -26819,3 +26819,144 @@ CPALMS programme structure, standards and which programme holds a course; ✨ `s
 - **`CET2615C` spans Cisco curriculum generations**; the guide's required content is what they share (switching, VLANs, STP, OSPF,
   device security) and the rest is labelled by college.
 - **Private-only numbers**: three *No public carrier* guides; their `offering_notes` are omitted (public offerings only), as for `ETI1180C`.
+
+
+## Batch 293 — scheduled request check (Security+, CySA+ / PenTest+, Linux administration), 2026-12-10
+
+Eight requests waiting at the start (`CTS1120`, `CTS1120C`, `CTS1170`, `CTS2120C`, `CTS2123`, `CTS2126C`, `CTS2321`, `CTS2322`), the
+eight left after batch 292 (another run the same morning took the first ten); none held, no REVIEW_QUEUE notes. **All eight written,
+validated clean, pushed and confirmed live**; none declined or held. All were already listed with their public offerings, so no base
+data was sent. 0 guide requests and 0 career-path requests waiting at the end. Scripts: `scratchpad/b293/` (`g_sec.py`, `g_sec2.py`,
+`g_linux.py` write the drafts; `fetch.py`, `fetch_b.py`, `fetch_c.py` browser-UA fetchers saving to `pages/`; `fscjids.py`, `inst_c.py`,
+`ssprobe.py`, `tsclist.py`, `tscscan.py`) and `scratchpad/b292/linkcheck.py` (every outside link in a draft has a saved page). Findings for
+Ron: `REVIEW_QUEUE.md` item 173.
+
+### Source register
+
+#### Security+ (`CTS1120`, `CTS1120C`, `CTS2120C`)
+
+- ✅ **SCNS flat file**: `CTS1120` CC (2024-12), FIU (2017), GCSC (2017), **MDC 4 cr** (2019), SFC (2026-07-22), SPC (2016), SSCF
+  (2026-01); `CTS1120C` FSCJ (2024-08), PSC Polk (2024-08), VC (2023-09), CBT private (*Security = SYO-201*, 4 cr, 2012);
+  `CTS2120C` BC (2022-01), EFSC (2023-06, *Network Security Fundamentals*), PESC Pensacola (2026-08-11). All 3 cr except MDC.
+- ❌ **SCNS statewide report** (`scns.report_csv('CTS')`): HTTP 403 this run, so no statewide description was used.
+- ✅ **FSCJ Coursedog cache** + `catalog.fscj.edu/courses/1063611`: description (five domains), 3 cr, **4 lecture/lab hours a
+  week, 60 contact**, prereq (CTS1131C + CTS1133C) or (CGS1060C + CNT1015C + CNT2001C), grade C.
+- ✅ **FIU Coursedog cache**: `CTS1120` one-sentence general-audience description, lecture, contact hours 0. ❌ `ece.fiu.edu/resource/course-description/cts1120.pdf` serves an HTML page, not the PDF.
+- ✅ **Miami Dade competencies** `mdc.edu/asa/documents/competencies/pdf/CTS1120%20Cybersecurity%20Fundamentals.pdf` (Fall 2025):
+  4 credits, eight competencies, no prerequisite (networking recommended).
+- ✅ **Gulf Coast** `gulfcoast.edu/catalog/current/courses/cts/index.html` (3 cr, 3 lecture, prereq CTS1650 or permission, spring)
+  and the Fall 2026 syllabus `gulfcoast.edu/syllabi/202608/84918.pdf` (six-domain outcomes, Cengage MindTap). Also CTS2314, CTS2315
+  require CTS1120.
+- ✅ **Seminole State** `seminolestate.edu/catalog/courses/cts1120`: description, prereq CET 1179, lab fee, 3 cr.
+- ✅ **St. Petersburg** `courses.spcollege.edu/description/CTS-1120/expopup`: description; credit for CTS 1120 or CJE 1678; pairs
+  with CIS1358 for Security+.
+- ✅ **Chipola** `chipola.edu/archived-course-syllabi/cts1120/` (2023-24): description, prereq CTS 1110 and CTS 1131, TestOut
+  Security Pro, topic outline.
+- ✅ **Valencia** `catalog.valenciacollege.edu/coursedescriptions/coursesoffered/cts/`: CTS 1120C listed 3 / 2 / 1 (credit,
+  contact, lab), no description; CTS 2317C requires CIS 1354 or CTS 1120C. ❌ `valenciacollege.edu/academics/courses/...` 404.
+- ✅ **Broward** `catalog.broward.edu/course-descriptions/cts/` (answered 200 by script this time): CTS2120C **4.00 credits, 64
+  contact (32 + 32)**, $55 lab fee, prereq CTS1134C or CTS1661C (C); CTS2126C PenTest+ and CTS3128C CISSP require it.
+- ✅ **Pensacola State smartcatalogiq** 2025-26 `.../cts-computer-technology-and-skills/2000/cts-2120c` (slug found from the course
+  index): description, 3 cr, prereq (CIS 1350C and CET 1588) or (CIS 1350C and CNT 1700C), FA/SP/SU, AS only, lab fee.
+- ❌ **Eastern Florida** CTS course list and `search/?P=CTS%202120C`: no entry. ❌ **Polk State** acalog search empty 202; web
+  search found no `catalog.polk.edu` page for CTS 1120C. ❌ **Santa Fe** acalog search empty 202; `news.sfcollege.edu/?p=33765`
+  empty. ❌ **Palm Beach State** `palmbeachstate.edu/course-descriptions/cts/` 404; `catalog.palmbeachstate.edu` does not resolve.
+- ✅ **Outside links read**: CompTIA Security+ page (**V8 now recommended; English V7 retires 2027-06-11**), Professor Messer,
+  NIST CSF, NICE Framework (niccs.cisa.gov/tools/nice-framework), O*NET 15-1212.00 and 15-1244.00 (linked, figures not quoted).
+
+#### `CTS1170`, `CTS2123`, `CTS2126C`
+
+- ✅ **SCNS flat file** (`b290/rows.py`): `CTS1170` (statewide *Foundations of Information Security*) FGC (2023-09-27), TSC
+  *Cybersecurity Fundamentals* (2024-07-16), both 3 cr. `CTS2123` (statewide *Security+ Preparation*) PHSC *Network Security and
+  Intrusion Detection* (2023-10-30), TSC *Network Defense and Countermeasures* (2019-05-01), both 3 cr. `CTS2126C` (statewide
+  *Cybersecurity Analyst (CySA+)*) BC *PenTest+* 4 cr (2024-08-16), PSC *Cybersecurity Analyst (CySA+)* 3 cr (2024-08-05). Related by
+  title: `CIS2222C` (statewide *Penetration Testing (L)*) PESC 3, **TSC *PENTEST+* 4**; `CIS2350` DSC, FGC, MDC (MDC *Cybersecurity
+  Analysis (CySA+)* 4 cr); `CIS3122C` PESC; `CTS2314`/`CTS2314C`/`CTS1314` network defence (MDC's `CTS2314` is *Network Penetration
+  Testing and Forensics*, FSCJ's `CTS2314C` *Offensive Security*).
+- ❌ **SCNS statewide report** (`scns.report_csv('CTS')`): HTTP 403. No statewide descriptions used.
+- ❌ **Coursedog caches**: no entries for the three ids.
+- ✅ **Pasco-Hernando smartcatalogiq** `.../2026-2027/catalog-and-student-handbook/courses/cts-computer-technology-and-skills/2000/cts-2123`:
+  description (Security+ preparation), 3 cr, prerequisites CNT 1401 and CNT 1000. ✅ **Simple Syllabus `phsc`** answers (`CTS 2123`
+  syllabi 2024–2027, same description; no outcomes in the `doc` record).
+- ✅✅ **Tallahassee State** `catalog.tsc.fl.edu/preview_course_nopop.php?catoid=23&coid=<n>` answers to a browser UA (2025-26 catalogue):
+  `coid=27205` CTS1170 (description, "Contact: 3 hours"), `coid=27214` **CIS2222C PENTEST+ 4 credits, the same description word for word
+  as Broward's CTS2126C**. ❌ Listing pages (`content.php`) and programme pages (`preview_program.php`) return empty 202s; coids are not
+  ordered by number (`tscscan.py` 25985–26000 and 27200–27214), so **CTS2123's TSC page was not found** (web search found none either).
+  ❌ Simple Syllabus `tsc` answers but has no CTS syllabi.
+- ✅✅ **Florida Gateway printed catalogue PDF** `catalog.fgc.edu/mime/media/view/27/2938/2026-2027+Final+Published.pdf` (7.5 MB, text with
+  `b292/fetch.py`): CTS 1170 description, 3 cr, AATR, no prerequisite; it gates CNT 2414, CIS 2774, CTS 2318; CIS 2350 is FGC's CySA+
+  course. ✅ `fgc.edu/academics/documents/Cybersecurity%20AS%20Degree%20Path.pdf` (2024-25; CTS 1170 first semester). ❌
+  `catalog.fgc.edu` course and programme previews: empty 202.
+- ✅ **Broward** `catalog.broward.edu/course-descriptions/cts/`: CTS2126C PENTEST+ 4 cr, 64 h (32 lecture + 32 lab), $100 lab fee,
+  prereqs CTS1134C and CTS2120C (C). `.../technical-certificates/cybersecurity/` (30 credits, includes CTS2126C). ✅ Simple Syllabus
+  `broward` has CTS 2126C sections (Spring 2027 blended) but no description in the record.
+- ✅ **Polk State** (URLs from web search, then fetched): `catalog.polk.edu/preview_course_nopop.php?catoid=51&coid=82080` (Basic Course
+  Information 2024-25): 3 lecture + 1 lab, 3 cr, **prereq CTS 1120C**, AA Elective: No, description. `catoid=42&coid=66327` (2020-21) and
+  `catoid=45&coid=69600` (2021-22): prereq **CTS 2376C**. ❌ `catoid=52` and `catoid=55` with the same coid return the heading only (the
+  current catalogue's coid differs). `polk.edu/network-systems-engineering-technology/` does not name the course.
+- ✅ **Outside links read**: comptia.org CySA+ (**V4 new; English V3 retires 2026-12-22**) and PenTest+ (V3, PT0-003, launched
+  2024-12-17; 3–4 years' experience recommended); attack.mitre.org; owasp.org Top 10 (2025 current); csrc.nist.gov SP 800-12 r1 and
+  SP 800-115; snort.org; docs.securityonion.net; kali.org/docs; overthewire.org/wargames; O*NET 15-1299.04 (wages and employment are
+  *Computer Occupations, All Other*); Grayson College ITSY 2345 (`catalog.grayson.edu/2026-2027/courses/itsy/itsy-2345.php`). Reused from
+  batch 292: comptia.org Security+, professormesser.com, nist.gov/cyberframework, csrc SP 800-61 r3, niccs.cisa.gov NICE Framework,
+  O*NET 15-1212.00 and 15-1244.00. ❌ Not used: cisa.gov KEV catalogue (403); third-party mirrors `campusanswers*.pages.dev`.
+
+#### Linux (`CTS2321`, `CTS2322`)
+
+- ✅ **SCNS flat file**: `CTS2321` (statewide *Linux System Administration*) DSC **4** (eff 2003-08), FGC 3 (2026-05-02), FSWSC 3
+  *Linux Internet Servers* (2019-11), LSSC 3 (2026-08), SCFMS 3 (2021-08), SFC 3 (2026-07-22), SPC 3 (2024-04), TSC 3 *Introduction
+  to Linux* (2021-08); CBT (private) 4. `CTS2322` (statewide *Linux System Administration II*) HC 3 (2022-01), SFC 3 (2026-07-22);
+  **AU = Atlantis University, private** (*Advanced Linux*, 3). Twins: `CTS2321C` PSC (*Linux+*), VC; `CTS2322C` VC *Red Hat Enterprise
+  Linux* **2 cr**; CBT `CTS2321C`, `CTS2322C`. Title regex `LINUX` lists ~45 active Linux rows on 20 numbers (CTS1106, CTS1111/C,
+  CTS1321, CTS1387, CTS2106/C, CTS2301/C, CTS2311, CTS2333, CTS3348, CTS4348/C, CET1526C, CET2660C, COP2341C, COP3353 …).
+- ❌ **SCNS statewide report** (`scns.report_csv('CTS')`) **403** today; no statewide description used.
+- ✅ **Daytona State smartcatalog**: the CTS index is `course-descriptions/cts-computer-science` (not `-computer-technology-and-skills`),
+  course pages `…/2000/cts2321` (no hyphen). 2025-26 and 2026-27: *Linux Fundamentals*, **Credits 3** (state file says 4), Fall/Spring,
+  "previous experience with computer hardware configuration, network services and network operating systems is required". Also
+  `…/3000/cts3348` *Linux Administration*, Credits 3 (state file says 2), prereq MAC1105.
+- ✅ **SPC** `courses.spcollege.edu/description/CTS-2321/expopup`: description, **CompTIA Linux+**, prereq CTS 2106; credits blank.
+- ✅ **CampusAnswers mirror** `campusanswers.org/<college>/courses/cts2321` answered for **santafe, scf, fsw, tsc, lssc, fgc** (credits,
+  weekly hours, prerequisites, programmes); `santafe/courses/cts2322` too. ❌ `hillsborough/courses/cts2322` 404. Official links not
+  cited (not read directly); the guides name those colleges without linking.
+- ✅ **Hillsborough 2026-27 catalogue PDF** (`scratchpad/b272/hc_2026_27.pdf`; `hcfl.edu/doc/2026-2027-hc-catalog` still redirects to
+  `…/2026-07/2026-2027_HC_Catalog_508_0.pdf`, 200): pp. 236-237 CTS 2301C, CTS 2311, CTS 2322 (prereq CTS 2301C), CTS 2333 (prereqs
+  CTS 1305, CTS 2322); p.187 Network Server Administration certificate.
+- ❌ `lssc-public.courseleaf.com/course-descriptions/cts/` 404; `catalog.tsc.fl.edu` search empty 202.
+- ✅ **Outside links read**: comptia.org Linux+ (V8, XK0-006, launched 2025-07-15), lpi.org Linux Essentials overview, linuxcommand.org
+  *The Linux Command Line* (free, CC BY-NC-ND), redhat.com RHCSA, O*NET 15-1244.00 (linked, figures not quoted).
+
+### Findings
+
+- **Security+ on three statewide numbers plus three more**: `CTS1120` (lecture, 7 carriers), `CTS1120C` (lab, 3), `CTS2120C`
+  (2000-level lab, 3), and `CET1660C`, `CET1660`, `CTS0018` outside the CTS "Security+" title. `CTS2120` *Security Essentials* is
+  a fourth CTS number (CF, FSWSC, IRSC, PBSC). Vendor-driven, as `CET2620`.
+- **Credit splits**: MDC `CTS1120` at 4; **Broward `CTS2120C` at 4.00 in its catalogue but 3.0 in SCNS** (and the site). Worth a
+  REVIEW_QUEUE note: the state record may be stale (Broward's CTS1134C is also 4 on the site).
+- **Exam-version lag**: FSCJ's description names five domains and Gulf Coast's syllabus six, both earlier exam outlines; CompTIA's
+  V7 English exam retires 2027-06-11. Guides tell students to ask which version a section prepares for.
+- **FIU's `CTS1120` reads as a general-audience course**, not certification preparation; flagged in the guide.
+- **Pensacola's `CTS2120C` is in its 2025-26 catalogue** though the SCNS row is dated 2026-08-11 (re-filed or re-dated).
+- Polk State's entry for `CTS1120C` was not read; the guide says so.
+
+- **`CTS2126C` is two courses on one number (vendor divergence)**: Polk State teaches CySA+ (the statewide subject); Broward teaches
+  PenTest+, whose description is word for word Tallahassee State's `CIS2222C PENTEST+`, the statewide penetration-testing number.
+  Credits differ too (BC 4, PSC 3). The guide covers both, labelled, uses Polk's 3 cr / 60 h, and warns on transfer. **REVIEW_QUEUE
+  candidate**: Broward's PenTest+ appears to belong on `CIS2222C`; split or renumber is a question for SCNS/Broward, not for us.
+- **`CTS2123`**: statewide *Security+ Preparation*; PHSC matches it, TSC's title is the statewide title of `CTS2314`/`CTS1314`. TSC
+  description not found; the guide follows PHSC and labels the network-defence half "commonly covers".
+- **`CTS1170`**: FGC and TSC describe the same introductory subject with different emphasis; FGC's is broad (software, OS, database, web,
+  mobile, law, privacy), TSC's operational (and lists 3 contact hours).
+- **Broward credits vs SCNS**: Broward's catalogue lists `CTS2120C` SECURITY+ at **4 credits** (64 h, $55 lab fee) and `CTS1134C` at
+  4, while the SCNS flat file / site record `CTS2120C` BC at **3.0**. The `CTS2120C` guide names both; possibly a base-data
+  correction (item 173).
+- **CySA+ V3 English retires 2026-12-22** (12 days after this run): the `CTS2126C` guide points to V4.
+
+- **`CTS2321` is taught at two levels**: a new-user course at Santa Fe, Florida Gateway (both reuse the same description) and
+  Tallahassee State (*Introduction to Linux*), and a server-administration course at Daytona State, SCF, Lake-Sumter, FSW (*Linux
+  Internet Servers*, Internet services) and SPC (Linux+). The guide says so in a box.
+- **Daytona State credit mismatch**: state file 4 credits, its 2025-26 and 2026-27 catalogues 3 (and `CTS3348` 2 vs 3). Worth a
+  REVIEW_QUEUE note (informational): the site lists DSC at 4.0 for CTS2321.
+- **`CTS2322` has two routes in**: Hillsborough's first course is `CTS2301C` (statewide *Linux Network File System and Automounter*),
+  Santa Fe's is `CTS2321`. Hillsborough's 2322 is a kernel/maintenance/services course; Santa Fe's is network services and LAMP.
+- No carrier names a certification for `CTS2322`; SPC names Linux+ and FGC LPI Linux Essentials for `CTS2321`.
+- Neither draft needed base data: both courses already listed with their public offerings.

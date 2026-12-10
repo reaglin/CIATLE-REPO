@@ -1378,10 +1378,10 @@ MVW2221,SECONDARY APPLIED FLUTE,14,skipped,986,2026-08-31T00:09:01Z,,,"Daytona S
 MVW2223,SECONDARY APPLIED CLARINET,14,skipped,986,2026-08-31T00:09:01Z,,,"Daytona State College project - skipped: applied music/ensemble, individualized instruction"
 PCB4233C,IMMUNOLOGY,14,skipped,986,2026-09-04T01:12:11Z,,,"UWF publishes no C-suffix entry for this number. The UWF halves are published separately and both are live: the lecture and the L laboratory (batches 134-135). Standing split-family rule, Tools/CLAUDE.md."
 PHT2931,TRENDS IN PHYSICAL THERAPY,14,skipped,986,2026-08-31T00:09:01Z,,,Daytona State College project - skipped: shell course (internship/special topics/thesis etc.)
-CTS0018,Cybersecurity Associate,13,pushed,987,2026-12-10T13:01:19Z,2026-12-10T13:01:14Z,2026-12-10T13:01:25Z,(added by reconcile from orphan draft)
 BCN2405C,CONSTRUCTION MECHANICS,13,pushed,987,2026-09-04T01:12:11Z,2026-09-05T00:05:05Z,2026-09-05T00:05:18Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 BSC4434C,INTRODUCTION TO BIOINFORMATICS,13,pushed,987,2026-09-04T01:12:11Z,2026-09-04T23:47:39Z,2026-09-04T23:48:50Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 CET1600C,NETWORK FUNDAMENTALS,13,pushed,987,2026-05-04T00:32:59Z,2026-05-02T02:55:07Z,2026-05-04T00:33:32Z,(added by reconcile from orphan draft)
+CTS0018,Cybersecurity Associate,13,pushed,987,2026-12-10T13:01:19Z,2026-12-10T13:01:14Z,2026-12-10T13:01:25Z,(added by reconcile from orphan draft)
 GEA2000,WORLD REGIONAL GEOGRAPHY,13,pushed,987,2026-09-04T01:12:11Z,2026-09-05T00:05:05Z,2026-09-05T00:05:18Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 HSA3111,US HEALTH CARE SYSTEMS,13,pushed,987,2026-09-04T01:12:11Z,2026-09-05T00:05:05Z,2026-09-05T00:05:18Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 MAN4350,TRAINING AND DEVELOPMENT,13,pushed,987,2026-09-04T01:12:11Z,2026-09-04T17:25:04Z,2026-09-04T17:29:38Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -1695,7 +1695,6 @@ MVW4345,PRINCIPAL APPLIED SAXOPHONE,7,skipped,993,2026-09-04T01:12:11Z,,,Applied
 PCB4723C,ANIMAL PHYSIOLOGY,7,skipped,993,2026-09-04T01:12:11Z,,,"UWF publishes no C-suffix entry for this number. The UWF halves are published separately and both are live: the lecture and the L laboratory (batches 134-135). Standing split-family rule, Tools/CLAUDE.md."
 SLS2940,SERVICE LEARNING,7,skipped,993,2026-08-31T00:09:01Z,,,Daytona State College project - skipped: shell course (internship/special topics/thesis etc.)
 TPP3251C,ACTING THE SONG,7,skipped,993,2026-09-04T01:12:11Z,,,"No UWF equivalent at any suffix. UWF's musical theatre line runs TPP2167C, TPP2715L, TPP3252C, TPP3257L and TPP3250; it publishes no TPP3251. Genuine no-coverage, not a split family."
-CET2615C,LAN SWITCHING AND WIRELESS,6,pushed,994,2026-12-10T13:01:19Z,2026-12-10T13:01:14Z,2026-12-10T13:01:25Z,(added by reconcile from orphan draft)
 ACG1001,PRINCIPLES OF ACCOUNTING,6,pushed,994,2026-10-01T21:18:37Z,2026-10-01T21:18:23Z,2026-10-01T21:19:06Z,(added by reconcile from orphan draft)
 ACG3111,FINANCIAL ACCOUNTING & REPORTING II,6,pushed,994,2026-09-04T01:12:11Z,2026-09-06T03:07:13Z,2026-09-06T03:07:51Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 AFR4211,U.S. DEFENSE POLICY & STRATEG. FORMULAT.,6,pushed,994,2026-09-04T01:12:11Z,2026-09-06T03:42:25Z,2026-09-06T03:42:52Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -1709,6 +1708,7 @@ CAI4105,MACHINE LEARNING,6,pushed,994,2026-12-09T15:45:42Z,2026-12-09T15:45:38Z,
 CET1112C,LOGIC CIRCUITS I,6,pushed,994,2026-05-04T00:32:59Z,2026-05-02T02:25:40Z,2026-05-04T00:33:34Z,(added by reconcile from orphan draft)
 CET1114C,DIGITAL CIRCUITS,6,pushed,994,2026-05-04T00:32:59Z,2026-05-02T02:40:04Z,2026-05-04T00:33:34Z,(added by reconcile from orphan draft)
 CET2113C,ADVANCED DIGITAL CIRCUITS,6,pushed,994,2026-05-04T00:32:59Z,2026-05-02T02:58:32Z,2026-05-04T00:33:34Z,(added by reconcile from orphan draft)
+CET2615C,LAN SWITCHING AND WIRELESS,6,pushed,994,2026-12-10T13:01:19Z,2026-12-10T13:01:14Z,2026-12-10T13:01:25Z,(added by reconcile from orphan draft)
 CET2660C,NETWORK SECURITY,6,pushed,994,2026-05-04T00:32:59Z,2026-05-02T02:30:05Z,2026-05-04T00:33:34Z,(added by reconcile from orphan draft)
 CHM3400C,BASIC PHYSICAL CHEMISTRY,6,pushed,994,2026-09-04T01:12:11Z,2026-09-06T03:42:25Z,2026-09-06T03:42:52Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 CJE3444,CRIME PREVENTION,6,pushed,994,2026-09-04T01:12:11Z,2026-09-06T03:42:25Z,2026-09-06T03:42:53Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -1884,7 +1884,7 @@ PGY2930C,SELECTED TOPICS IN PHOTOGRAPHY,5,skipped,995,2026-08-31T00:09:01Z,,,Day
 THE2905,DIRECTED STUDY,5,skipped,995,2026-08-31T00:09:01Z,,,Daytona State College project - skipped: shell course (internship/special topics/thesis etc.)
 TPP2500C,MOVEMENT FOR THE ACTOR,5,skipped,995,2026-09-04T01:12:12Z,,,UWF publishes this number without a C suffix; both forms are studio-format and the suffix difference is a filing decision. The UWF form is live. Standing split-family rule.
 TPP3310C,DIRECTING I,5,skipped,995,2026-09-04T01:12:12Z,,,UWF publishes this number without a C suffix; both forms are studio-format and the suffix difference is a filing decision. The UWF form is live. Standing split-family rule.
-CTS0068,Cybersecurity Essentials,4,pushed,996,2026-12-10T13:01:19Z,2026-12-10T13:01:14Z,2026-12-10T13:01:26Z,(added by reconcile from orphan draft)
+CTS1120C,INTRODUCTION TO NETWORK SECURITY,4,pushed,996,2026-12-10T13:11:49Z,2026-12-10T13:07:25Z,2026-12-10T13:11:51Z,(added by reconcile from orphan draft)
 ACG3343,COST ACCOUNTING,4,pushed,996,2026-09-04T01:12:12Z,2026-09-07T21:58:07Z,2026-09-07T21:58:18Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 ACG4940,ACCOUNTING INTERNSHIP,4,pushed,996,2026-11-24T22:55:34Z,2026-11-24T22:54:31Z,2026-11-24T22:56:05Z,(added by reconcile from orphan draft)
 ADV3300,MEDIA PLANNING,4,pushed,996,2026-09-04T01:12:12Z,2026-09-07T21:58:07Z,2026-09-07T21:58:18Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -1930,6 +1930,7 @@ COT6405,ANALYSIS OF ALGORITHMS,4,pushed,996,2026-05-05T22:12:03Z,2026-05-06T00:0
 CPO3055,DICTATORSHIPS,4,pushed,996,2026-09-04T01:12:12Z,2026-09-04T20:14:52Z,2026-09-04T20:15:02Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 CRW3310,POETRY WRITING,4,pushed,996,2026-09-04T01:12:12Z,2026-09-07T23:25:52Z,2026-09-07T23:26:05Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 CRW4211,CREATIVE NONFICTION,4,pushed,996,2026-09-04T01:12:12Z,2026-09-07T23:56:15Z,2026-09-07T23:56:27Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
+CTS0068,Cybersecurity Essentials,4,pushed,996,2026-12-10T13:01:19Z,2026-12-10T13:01:14Z,2026-12-10T13:01:26Z,(added by reconcile from orphan draft)
 EAS4105,FLIGHT DYNAMICS,4,pushed,996,2026-09-18T11:33:35Z,2026-09-18T11:33:19Z,2026-09-18T11:33:42Z,(added by reconcile from orphan draft)
 EAS4200,AEROSPACE STRUCTURES,4,pushed,996,2026-09-18T11:33:35Z,2026-09-18T11:33:03Z,2026-09-18T11:33:43Z,(added by reconcile from orphan draft)
 EAS4300,JET PROPULSION,4,pushed,996,2026-09-18T11:33:35Z,2026-09-18T11:33:03Z,2026-09-18T11:33:43Z,(added by reconcile from orphan draft)
@@ -2063,6 +2064,7 @@ SPN2949,COOPERATIVE EDUCATION,4,skipped,996,2026-08-31T00:09:01Z,,,Daytona State
 STS1931,SURGICAL TECHNOLOGY SPECIAL TOPICS SEMINAR,4,skipped,996,2026-08-31T00:09:01Z,,,Daytona State College project - skipped: shell course (internship/special topics/thesis etc.)
 THE2949,THEATRE INTERNSHIP,4,skipped,996,2026-08-31T00:09:01Z,,,Daytona State College project - skipped: shell course (internship/special topics/thesis etc.)
 OCB3108C,MARINE FIELD STUDIES,3,queued,997,2026-09-04T01:12:12Z,,,"HELD for Ron - batch 203. NO institution carries the C suffix, and this is CONFIRMED ABSENT from the SCNS flat file rather than merely unreachable - a stronger finding than COP3014C or INP3004C. The real ids both exist and are carried: OCB3108 (USF, 'Marine Field Studies', 4 cr) and OCB3108L (UNF 'Field Studies in Marine Science' and UWF 'Study Abroad in Florida - Marine Field Studies', both 3-4 cr). Subject is NOT in doubt - statewide title is 'Study Abroad in Florida - Marine Field Studies' - only the suffix. Note the L form runs 3-4 credits, not the usual 1: it is a full field/study-abroad course numbered L because it is all fieldwork, not a lab attached to a lecture. RESOLUTION: OCB3108L promoted to this row's priority (997) so the real course gets written here. See REVIEW_QUEUE item 28, which asks for one decision covering the whole C-nobody-carries class."
+CTS2120C,SECURITY+,3,pushed,997,2026-12-10T13:11:49Z,2026-12-10T13:07:25Z,2026-12-10T13:11:51Z,(added by reconcile from orphan draft)
 ACG4180,FINANCIAL STATEMENT ANALYSIS,3,pushed,997,2026-09-04T01:12:12Z,2026-09-08T20:29:23Z,2026-09-08T20:29:34Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 AFR4211L,PROFESSIONAL OFFICER COURSE LABORATORY,3,pushed,997,2026-09-04T01:12:12Z,2026-09-06T03:42:25Z,2026-09-06T03:42:53Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 AMH3540,AMERICAN MILITARY,3,pushed,997,2026-09-04T01:12:12Z,2026-09-09T00:54:21Z,2026-09-09T00:54:45Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -2407,6 +2409,9 @@ THE3112,THEATRE HISTORY I,2,queued,998,2026-09-04T01:12:13Z,,,"UWF build 2026-09
 THE3113,THEATRE HISTORY II,2,queued,998,2026-09-04T01:12:13Z,,,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 THE3243,MUSICAL THEATRE HISTORY,2,queued,998,2026-09-04T01:12:13Z,,,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 TRA4155,SUPPLY CHAIN MANAGEMENT,2,queued,998,2026-09-04T01:12:13Z,,,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
+CTS1170,CYBERSECURITY FUNDAMENTALS,2,pushed,998,2026-12-10T13:11:49Z,2026-12-10T13:11:04Z,2026-12-10T13:11:51Z,(added by reconcile from orphan draft)
+CTS2123,NETWORK DEFENSE AND COUNTERMEASURES,2,pushed,998,2026-12-10T13:11:49Z,2026-12-10T13:11:04Z,2026-12-10T13:11:52Z,(added by reconcile from orphan draft)
+CTS2126C,PENTEST+,2,pushed,998,2026-12-10T13:11:49Z,2026-12-10T13:11:04Z,2026-12-10T13:11:52Z,(added by reconcile from orphan draft)
 ACG4151,ACCOUNTING THEORY,2,pushed,998,2026-09-04T01:12:12Z,2026-09-14T20:49:07Z,2026-09-14T20:49:58Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 ADV4802,ADVERTISING CAMPAIGNS,2,pushed,998,2026-09-04T01:12:12Z,2026-09-14T20:49:07Z,2026-09-14T20:49:58Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 AFR1112,HERITAGE AND VALUES II,2,pushed,998,2026-09-04T01:12:12Z,2026-09-14T20:49:07Z,2026-09-14T20:49:58Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -2866,12 +2871,12 @@ GLY4244C,BIOGEOCHEMISTRY,1,queued,999,2026-09-04T01:12:12Z,,,"UWF build 2026-09-
 INP3004C,INDUSTRIAL PSYCHOLOGY,1,queued,999,2026-09-04T01:12:12Z,,,"HELD batch 178 - inventory carries the C suffix but UWF and FIU both carry INP3004 (no C). Subject is NOT in doubt (industrial/organisational psychology, consistent at both). Third instance of the same class problem after TPA3230C and COP3014C. See REVIEW_QUEUE item 28, which asks for one decision covering all three."
 STA3162C,APPLIED STATISTICS,1,queued,999,2026-09-04T01:12:13Z,,,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 TPA3230C,COSTUME DESIGN,1,queued,999,2026-09-04T01:12:12Z,,,HELD for Ron - batch 173. THREE subjects under one number: UWF TPA3230 = Costume Construction; FGCU TPA3230 = Costume Design; FIU TPA3230 = Costume History; FSU TPA3230 = Costuming I (sewing). Also NO institution carries the C suffix. Statewide title (Costume Design) matches only the FGCU minority reading. See REVIEW_QUEUE item 25.
-CET1660C,COMPUTER NETWORK SECURITY,1,pushed,999,2026-12-10T13:01:19Z,2026-12-10T13:01:14Z,2026-12-10T13:01:26Z,(added by reconcile from orphan draft)
 BCN3731C,CONSTRUCTION SAFETY,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T09:53:10Z,2026-09-15T09:53:29Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 BCN4564,CONSTRUCTION MECHANICS II,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T09:53:10Z,2026-09-15T09:53:29Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 CAI4525C,ARTIFICIAL INTELLIGENCE SYSTEMS AUTOMATION,1,pushed,999,2026-12-09T18:51:23Z,2026-12-09T18:51:22Z,2026-12-09T18:51:35Z,(added by reconcile from orphan draft)
 CES3100C,STRUCTURAL ANALYSIS,1,pushed,999,2026-09-04T01:12:11Z,2026-09-12T00:45:01Z,2026-09-12T00:45:16Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 CES4605C,STEEL DESIGN,1,pushed,999,2026-09-04T01:12:11Z,2026-09-12T00:45:01Z,2026-09-12T00:45:16Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
+CET1660C,COMPUTER NETWORK SECURITY,1,pushed,999,2026-12-10T13:01:19Z,2026-12-10T13:01:14Z,2026-12-10T13:01:26Z,(added by reconcile from orphan draft)
 CGN2328C,TECHNICAL DRAWING AND VISUALIZATION,1,pushed,999,2026-09-04T01:12:12Z,2026-09-12T02:27:38Z,2026-09-12T02:27:51Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 CNT3004C,COMPUTER NETWORKS,1,pushed,999,2026-09-04T01:12:12Z,2026-09-16T13:16:51Z,2026-09-16T13:17:08Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 DIG2040C,HISTORY OF VIDEO GAMES,1,pushed,999,2026-11-24T22:55:39Z,2026-11-24T22:45:19Z,2026-11-24T22:56:05Z,(added by reconcile from orphan draft)
@@ -2907,12 +2912,9 @@ TPA4045C,COSTUME DESIGN I,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T21:38:44Z
 TPA4077C,SCENE PAINTING,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T21:38:44Z,2026-09-15T21:39:11Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 TTE3004C,TRANSPORTATION ENGINEERING,1,pushed,999,2026-09-04T01:12:12Z,2026-09-12T02:27:38Z,2026-09-12T02:27:51Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 COM4564C,SOCIAL MEDIA MANAGEMENT,1,skipped,999,2026-09-04T01:12:12Z,,,"No PUBLIC carrier: only carrier is Keiser (private), and the public-institution scope rule applies. Guide written at the bare number COM4564 (UWF), same statewide title and description."
-CAI4420C,Applied Decision and Optimization Theory,,pushed,1000,2026-12-10T13:01:19Z,2026-12-10T13:01:14Z,2026-12-10T13:01:26Z,(added by reconcile from orphan draft)
-CAI4505C,Artificial Intelligence,,pushed,1000,2026-12-10T13:01:19Z,2026-12-10T13:01:14Z,2026-12-10T13:01:26Z,(added by reconcile from orphan draft)
-CAI4510C,Machine Intelligence,,pushed,1000,2026-12-10T13:01:19Z,2026-12-10T13:01:14Z,2026-12-10T13:01:26Z,(added by reconcile from orphan draft)
-CET1270,A+ Certification Preparation Part I,,pushed,1000,2026-12-10T13:01:19Z,2026-12-10T13:01:14Z,2026-12-10T13:01:26Z,(added by reconcile from orphan draft)
-CET1271,A+ Certification Preparation Part II,,pushed,1000,2026-12-10T13:01:19Z,2026-12-10T13:01:14Z,2026-12-10T13:01:26Z,(added by reconcile from orphan draft)
-CET1660,(Security+) Systems Security,,pushed,1000,2026-12-10T13:01:19Z,2026-12-10T13:01:14Z,2026-12-10T13:01:27Z,(added by reconcile from orphan draft)
+CTS1120,Security+ (CTS1120),,pushed,1000,2026-12-10T13:11:49Z,2026-12-10T13:07:25Z,2026-12-10T13:11:52Z,(added by reconcile from orphan draft)
+CTS2321,Linux System Administration,,pushed,1000,2026-12-10T13:11:49Z,2026-12-10T13:07:45Z,2026-12-10T13:11:52Z,(added by reconcile from orphan draft)
+CTS2322,Linux System Administration II,,pushed,1000,2026-12-10T13:11:49Z,2026-12-10T13:07:45Z,2026-12-10T13:11:52Z,(added by reconcile from orphan draft)
 ACG2021,Principles of Financial Accounting,,pushed,1000,2026-10-01T21:24:02Z,2026-10-01T21:23:56Z,2026-10-01T21:24:10Z,(added by reconcile from orphan draft)
 ACG2061,Computers and Accounting,,pushed,1000,2026-11-24T22:55:33Z,2026-11-24T22:54:31Z,2026-11-24T22:56:06Z,(added by reconcile from orphan draft)
 ACG2071,Managerial Accounting,,pushed,1000,2026-11-22T16:43:31Z,2026-11-22T16:43:10Z,2026-11-22T16:43:39Z,(added by reconcile from orphan draft)
@@ -2986,6 +2988,9 @@ CAI3012C,Machine Learning with Python II,,pushed,1000,2026-12-09T16:13:28Z,2026-
 CAI3801,Artificial Intelligence and Analytics for Organizations,,pushed,1000,2026-12-09T18:51:23Z,2026-12-09T18:51:22Z,2026-12-09T18:51:35Z,(added by reconcile from orphan draft)
 CAI3864,Data Engineering in ECE,,pushed,1000,2026-12-09T18:51:23Z,2026-12-09T18:51:22Z,2026-12-09T18:51:35Z,(added by reconcile from orphan draft)
 CAI3865,Applied AI Fundamentals in ECE,,pushed,1000,2026-12-09T18:51:23Z,2026-12-09T18:51:22Z,2026-12-09T18:51:36Z,(added by reconcile from orphan draft)
+CAI4420C,Applied Decision and Optimization Theory,,pushed,1000,2026-12-10T13:01:19Z,2026-12-10T13:01:14Z,2026-12-10T13:01:26Z,(added by reconcile from orphan draft)
+CAI4505C,Artificial Intelligence,,pushed,1000,2026-12-10T13:01:19Z,2026-12-10T13:01:14Z,2026-12-10T13:01:26Z,(added by reconcile from orphan draft)
+CAI4510C,Machine Intelligence,,pushed,1000,2026-12-10T13:01:19Z,2026-12-10T13:01:14Z,2026-12-10T13:01:26Z,(added by reconcile from orphan draft)
 CAI4606,Generative AI,,pushed,1000,2026-12-09T19:30:26Z,2026-12-09T19:30:23Z,2026-12-09T19:30:32Z,(added by reconcile from orphan draft)
 CAI4714,Low Code Application Development,,pushed,1000,2026-12-09T18:51:23Z,2026-12-09T18:51:22Z,2026-12-09T18:51:36Z,(added by reconcile from orphan draft)
 CAI4775,Advanced Computational Methods in Health and Biomedical Data,,pushed,1000,2026-12-09T21:08:33Z,2026-12-09T21:08:30Z,2026-12-09T21:08:36Z,(added by reconcile from orphan draft)
@@ -3004,8 +3009,11 @@ CAI6828,Artificial Intelligence Enabled Software Development,,pushed,1000,2026-1
 CEN6030,Agile Software Engineering,,pushed,1000,2026-11-23T18:55:07Z,2026-11-23T18:54:43Z,2026-11-23T18:55:27Z,(added by reconcile from orphan draft)
 CET1112,Digital Electronics & Microprocessors (no public carrier — see CET1112C),,pushed,1000,2026-11-24T22:55:37Z,2026-11-24T22:45:19Z,2026-11-24T22:56:07Z,(added by reconcile from orphan draft)
 CET1178,A+ Certification Hardware,,pushed,1000,2026-10-02T17:30:29Z,2026-10-02T17:30:19Z,2026-10-02T17:30:45Z,(added by reconcile from orphan draft)
+CET1270,A+ Certification Preparation Part I,,pushed,1000,2026-12-10T13:01:19Z,2026-12-10T13:01:14Z,2026-12-10T13:01:26Z,(added by reconcile from orphan draft)
+CET1271,A+ Certification Preparation Part II,,pushed,1000,2026-12-10T13:01:19Z,2026-12-10T13:01:14Z,2026-12-10T13:01:26Z,(added by reconcile from orphan draft)
 CET1600,CET1600: Networking Hardware (Networking Fundamentals),,pushed,1000,2026-09-11T23:48:40Z,2026-09-11T23:48:22Z,2026-09-12T00:32:37Z,(added by reconcile from orphan draft)
 CET1610,"CET1610: Routers (Switching, Routing and Wireless Essentials)",,pushed,1000,2026-09-11T23:48:40Z,2026-09-11T23:48:22Z,2026-09-12T00:32:37Z,(added by reconcile from orphan draft)
+CET1660,(Security+) Systems Security,,pushed,1000,2026-12-10T13:01:19Z,2026-12-10T13:01:14Z,2026-12-10T13:01:27Z,(added by reconcile from orphan draft)
 CET2118C,FPGA Design Using VHDL,,pushed,1000,2026-10-02T17:30:29Z,2026-10-02T17:30:19Z,2026-10-02T17:30:45Z,(added by reconcile from orphan draft)
 CET2123,Microprocessor Fundamentals,,pushed,1000,2026-10-02T17:30:29Z,2026-10-02T17:30:19Z,2026-10-02T17:30:46Z,(added by reconcile from orphan draft)
 CET2127C,CET2127C: Digital/Microprocessors II (taught as Programmable Logic Controllers),,pushed,1000,2026-09-12T02:16:42Z,2026-09-12T02:16:34Z,2026-09-12T02:16:44Z,(added by reconcile from orphan draft)

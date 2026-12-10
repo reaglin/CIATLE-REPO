@@ -4500,6 +4500,28 @@ None blocks anything; points for Ron when convenient.
   sits in the programme structure, and it is not in the SCNS flat file yet. The `CTS0018` guide mentions it; revisit when the 2026-27
   structure is published.
 
+## 173. ℹ️ Batch 293 findings (informational, found 2026-12-10)
+
+None blocks anything; points for Ron when convenient.
+
+- **`CTS2126C` is two courses on one number.** The statewide title is *Cybersecurity Analyst (CySA+)*, which Polk State teaches
+  (3 cr). **Broward teaches *PenTest+*** (4 cr, 64 hours), and its description is word for word Tallahassee State's `CIS2222C`
+  *PENTEST+*, the statewide penetration-testing number. The guide covers both, labelled, and warns on transfer. Broward's course looks
+  as if it belongs on `CIS2222C`; that is a question for Broward and SCNS, not something the site can fix.
+- **Credits in the state record that the colleges' catalogues contradict**: Broward `CTS2120C` *Security+* is 4.00 credits (64 hours)
+  in its catalogue but 3 in SCNS and on the site; Daytona State `CTS2321` is 3 credits in its 2025-26 and 2026-27 catalogues but 4 in
+  SCNS and on the site (and `CTS3348`: 3 in the catalogue, 2 in SCNS). Both guides name both figures. A base-data correction would replace the offerings,
+  so it was not sent.
+- **Security+ runs on many numbers**: `CTS1120` (7 carriers), `CTS1120C` (3), `CTS2120C` (3), plus `CET1660C`, `CET1660` (private
+  only) and the clock-hour `CTS0018`. The guides cross-link them. CompTIA's English Security+ V7 retires 2027-06-11 and CySA+ V3 on
+  2026-12-22; FSCJ's and Gulf Coast's outlines still describe earlier exams, so the guides tell students to ask which version a
+  section prepares for.
+- **`CTS2321` is taught at two levels** (a first Linux course at Santa Fe, Florida Gateway and Tallahassee State; server
+  administration at Daytona State, SCF, Lake-Sumter, FSW and SPC), and **`CTS2322` has two routes in** (Hillsborough after `CTS2301C`,
+  Santa Fe after `CTS2321`). Said in each guide.
+- **`CTS2123`**: Tallahassee State's description could not be found by any route; its half of the guide is labelled "commonly
+  covers". Its title (*Network Defense and Countermeasures*) is the statewide title of `CTS2314`.
+
 ## Resolved
 
 *(Nothing yet — items move here with the date and what was decided.)*
