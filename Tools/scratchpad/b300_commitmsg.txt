@@ -1,0 +1,26 @@
+Batch 300 live: cloud security, firewalls, Red Hat, Linux networking, VMware, forensics (10)
+
+Scheduled request check. All ten waiting requests were written, validated,
+pushed and confirmed live; none declined or held:
+
+  CTS2312  Cloud Security                         3 cr, 45 h, St. Petersburg
+  CTS2312C Cloud Security                         3 cr, 60 h, Polk State
+  CTS2315  Intrusion Detection and Firewalls      3 cr, 45 h, Gulf Coast
+  CTS2317C Advanced Network Security              3 cr, 45 h, Valencia
+  CTS2322C Red Hat Enterprise Linux               2 cr, 45 h, Valencia
+  CTS2333  Linux Networking                       3 cr, 45 h, Hillsborough
+  CTS2371C Virtual Infrastructure: Deploy/Sec/An  4 cr, 60 h, Seminole State
+  CTS2376C Firewall Services and Cyber Essentials 3 cr, 60 h, Polk State
+  CTS2381  Computer Hacker Forensic Investigator  3 cr, 45 h, Tallahassee State
+  CTS2858  Internet Security                      3 cr, 45 h, Santa Fe (limited information)
+
+Base data sent for all ten (stateTitle, contact hours; 10 updated). No guide
+requests and no career-path requests remain waiting.
+
+REVIEW_QUEUE item 181: CTS2376C and CTS2381 statewide titles name other
+subjects (cloud; Windows workstations); CTS2858 not found in Santa Fe's
+current catalogue; Valencia's CTS2317C description names ISA Server and
+SCNP; CTS2322C at 2 credits. Sources in SOURCES.md batch 300; scripts in
+scratchpad/b300/.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

@@ -2418,8 +2418,7 @@ THE3112,THEATRE HISTORY I,2,queued,998,2026-09-04T01:12:13Z,,,"UWF build 2026-09
 THE3113,THEATRE HISTORY II,2,queued,998,2026-09-04T01:12:13Z,,,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 THE3243,MUSICAL THEATRE HISTORY,2,queued,998,2026-09-04T01:12:13Z,,,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 TRA4155,SUPPLY CHAIN MANAGEMENT,2,queued,998,2026-09-04T01:12:13Z,,,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
-CTS1321,BASIC LINUX,2,pushed,998,2026-12-10T22:56:22Z,2026-12-10T22:55:49Z,2026-12-10T22:56:24Z,(added by reconcile from orphan draft)
-CTS2106C,LINUX +,2,pushed,998,2026-12-10T22:56:22Z,2026-12-10T22:55:49Z,2026-12-10T22:56:24Z,(added by reconcile from orphan draft)
+CTS2322C,ADVANCED LINUX,2,pushed,998,2026-12-10T23:07:54Z,2026-12-10T23:07:22Z,2026-12-10T23:07:58Z,(added by reconcile from orphan draft)
 ACG4151,ACCOUNTING THEORY,2,pushed,998,2026-09-04T01:12:12Z,2026-09-14T20:49:07Z,2026-09-14T20:49:58Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 ADV4802,ADVERTISING CAMPAIGNS,2,pushed,998,2026-09-04T01:12:12Z,2026-09-14T20:49:07Z,2026-09-14T20:49:58Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 AFR1112,HERITAGE AND VALUES II,2,pushed,998,2026-09-04T01:12:12Z,2026-09-14T20:49:07Z,2026-09-14T20:49:58Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -2536,6 +2535,8 @@ CPO4074,POLITICAL ECONOMY,2,pushed,998,2026-09-04T01:12:12Z,2026-09-04T20:14:52Z
 CTS1111C,LINUX+,2,pushed,998,2026-12-10T18:34:53Z,2026-12-10T18:34:34Z,2026-12-10T18:34:55Z,(added by reconcile from orphan draft)
 CTS1170,CYBERSECURITY FUNDAMENTALS,2,pushed,998,2026-12-10T13:11:49Z,2026-12-10T13:11:04Z,2026-12-10T13:11:51Z,(added by reconcile from orphan draft)
 CTS1314,NETWORK DEFENSE AND COUNTERMEASURES,2,pushed,998,2026-12-10T20:47:13Z,2026-12-10T20:46:42Z,2026-12-10T20:47:24Z,(added by reconcile from orphan draft)
+CTS1321,BASIC LINUX,2,pushed,998,2026-12-10T22:56:22Z,2026-12-10T22:55:49Z,2026-12-10T22:56:24Z,(added by reconcile from orphan draft)
+CTS2106C,LINUX +,2,pushed,998,2026-12-10T22:56:22Z,2026-12-10T22:55:49Z,2026-12-10T22:56:24Z,(added by reconcile from orphan draft)
 CTS2123,NETWORK DEFENSE AND COUNTERMEASURES,2,pushed,998,2026-12-10T13:11:49Z,2026-12-10T13:11:04Z,2026-12-10T13:11:52Z,(added by reconcile from orphan draft)
 CTS2126C,PENTEST+,2,pushed,998,2026-12-10T13:11:49Z,2026-12-10T13:11:04Z,2026-12-10T13:11:52Z,(added by reconcile from orphan draft)
 CTS2127,ADVANCED NETWORK SECURITY,2,pushed,998,2026-12-10T20:47:13Z,2026-12-10T20:46:42Z,2026-12-10T20:47:24Z,(added by reconcile from orphan draft)
@@ -2887,11 +2888,9 @@ GLY4244C,BIOGEOCHEMISTRY,1,queued,999,2026-09-04T01:12:12Z,,,"UWF build 2026-09-
 INP3004C,INDUSTRIAL PSYCHOLOGY,1,queued,999,2026-09-04T01:12:12Z,,,"HELD batch 178 - inventory carries the C suffix but UWF and FIU both carry INP3004 (no C). Subject is NOT in doubt (industrial/organisational psychology, consistent at both). Third instance of the same class problem after TPA3230C and COP3014C. See REVIEW_QUEUE item 28, which asks for one decision covering all three."
 STA3162C,APPLIED STATISTICS,1,queued,999,2026-09-04T01:12:13Z,,,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 TPA3230C,COSTUME DESIGN,1,queued,999,2026-09-04T01:12:12Z,,,HELD for Ron - batch 173. THREE subjects under one number: UWF TPA3230 = Costume Construction; FGCU TPA3230 = Costume Design; FIU TPA3230 = Costume History; FSU TPA3230 = Costuming I (sewing). Also NO institution carries the C suffix. Statewide title (Costume Design) matches only the FGCU minority reading. See REVIEW_QUEUE item 25.
-CET2894C,CAPSTONE IN CYBERSECURITY,1,pushed,999,2026-12-10T22:56:22Z,2026-12-10T22:55:49Z,2026-12-10T22:56:24Z,(added by reconcile from orphan draft)
-CTS1106C,FUNDAMENTALS OF UNIX,1,pushed,999,2026-12-10T22:56:22Z,2026-12-10T22:55:49Z,2026-12-10T22:56:25Z,(added by reconcile from orphan draft)
-CTS1132C,PC TECHNICIAN,1,pushed,999,2026-12-10T22:56:22Z,2026-12-10T22:55:49Z,2026-12-10T22:56:25Z,(added by reconcile from orphan draft)
-CTS1387C,INTRODUCTION TO LINUX,1,pushed,999,2026-12-10T22:56:22Z,2026-12-10T22:55:49Z,2026-12-10T22:56:25Z,(added by reconcile from orphan draft)
-CTS2301C,LINUX FUNDAMENTALS,1,pushed,999,2026-12-10T22:56:22Z,2026-12-10T22:55:49Z,2026-12-10T22:56:25Z,(added by reconcile from orphan draft)
+CTS2312C,CLOUD SECURITY,1,pushed,999,2026-12-10T23:07:54Z,2026-12-10T23:07:22Z,2026-12-10T23:07:58Z,(added by reconcile from orphan draft)
+CTS2317C,ADVANCED NETWORKING SECURITY,1,pushed,999,2026-12-10T23:07:54Z,2026-12-10T23:07:22Z,2026-12-10T23:07:58Z,(added by reconcile from orphan draft)
+CTS2371C,VIRTUAL INFRASTRUCTURE: DEPLOYMENT - SECURITY AND ANALYSIS,1,pushed,999,2026-12-10T23:07:54Z,2026-12-10T23:07:22Z,2026-12-10T23:07:58Z,(added by reconcile from orphan draft)
 BCN3731C,CONSTRUCTION SAFETY,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T09:53:10Z,2026-09-15T09:53:29Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 BCN4564,CONSTRUCTION MECHANICS II,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T09:53:10Z,2026-09-15T09:53:29Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 CAI4525C,ARTIFICIAL INTELLIGENCE SYSTEMS AUTOMATION,1,pushed,999,2026-12-09T18:51:23Z,2026-12-09T18:51:22Z,2026-12-09T18:51:35Z,(added by reconcile from orphan draft)
@@ -2899,8 +2898,13 @@ CES3100C,STRUCTURAL ANALYSIS,1,pushed,999,2026-09-04T01:12:11Z,2026-09-12T00:45:
 CES4605C,STEEL DESIGN,1,pushed,999,2026-09-04T01:12:11Z,2026-09-12T00:45:01Z,2026-09-12T00:45:16Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 CET1660C,COMPUTER NETWORK SECURITY,1,pushed,999,2026-12-10T13:01:19Z,2026-12-10T13:01:14Z,2026-12-10T13:01:26Z,(added by reconcile from orphan draft)
 CET2685C,FUNDAMENTALS OF NETWORK SECURITY,1,pushed,999,2026-12-10T22:11:08Z,2026-12-10T22:11:05Z,2026-12-10T22:11:13Z,(added by reconcile from orphan draft)
+CET2894C,CAPSTONE IN CYBERSECURITY,1,pushed,999,2026-12-10T22:56:22Z,2026-12-10T22:55:49Z,2026-12-10T22:56:24Z,(added by reconcile from orphan draft)
 CGN2328C,TECHNICAL DRAWING AND VISUALIZATION,1,pushed,999,2026-09-04T01:12:12Z,2026-09-12T02:27:38Z,2026-09-12T02:27:51Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 CNT3004C,COMPUTER NETWORKS,1,pushed,999,2026-09-04T01:12:12Z,2026-09-16T13:16:51Z,2026-09-16T13:17:08Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
+CTS1106C,FUNDAMENTALS OF UNIX,1,pushed,999,2026-12-10T22:56:22Z,2026-12-10T22:55:49Z,2026-12-10T22:56:25Z,(added by reconcile from orphan draft)
+CTS1132C,PC TECHNICIAN,1,pushed,999,2026-12-10T22:56:22Z,2026-12-10T22:55:49Z,2026-12-10T22:56:25Z,(added by reconcile from orphan draft)
+CTS1387C,INTRODUCTION TO LINUX,1,pushed,999,2026-12-10T22:56:22Z,2026-12-10T22:55:49Z,2026-12-10T22:56:25Z,(added by reconcile from orphan draft)
+CTS2301C,LINUX FUNDAMENTALS,1,pushed,999,2026-12-10T22:56:22Z,2026-12-10T22:55:49Z,2026-12-10T22:56:25Z,(added by reconcile from orphan draft)
 DIG2040C,HISTORY OF VIDEO GAMES,1,pushed,999,2026-11-24T22:55:39Z,2026-11-24T22:45:19Z,2026-11-24T22:56:05Z,(added by reconcile from orphan draft)
 EEL3004C,LINEAR CIRCUITS I,1,pushed,999,2026-11-21T22:42:53Z,2026-11-21T22:42:21Z,2026-11-21T22:42:59Z,(added by reconcile from orphan draft)
 EEL4242C,POWER ELECTRONIC CIRCUITS,1,pushed,999,2026-11-21T22:14:20Z,2026-11-21T22:14:15Z,2026-11-21T22:14:23Z,(added by reconcile from orphan draft)
@@ -2934,9 +2938,12 @@ TPA4045C,COSTUME DESIGN I,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T21:38:44Z
 TPA4077C,SCENE PAINTING,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T21:38:44Z,2026-09-15T21:39:11Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 TTE3004C,TRANSPORTATION ENGINEERING,1,pushed,999,2026-09-04T01:12:12Z,2026-09-12T02:27:38Z,2026-09-12T02:27:51Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 COM4564C,SOCIAL MEDIA MANAGEMENT,1,skipped,999,2026-09-04T01:12:12Z,,,"No PUBLIC carrier: only carrier is Keiser (private), and the public-institution scope rule applies. Guide written at the bare number COM4564 (UWF), same statewide title and description."
-CET4885,Digital Forensics for Information Security,,pushed,1000,2026-12-10T22:56:22Z,2026-12-10T22:55:49Z,2026-12-10T22:56:25Z,(added by reconcile from orphan draft)
-CET6882,Network Performance Monitoring and Security,,pushed,1000,2026-12-10T22:56:22Z,2026-12-10T22:55:49Z,2026-12-10T22:56:25Z,(added by reconcile from orphan draft)
-CTS1387,Introduction to Linux,,pushed,1000,2026-12-10T22:56:22Z,2026-12-10T22:55:49Z,2026-12-10T22:56:26Z,(added by reconcile from orphan draft)
+CTS2312,Cloud Security,,pushed,1000,2026-12-10T23:07:54Z,2026-12-10T23:07:22Z,2026-12-10T23:07:59Z,(added by reconcile from orphan draft)
+CTS2315,Intrusion Detection and Firewalls,,pushed,1000,2026-12-10T23:07:54Z,2026-12-10T23:07:22Z,2026-12-10T23:07:59Z,(added by reconcile from orphan draft)
+CTS2333,Linux Networking,,pushed,1000,2026-12-10T23:07:54Z,2026-12-10T23:07:22Z,2026-12-10T23:07:59Z,(added by reconcile from orphan draft)
+CTS2376C,Firewall Services and Cybersecurity Essentials,,pushed,1000,2026-12-10T23:07:54Z,2026-12-10T23:07:22Z,2026-12-10T23:07:59Z,(added by reconcile from orphan draft)
+CTS2381,Computer Hacker Forensic Investigator,,pushed,1000,2026-12-10T23:07:54Z,2026-12-10T23:07:22Z,2026-12-10T23:08:00Z,(added by reconcile from orphan draft)
+CTS2858,Internet Security,,pushed,1000,2026-12-10T23:07:54Z,2026-12-10T23:07:22Z,2026-12-10T23:08:00Z,(added by reconcile from orphan draft)
 ACG2021,Principles of Financial Accounting,,pushed,1000,2026-10-01T21:24:02Z,2026-10-01T21:23:56Z,2026-10-01T21:24:10Z,(added by reconcile from orphan draft)
 ACG2061,Computers and Accounting,,pushed,1000,2026-11-24T22:55:33Z,2026-11-24T22:54:31Z,2026-11-24T22:56:06Z,(added by reconcile from orphan draft)
 ACG2071,Managerial Accounting,,pushed,1000,2026-11-22T16:43:31Z,2026-11-22T16:43:10Z,2026-11-22T16:43:39Z,(added by reconcile from orphan draft)
@@ -3060,6 +3067,8 @@ CET4505,Computer Operating Systems,,pushed,1000,2026-12-10T21:53:09Z,2026-12-10T
 CET4663,Computer and Network Security,,pushed,1000,2026-10-02T17:30:29Z,2026-10-02T17:30:19Z,2026-10-02T17:30:46Z,(added by reconcile from orphan draft)
 CET4668,Practice of Information Security (retired — see CET4663),,pushed,1000,2026-11-24T22:55:37Z,2026-11-24T22:45:19Z,2026-11-24T22:56:07Z,(added by reconcile from orphan draft)
 CET4772,Cloud Computing Operations and Security,,pushed,1000,2026-10-02T17:30:29Z,2026-10-02T17:30:19Z,2026-10-02T17:30:46Z,(added by reconcile from orphan draft)
+CET4885,Digital Forensics for Information Security,,pushed,1000,2026-12-10T22:56:22Z,2026-12-10T22:55:49Z,2026-12-10T22:56:25Z,(added by reconcile from orphan draft)
+CET6882,Network Performance Monitoring and Security,,pushed,1000,2026-12-10T22:56:22Z,2026-12-10T22:55:49Z,2026-12-10T22:56:25Z,(added by reconcile from orphan draft)
 CGN4980,Civil Engineering Seminar,,pushed,1000,2026-11-23T18:55:08Z,2026-11-23T18:54:43Z,2026-11-23T18:55:27Z,(added by reconcile from orphan draft)
 CGS1540,Database Fundamentals (Database Management),,pushed,1000,2026-12-01T13:45:41Z,2026-12-01T13:45:40Z,2026-12-01T13:45:45Z,(added by reconcile from orphan draft)
 CGS1820,Web Page Design,,pushed,1000,2026-12-01T14:14:49Z,2026-12-01T14:14:46Z,2026-12-01T14:14:51Z,(added by reconcile from orphan draft)
@@ -3099,6 +3108,7 @@ CTS1106,Introduction to UNIX / Linux (CTS1106),,pushed,1000,2026-12-10T18:34:53Z
 CTS1111,Linux+ (CTS1111),,pushed,1000,2026-12-10T18:30:59Z,2026-12-10T18:30:28Z,2026-12-10T18:31:01Z,(added by reconcile from orphan draft)
 CTS1120,Security+ (CTS1120),,pushed,1000,2026-12-10T13:11:49Z,2026-12-10T13:07:25Z,2026-12-10T13:11:52Z,(added by reconcile from orphan draft)
 CTS1134,Network+ (CTS1134),,pushed,1000,2026-12-10T17:04:24Z,2026-12-10T17:04:15Z,2026-12-10T17:04:36Z,(added by reconcile from orphan draft)
+CTS1387,Introduction to Linux,,pushed,1000,2026-12-10T22:56:22Z,2026-12-10T22:55:49Z,2026-12-10T22:56:26Z,(added by reconcile from orphan draft)
 CTS2106,Introduction to UNIX / Linux Fundamentals (CTS2106),,pushed,1000,2026-12-10T18:30:59Z,2026-12-10T18:30:28Z,2026-12-10T18:31:01Z,(added by reconcile from orphan draft)
 CTS2120,Security+ / Security Fundamentals (CTS2120),,pushed,1000,2026-12-10T17:04:24Z,2026-12-10T17:04:15Z,2026-12-10T17:04:36Z,(added by reconcile from orphan draft)
 CTS2301,Linux Fundamentals / Linux Administration,,pushed,1000,2026-12-10T20:47:13Z,2026-12-10T20:46:42Z,2026-12-10T20:47:25Z,(added by reconcile from orphan draft)

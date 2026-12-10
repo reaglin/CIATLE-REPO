@@ -4654,6 +4654,22 @@ None blocks anything; points for Ron when convenient.
   (same finding as `CTS2301`, item 176).
 - **Pensacola State prints `CTS2106C`'s prerequisite as "GGS 1061C"** (2025-26 smartcatalog); read as CGS 1061C in the guide.
 
+## 181. ℹ️ Batch 300 findings (informational, found 2026-12-10)
+
+None blocks anything; points for Ron when convenient.
+
+- **Two statewide titles name subjects their only carrier does not teach.** `CTS2376C`: SCNS *Cloud Essentials and Network Security*,
+  Polk State teaches *Firewall Services and Cybersecurity Essentials* (next-generation firewalls, no cloud). `CTS2381`: SCNS *Microsoft
+  Windows Workstations*, Tallahassee State teaches *Computer Hacker Forensic Investigator* (EC-Council CHFI). Both guides follow the carrier
+  and warn.
+- **`CTS2858` looks stale at Santa Fe.** SCNS lists *Internet Security* (3 cr, eff 2014-08, no end date), but no current catalogue entry or
+  syllabus was found. Written as a limited-information guide pointing to Santa Fe's `CTS2314` and `CTS2318`; if Santa Fe confirms it is
+  retired, set `isActive: false`.
+- **Valencia's `CTS2317C` description is dated**: it names Microsoft ISA Server and maps to the Security Certified Network Professional
+  (SCNP) exam. The guide says so and suggests asking which certification the course now targets.
+- **Valencia carries `CTS2322C` at 2 credits** (*Red Hat Enterprise Linux*; RHCSA-shaped), where `CTS2322` elsewhere is 3; the guide warns
+  a transferring student.
+
 ## Resolved
 
 *(Nothing yet — items move here with the date and what was decided.)*

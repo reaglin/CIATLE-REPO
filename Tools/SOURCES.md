@@ -27234,3 +27234,50 @@ The first ten in rank order (`CET2894C`, `CET4885`, `CET6882`, `CTS1106C`, `CTS1
 
 - **`CET4885` dropped from DSC's catalogues after 2021-22**; **NFC's `CTS1106C`/`CTS1387C` not in its 2026-27 catalogue**; **`CTS1132C`'s
   statewide title is the hardware half of A+ while Polk teaches Core 2**; **`CTS2301C`'s statewide title names NFS**: item 180.
+
+## Batch 300 — scheduled request check (cloud security, firewalls, Red Hat, Linux networking, VMware, forensics), 2026-12-10
+
+Ten requests waiting at the start (`CTS2312`, `CTS2312C`, `CTS2315`, `CTS2317C`, `CTS2322C`, `CTS2333`, `CTS2371C`, `CTS2376C`, `CTS2381`,
+`CTS2858`), none held; review_lookup matched six only through related numbers, with no item about any of them. **All ten written, validated
+(one expected warning: `CTS2317C` is a C course at Valencia's published 3 hours a week), pushed and confirmed live**; none declined or held.
+`CTS2858` is a limited-information guide. Base data sent for all ten (stateTitle, contact hours, titles; 10 updated). 0 guide requests and
+0 career-path requests waiting at the end. Scripts: `scratchpad/b300/` (`g.py` writes the drafts, importing `b296/common.py`;
+`send_base.py [--push]`; `ssall.py` Simple Syllabus, now prints the description-like fields; `fetchall.py`, `fetch2.py`, `txt.py`, `sfc.py`,
+`links.py`, `facts.py`, `site.py`, `live.py`). Findings for Ron: `REVIEW_QUEUE.md` item 181.
+
+### Source register
+
+- ✅ **SCNS flat file** (`b299/rows.py`): one public carrier each — `CTS2312` SPC 3 (eff 2024-02); `CTS2312C` PSC 3; `CTS2315` GCSC 3
+  (statewide *…Firewalls (L)*); `CTS2317C` VC 3 (statewide *Advanced Security*); `CTS2322C` VC **2** (statewide *Linux System Administration
+  II*; private CBT 4 ignored); `CTS2333` HC 3 (statewide *Linux Networking Administration*); `CTS2371C` SSCF 4; `CTS2376C` PSC 3 (statewide
+  **_Cloud Essentials and Network Security_**); `CTS2381` TSC 3 (statewide **_Microsoft Windows Workstations_**); `CTS2858` SFC 3 (eff 2014-08).
+  ⚠ `inst_map.json` keys are bare numbers (`'48'`), not the flat file's zero-padded `'0000048'`.
+- ✅ **SPC** `courses.spcollege.edu/description/CTS-2312/expopup` (description, prereq CIS 2642C; credits blank) and **Simple Syllabus
+  `spcollege`** CTS 2312 (prereq CIS 2642C grade C; 18 sub-outcomes in field `ca_24`; Spring 2027 online, 8 weeks, March 22 – May 14).
+- ✅ **Polk** via the CampusAnswers mirror (`campusanswers.org/polk/courses/cts2312c`, `/cts2376c`: 3 lecture + 1 lab, 3 cr, description,
+  prereqs, programmes) and its Source links `catalog.polk.edu/preview_course_nopop.php?catoid=54&coid=88189` / `coid=88113` (2025-26
+  archived; the page fetches but its course body did not extract — cite it, quote the mirror).
+- ✅ **Gulf Coast** `gulfcoast.edu/catalog/current/courses/cts/index.html` (CTS 2315: spring, prereq CTS1120, 3 lecture; required for CTS
+  2940) and Simple Syllabus `gulfcoast` (Spring 2027 hybrid).
+- ✅ **Valencia** `catalog.valenciacollege.edu/coursedescriptions/coursesoffered/cts/` (CTS 2317C description, 3/2/1, $66; CTS 2322C title
+  and 2/2/1 only) and **Simple Syllabus `valenciacollege`** CTS 2322C (description, prereq CET 2660C, $53, five outcomes) and CTS 2317C
+  (nine outcomes in field `ca_10`).
+- ✅ **Hillsborough 2026-27 catalogue PDF** (`b272/hc_2026_27.pdf`): CTS 2333 description p. 237 (prereqs CTS 1305, CTS 2322); programme
+  sheet p. 187.
+- ✅ **Seminole State** `seminolestate.edu/catalog/courses/cts2371c` (description, 4 cr, prereq CTS 2370C, F/S/Su).
+- ✅ **Tallahassee State** `catalog.tsc.fl.edu/preview_course_nopop.php?catoid=23&coid=26964` (CTS2381: prereq CNT2401, 3 contact hours,
+  additional fee) — found through the mirror `campusanswers.org/tsc/courses/cts2381`, which also lists the programmes.
+- ❌ **Santa Fe `CTS2858`**: CampusAnswers 404 (`santafe`, `sfc`, `cts-2858`); not in the mirror's `santafe/api/courses.json`; no Simple
+  Syllabus `sfcollege` hit. ❌ CampusAnswers 404 for `hc`, `hcc`, `hillsborough` CTS2333 and `seminolestate` CTS2371C. ❌ Simple Syllabus
+  `tsc` CTS 2381 no hits. ⚠ The mirror now answers at **`campusanswers.org`** (the `.pages.dev` address redirects).
+- ✅ **Outside links read**: isc2.org CCSP (six domains, five years' experience); comptia.org Cloud+ (**V4, CV0-004, launched 2024-09-24,
+  retirement estimated 2027**); redhat.com RHCSA (EX200; task list includes SELinux and firewall); csrc SP 800-144 (December 2011), SP 800-145
+  (September 2011), SP 800-94 (February 2007; Rev. 1 draft retired), SP 800-125 (January 2011); cloudsecurityalliance.org CCM; samba.org;
+  owasp.org Top 10 (2025 current); techdocs.broadcom.com (vSphere 9.1). Reused: SP 800-41 r1, SP 800-86, SP 800-61 r3, NIST CSF, MITRE
+  ATT&CK, Security+, Linux+, TLCL, RFC 8446, NICE, O*NET 15-1212/1244/1231/1299.06. ❌ Not used: cisco.com CCNA (403), eccouncil.org CHFI
+  (403; named without a link), docs.redhat.com (403).
+
+### Findings
+
+- **`CTS2376C` and `CTS2381` statewide titles name subjects their only carriers do not teach**; **`CTS2858` not found at Santa Fe**;
+  **`CTS2317C` description names ISA Server and the SCNP exam**; **`CTS2322C` at 2 credits**: item 181.
