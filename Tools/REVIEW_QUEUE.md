@@ -27,9 +27,9 @@ continues around every one of them.
 | | Count |
 |---|---|
 | ⏳ **Awaiting a decision from Ron** | **93** |
-| Informational — recorded, no decision needed | 45 |
+| Informational — recorded, no decision needed | 50 |
 | ✅ Resolved | 31 |
-| **Total items** | **169** |
+| **Total items** | **174** |
 
 ---
 
@@ -131,7 +131,7 @@ continues around every one of them.
 | **133** | ℹ️ Power electronics under four numbers; UF prints a prerequisite that does not exist; UWF dropped `EEL4610` (batch 248) |
 | **143** | `STA3024` — one number, two subjects: Statistics II vs SAS programming (found 2026-11-23, batch 254) — **split candidate** |
 
-### Informational — no decision needed (45)
+### Informational — no decision needed (50)
 
 | # | Item |
 |---|---|
@@ -180,6 +180,11 @@ continues around every one of them.
 | 167 | ℹ️ Batch 286 findings (informational, found 2026-12-09) |
 | 168 | ℹ️ Batch 287 findings (informational, found 2026-12-09) |
 | 169 | ℹ️ Batch 288 findings (informational, found 2026-12-09) |
+| 170 | ℹ️ Batch 289 findings (informational, found 2026-12-09) |
+| 171 | ℹ️ Batch 290 findings (informational, found 2026-12-09) |
+| 172 | ℹ️ Batch 292 findings (informational, found 2026-12-10) |
+| 173 | ℹ️ Batch 293 findings (informational, found 2026-12-10) |
+| 174 | ℹ️ Batch 294 findings (informational, found 2026-12-10) |
 
 ### ✅ Resolved (31)
 
@@ -4521,6 +4526,25 @@ None blocks anything; points for Ron when convenient.
   Santa Fe after `CTS2321`). Said in each guide.
 - **`CTS2123`**: Tallahassee State's description could not be found by any route; its half of the guide is labelled "commonly
   covers". Its title (*Network Defense and Countermeasures*) is the statewide title of `CTS2314`.
+
+## 174. ℹ️ Batch 294 findings (informational, found 2026-12-10)
+
+None blocks anything; points for Ron when convenient.
+
+- **`CET2660` teaches two certifications on one number.** Statewide title *Fundamentals of Computer Network Security*; Lake-Sumter
+  and Northwest Florida State teach Security+ preparation, **Daytona State teaches CySA+** (*Fundamentals of Cybersecurity Analysis*,
+  coreq CET1600). Same shape as `CTS2126C` (item 173). The guide covers both, labelled, and warns on transfer.
+- **Miami Dade's `CTS2314` title in the state record is stale or wrong**: SCNS and the site say *Network Penetration Testing and
+  Forensics*; Miami Dade's Spring 2027 syllabi say *Network Defense and Countermeasures*, with the defence description and competencies
+  (4 cr, 3 lecture + 2 lab, prereqs CTS1120 and CTS1134). The guide follows the syllabus and says so. A base-data correction would replace
+  the offerings, so it was not sent. Smaller: MDC's `CTS1650` syllabi say *CCNA 1: Cisco Fundamentals* where the record says *Networking
+  Fundamentals*.
+- **`CTS2314C` carries two subjects**: network defence at Eastern Florida and Northwest Florida State, *Offensive Security (Advanced
+  Penetration Testing)* at FSCJ (4 cr). Not requested; the `CTS2314` guide warns about it.
+- **Palm Beach State `CTS1650`**: active in SCNS, but its newest public syllabus is Spring 2024. Possibly no longer scheduled; the guide
+  tells students to ask.
+- **Miami Dade runs its networking courses at 4 credits** (`CTS1134`, `CTS1650`, `CTS2314`, and `CTS1120` in batch 293), each with a
+  weekly 2-hour lab, against 3 elsewhere: an institutional pattern, named in each guide.
 
 ## Resolved
 

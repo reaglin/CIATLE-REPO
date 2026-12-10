@@ -26960,3 +26960,53 @@ Ron: `REVIEW_QUEUE.md` item 173.
   Santa Fe's is `CTS2321`. Hillsborough's 2322 is a kernel/maintenance/services course; Santa Fe's is network services and LAMP.
 - No carrier names a certification for `CTS2322`; SPC names Linux+ and FGC LPI Linux Essentials for `CTS2321`.
 - Neither draft needed base data: both courses already listed with their public offerings.
+
+
+## Batch 294 — scheduled request check (network fundamentals and network security), 2026-12-10
+
+Five requests waiting at the start (`CTS2314`, `CTS1650`, `CTS1134`, `CTS2120`, `CET2660`), all made the same afternoon; none held;
+review_lookup matched `CTS2314` and `CTS2120` only by mentions in item 173. **All five written, validated clean, pushed and confirmed
+live**; none declined or held. All were already listed with their public offerings (`/api/v1/courses/{id}/offerings`), so no base data
+was sent. 0 guide requests and 0 career-path requests waiting at the end. Scripts: `scratchpad/b294/` (`g_net.py` writes the drafts;
+`ss.py` compact Simple Syllabus course record; `site.py` site offerings; `exists.py`, `live.py`, `grepages.py`). Findings for Ron:
+`REVIEW_QUEUE.md` item 174.
+
+### Source register
+
+- ✅✅ **Simple Syllabus carried almost the whole batch** (`b294/ss.py <site> "CTS 2314"`): new sites that answered this run —
+  **`sfcollege`** (Santa Fe; `santafe` is not a site), **`irsc`**, **`cf`**, **`fsw`**, **`chipola`**, **`gulfcoast`**, **`daytonastate`**,
+  **`pbsc`** (slow: give it a 60 s timeout). Already known: `mdc`, `nwfsc`. ❌ Not sites: `palmbeachstate`, `lssc`, `lakesumter`, `fgc`,
+  `santafe`, `indianriver`, `centralflorida`. Field names differ by college (`ca_1`, `ca_8`, `ca_12` description; `ca_16`/`ca_31` outcomes;
+  `ca_17` MDC competencies). ⚠ **The `/doc/<code>` pages are client-rendered** (the HTML says only "Simple Syllabus"), so they are named
+  in the guides as text, not linked; and they are term-specific.
+- ✅ **MDC** syllabi give credits and weekly hours: `CTS2314` 4 cr (3 lecture, 2 lab; prereqs CTS1120 and CTS1134; title *Network Defense and
+  Countermeasures*, four competencies), `CTS1650` 4 cr (*CCNA 1: Cisco Fundamentals*, first of four Cisco courses), `CTS1134` 4 cr
+  (*Networking Technologies*, Network+-shaped competencies, lab fee).
+- ✅ **Gulf Coast** catalogue `gulfcoast.edu/catalog/current/courses/cts/index.html` (saved in batch 293): `CTS1650` (no prereq, fall and
+  spring, first Cisco course), `CTS2314` (prereq CTS1120 or permission), 3 lecture hours each; `CTS1651`, `CTS2315` follow.
+- ✅ **Florida Gateway** 2026-27 catalogue PDF (saved in batch 292): `CTS1134` (3 cr, AATR, Network+ and TestOut Network Pro), `CTS2314`
+  (prereqs CNT 2414 and CTS 1134; Cybersecurity A.S. elective, with CTS2318 for risk management).
+- ✅ **NWFSC** Coursedog cache + Simple Syllabus: `CTS1134` (3 lecture, spring, Network+), `CET2660` (3 lecture, fall, prereq CTS1134 and
+  CET2179C, Security+), `CTS2314C` (3 cr, 2 + 2 hours, prereq CET2660).
+- ✅ **Daytona State** smartcatalog: the CET index slug is **`cet-computer-electronic-tech`** (not `-engineering-technology`, which 404s):
+  `…/2026-2027/college-catalog/course-descriptions/cet-computer-electronic-tech/2000/cet2660` — *Fundamentals of Cybersecurity Analysis*,
+  CySA+, 3 cr, coreq CET1600, fall and spring.
+- ✅ **Palm Beach State** (Simple Syllabus): `CTS2314` *Attack Prevention and Detection* (prereq CNT2000, C; detection-focused objectives),
+  `CTS2120` *Security Essentials* (coreq CGS1100), `CTS1650` *Network Essentials* (prereq CNT2000, B; newest syllabus Spring 2024).
+- ✅ **IRSC**: `CTS1650` CCNA1 ITN (five outcomes), `CTS2120` Security+-shaped (seven outcomes). ✅ **CF** `CTS2120` (general security
+  principles). ✅ **FSW** `CTS2120` (prereq CTS1131 or CTS1133, C; objectives). ✅ **Chipola** `CTS1650` (Network+ and the retired MTA exam;
+  lecture with structured labs). ✅ **Santa Fe** `CTS2314` (same text as Gulf Coast/FGC), `CTS1134` (prereq CTS1131, C).
+- ✅ **Lake-Sumter** `CET2660` read only on the CampusAnswers mirror (`campusanswers.org/lssc/courses/cet2660`: 3 cr, 3 hours, Security+
+  objectives); named, not linked.
+- ✅ **Outside links read**: comptia.org Network+ (**V9, N10-009, launched 2024-06-20, retirement estimated 2027**); netacad.com *CCNA:
+  Introduction to Networks* (title only, client-rendered); O*NET 15-1231.00. Reused: CompTIA Security+ and CySA+, Professor Messer, NIST CSF,
+  MITRE ATT&CK, NICE Framework, O*NET 15-1212.00 and 15-1244.00, Packet Tracer.
+
+### Findings
+
+- **`CET2660` is a vendor divergence**: Security+ at Lake-Sumter and NWFSC, CySA+ at Daytona State. Guide covers both, labelled.
+- **`CTS1650` splits by certification**: Cisco CCNA1 at IRSC, MDC and Gulf Coast; CompTIA Network+ at Chipola; a fundamentals course at PBSC.
+- **`CTS2120` runs from Security+ preparation (IRSC, FSW) to a general principles course (CF)**; none uses the statewide title *Security+*.
+- **MDC's networking courses are 4 credits with a 2-hour weekly lab**, every one so far: an institutional pattern, stated once per guide.
+- **MDC `CTS2314` title mismatch** (state record *Network Penetration Testing and Forensics* vs syllabi *Network Defense and
+  Countermeasures*) and **`CTS2314C` two subjects** (defence at EFSC/NWFSC, offensive security at FSCJ): item 174.
