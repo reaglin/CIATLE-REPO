@@ -2903,9 +2903,7 @@ TPA4045C,COSTUME DESIGN I,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T21:38:44Z
 TPA4077C,SCENE PAINTING,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T21:38:44Z,2026-09-15T21:39:11Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 TTE3004C,TRANSPORTATION ENGINEERING,1,pushed,999,2026-09-04T01:12:12Z,2026-09-12T02:27:38Z,2026-09-12T02:27:51Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 COM4564C,SOCIAL MEDIA MANAGEMENT,1,skipped,999,2026-09-04T01:12:12Z,,,"No PUBLIC carrier: only carrier is Keiser (private), and the public-institution scope rule applies. Guide written at the bare number COM4564 (UWF), same statewide title and description."
-CAI2003C,Artificial Intelligence for Cybersecurity,,pushed,1000,2026-12-09T21:08:33Z,2026-12-09T21:08:30Z,2026-12-09T21:08:36Z,(added by reconcile from orphan draft)
-CAI4775,Advanced Computational Methods in Health and Biomedical Data,,pushed,1000,2026-12-09T21:08:33Z,2026-12-09T21:08:30Z,2026-12-09T21:08:36Z,(added by reconcile from orphan draft)
-CAI4823,Artificial Intelligence for Industrial Engineers,,pushed,1000,2026-12-09T21:08:33Z,2026-12-09T21:08:30Z,2026-12-09T21:08:36Z,(added by reconcile from orphan draft)
+BCN1272,Plans Interpretation (Blueprint Reading),,pushed,1000,2026-12-10T10:28:35Z,2026-12-10T10:28:31Z,2026-12-10T10:28:56Z,(added by reconcile from orphan draft)
 ACG2021,Principles of Financial Accounting,,pushed,1000,2026-10-01T21:24:02Z,2026-10-01T21:23:56Z,2026-10-01T21:24:10Z,(added by reconcile from orphan draft)
 ACG2061,Computers and Accounting,,pushed,1000,2026-11-24T22:55:33Z,2026-11-24T22:54:31Z,2026-11-24T22:56:06Z,(added by reconcile from orphan draft)
 ACG2071,Managerial Accounting,,pushed,1000,2026-11-22T16:43:31Z,2026-11-22T16:43:10Z,2026-11-22T16:43:39Z,(added by reconcile from orphan draft)
@@ -2964,6 +2962,7 @@ BSC2011,General Biology II (Majors),,pushed,1000,2026-09-19T01:32:51Z,2026-09-19
 BSC2085,Anatomy and Physiology I,,pushed,1000,2026-09-17T16:20:02Z,2026-09-17T16:19:46Z,2026-09-17T16:20:27Z,(added by reconcile from orphan draft)
 BSC2086,Anatomy and Physiology II,,pushed,1000,2026-09-17T16:20:02Z,2026-09-17T16:19:46Z,2026-09-17T16:20:27Z,(added by reconcile from orphan draft)
 CAI1001,Artificial Intelligence (AI) Thinking,,pushed,1000,2026-12-09T13:36:48Z,2026-12-09T13:36:45Z,2026-12-09T13:36:51Z,(added by reconcile from orphan draft)
+CAI2003C,Artificial Intelligence for Cybersecurity,,pushed,1000,2026-12-09T21:08:33Z,2026-12-09T21:08:30Z,2026-12-09T21:08:36Z,(added by reconcile from orphan draft)
 CAI2004,AI Literacy,,pushed,1000,2026-12-09T12:54:31Z,2026-12-09T12:54:17Z,2026-12-09T12:54:34Z,(added by reconcile from orphan draft)
 CAI2020C,Artificial Intelligence and Implications to Society,,pushed,1000,2026-12-09T12:57:10Z,2026-12-09T12:57:03Z,2026-12-09T12:57:12Z,(added by reconcile from orphan draft)
 CAI2100,Machine Learning Foundations (CAI2100),,pushed,1000,2026-12-09T12:54:31Z,2026-12-09T12:54:17Z,2026-12-09T12:54:34Z,(added by reconcile from orphan draft)
@@ -2979,7 +2978,9 @@ CAI3864,Data Engineering in ECE,,pushed,1000,2026-12-09T18:51:23Z,2026-12-09T18:
 CAI3865,Applied AI Fundamentals in ECE,,pushed,1000,2026-12-09T18:51:23Z,2026-12-09T18:51:22Z,2026-12-09T18:51:36Z,(added by reconcile from orphan draft)
 CAI4606,Generative AI,,pushed,1000,2026-12-09T19:30:26Z,2026-12-09T19:30:23Z,2026-12-09T19:30:32Z,(added by reconcile from orphan draft)
 CAI4714,Low Code Application Development,,pushed,1000,2026-12-09T18:51:23Z,2026-12-09T18:51:22Z,2026-12-09T18:51:36Z,(added by reconcile from orphan draft)
+CAI4775,Advanced Computational Methods in Health and Biomedical Data,,pushed,1000,2026-12-09T21:08:33Z,2026-12-09T21:08:30Z,2026-12-09T21:08:36Z,(added by reconcile from orphan draft)
 CAI4805,Artificial Intelligence Implementation and Maintenance,,pushed,1000,2026-12-09T12:57:10Z,2026-12-09T12:57:03Z,2026-12-09T12:57:13Z,(added by reconcile from orphan draft)
+CAI4823,Artificial Intelligence for Industrial Engineers,,pushed,1000,2026-12-09T21:08:33Z,2026-12-09T21:08:30Z,2026-12-09T21:08:36Z,(added by reconcile from orphan draft)
 CAI4824C,Artificial Intelligence for Business,,pushed,1000,2026-12-09T12:57:10Z,2026-12-09T12:57:03Z,2026-12-09T12:57:13Z,(added by reconcile from orphan draft)
 CAI4827,Artificial Intelligence Enabled Software Development,,pushed,1000,2026-12-09T19:30:26Z,2026-12-09T19:30:23Z,2026-12-09T19:30:32Z,(added by reconcile from orphan draft)
 CAI4854,Embedded AI,,pushed,1000,2026-12-09T18:51:23Z,2026-12-09T18:51:22Z,2026-12-09T18:51:36Z,(added by reconcile from orphan draft)

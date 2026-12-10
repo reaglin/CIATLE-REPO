@@ -26740,3 +26740,34 @@ was sent. 0 guide requests and 0 career-path requests waiting at the end. Script
 - **`CAI4823` is a Python course gated on C programming** (`COP3223C`); the guide warns. UCF records its 3 weekly hours as
   lab/studio rather than lecture; 45 hours either way.
 - **`CAI2003C` sits below the university course on the same subject** (`CAI4802`); a 2000-level course cannot supply upper-division hours.
+
+## Batch 291 — scheduled request check (Plans Interpretation / Blueprint Reading), 2026-12-10
+
+One request waiting at the start (`BCN1272`), not held, no REVIEW_QUEUE note. **Written, validated clean, pushed and confirmed
+live**; none declined or held. Already listed with its eight offerings, so no base data was sent. 0 guide requests and 0 career-path
+requests waiting at the end. Scripts: `scratchpad/b291/` (`build.py` assembles the draft from `BCN1272.html`, `sitecheck.py` prints
+what the site holds for a list of ids, plus `fetch.py`, `cache.py`, `run.py` from batch 290). No findings for Ron.
+
+### Source register
+
+- ✅ **SCNS flat file / site offerings**: `BCN1272` (statewide *Plans Interpretation*) at BC 2, FIU 3, FSWSC 3, IRSC 3, LSSC 3, MDC 3,
+  SPC 2, VC 3 credits.
+- ✅ **Broward** `catalog.broward.edu/course-descriptions/bcn/` answered 200 through `fetch.py` (requests, browser UA) after a plain
+  `curl -s -o` wrote 0 bytes minutes earlier: description, **2 credits, 32 contact hours, all lecture**; with `BCN1210C` it is the
+  prerequisite for `BCN2253C` (grade C).
+- ✅ **Valencia** `.../coursesoffered/bcn/`: *Construction Blueprint Reading*, 3 credits, 3 contact, 0 lab; **no description**.
+- ✅ **FIU Coursedog cache**: one-sentence description (residential, commercial building and civil construction); no requisites.
+- ✅ **Indian River State** `irsc.smartcatalogiq.com/en/current/catalog/courses/bcn-building-construction-technology/1000/bcn-1272`
+  (2026-27): residential only, builder's math, 3 credits.
+- ✅✅ **Miami Dade competencies PDF** `www.mdc.edu/asa/documents/competencies/pdf/BCN1272%20Building%20Construction%20Plans%20Interpretation%201.pdf`
+  (updated Fall 2025): description and four competencies. ⚠ Extract with `pypdf` without `-I` (it is not importable under `-I`).
+  The `/BCN1275 ...Interpretation 2.pdf` sibling exists for the follow-on course.
+- ✅ **NWFSC** `catalog.nwfsc.edu/courses/BCN1272C`: a separate id, commercial construction for non-drafting students, 3 credits.
+- ❌ **FSW, SPC, LSSC**: no description found. `catalog.fsw.edu/search_advanced.php` returned an empty 202; `catalog.spcollege.edu` and
+  `catalog.lssc.edu` do not resolve. LSSC appears only on a third-party mirror (not used).
+
+### Findings
+
+- **Credit split by institution, not by subject:** six carriers at 3 credits, Broward and St. Petersburg at 2. The guide names each.
+- **Blueprint reading runs under five numbers in Florida** with no SCNS equivalence: `BCN1272`, `BCN2272` (same statewide title,
+  2000 level: HC, SFC, SSCF, TSC; no guide yet), `BCN1272C` (NWFSC), `BCN1270C` (SSCF), `BCT1040` (DSC). The guide links all of them.
