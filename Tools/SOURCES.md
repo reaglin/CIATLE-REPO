@@ -26771,3 +26771,51 @@ what the site holds for a list of ids, plus `fetch.py`, `cache.py`, `run.py` fro
 - **Credit split by institution, not by subject:** six carriers at 3 credits, Broward and St. Petersburg at 2. The guide names each.
 - **Blueprint reading runs under five numbers in Florida** with no SCNS equivalence: `BCN1272`, `BCN2272` (same statewide title,
   2000 level: HC, SFC, SSCF, TSC; no guide yet), `BCN1272C` (NWFSC), `BCN1270C` (SSCF), `BCT1040` (DSC). The guide links all of them.
+
+## Batch 292 — scheduled request check (Miami Dade AI, A+ / Security+, Cisco, clock-hour cybersecurity), 2026-12-10
+
+Eighteen requests waiting at the start, none held; `CET2615C` was the only one review_lookup matched, and only by a SOURCES mention.
+The first ten in rank order (`CAI4420C`, `CAI4505C`, `CAI4510C`, `CET1270`, `CET1271`, `CET1660`, `CET1660C`, `CET2615C`, `CTS0018`,
+`CTS0068`) were **all written, validated clean, pushed and confirmed live**; none declined or held. All ten were already listed, so no
+base data was sent. 8 guide requests (`CTS1120` … `CTS2322`) and 0 career-path requests waiting at the end. Scripts: `scratchpad/b292/`
+(`build.py` with `g_cai.py`, `g_cet.py`, `g_cts.py`; `rows.py` every flat-file row by id, any status; `cp.py`/`cpstd.py`/`findcourse.py`
+CPALMS programme structure, standards and which programme holds a course; ✨ `ss.py` Simple Syllabus; `fetch.py` now extracts PDFs;
+`grab.py`, `heads.py`, `sitecheck.py`). Findings for Ron: `REVIEW_QUEUE.md` item 172.
+
+### Source register
+
+- ✅ **SCNS flat file** (`rows.py`, all statuses): `CET1270`, `CET1271` (3 cr) and `CET1660` (4 cr, *(Security+) Systems Security*) carried
+  only by **CBT Technology Institute (private, institution 110)** since 2016; `CET1660` public rows discontinued (GCSC 2009, NWFSC 2018).
+  `CET2615C` (statewide *Advanced Routers (L)*) active at BC, FGC, NWFSC, SJRSC, SSCF, VC, all 3 cr; discontinued at GCSC, PSC, NFC,
+  PESC, CC. `CTS0018` 600 h at 13 technical colleges; `CTS0068` 150 h at ATC, LMLTC, SDTC, WHTC. MDC `CAI4420C`/`4505C`/`4510C` eff 2023-01.
+- ✅ **CPALMS** (`cteservice.cpalms.org`, Origin+Referer gate): Applied Cybersecurity `0511100302` (OCP A `CTS0018`; OCP B one of
+  `CTS0019`/`0021`/`0060`/`0085`/`0089`, 150 h each; 2026-27 adds `CTS0010` 300 h, place not shown; SOC 15-1231); Applied Information
+  Technology `0511010302` (`OTA0040` 150 + `CTS0072` 300 + one of six 150-h finals, `CTS0068` = OCP H). `programindustrycertifications`
+  now 400s without a `version` value. Finding which programme holds a course: `findcourse.py` over the CIP-group's programmes.
+- ✅✅ **Simple Syllabus public libraries** — a new route, and it opens colleges whose catalogues are closed:
+  `https://<site>.simplesyllabus.com/api2/doc-library-search?search=CET%201660C` (⚠ **the space matters**; `CET1660C` returns 0), then
+  `/api2/doc?code=<code>`; the course-level fields are in `properties` (description, credits, prerequisites, outcomes). Sites that
+  answered: **`southflorida`** (SFSC — its catalogue has no course route), **`valenciacollege`**, **`mdc`** (gives weekly lecture/lab hours:
+  "(2 hr. lecture, 2 hr. lab)"), `nwfsc` and `broward` (no hit for `CET 2615C`). ❌ `fgc` and `sjrstate`: site not found.
+- ✅ **MDC competencies PDFs** `www.mdc.edu/asa/documents/competencies/pdf/CAI4420C%20Applied%20Decision%20and%20Optimization%20Theory.pdf`,
+  `…/CAI4505C%20Artificial%20Intelligence.pdf`, `…/CAI4510C%20Machine%20Intelligence.pdf` (Fall 2025).
+- ✅ **Seminole State** `seminolestate.edu/catalog/courses/cet2615c` (ENSA description, prereqs CET 1600C and CET 1610C, lab fee).
+  **Valencia** `catalog.valenciacollege.edu/coursedescriptions/coursesoffered/cet/` (⚠ the `valenciacollege.edu/academics/...` path now
+  404s): CET 2615C 3 credits, 2 contact, 2 lab, no description. **Broward** CET page and search: CET2615C **not in the 2026-27 catalogue**;
+  CET3620C requires it. ❌ `catalog.nwfsc.edu/courses/CET2615C` 404 (the route works for other ids); `catalog.fgc.edu`,
+  `catalog.sjrstate.edu` empty 202; `catalog.southflorida.edu/search/` 404; NICCS catalogue course pages render client-side (nothing to read).
+- ✅ **SFSC** Network Security CCC page (30 credits, fully online, applies to A.S. Network Systems Technology, Security Concentration).
+- ✅ **Outside links read**: comptia.org A+ (two exams, Core 1/Core 2) and Security+ (V8 recommended, V7 English retires 2027-06-11);
+  professormesser.com (220-1201/1202, Security+ V7 and V8); netacad.com SRWE, ENSA and Packet Tracer (titles only, client-rendered);
+  niccs.cisa.gov NICE Framework; nist.gov/cyberframework; csrc.nist.gov SP 800-61 r3; aima.cs.berkeley.edu; MIT OCW 6.034 (Fall 2010) and
+  15.053 (Spring 2013); Boyd cvxbook page; scikit-learn User Guide; O*NET 15-1232, 15-1231, 15-1212, 15-1244, 15-2031, 15-2051, 15-1221.
+  ❌ Not used: `hastie.su.domains/ElemStatLearn/` (title only), `inst.eecs.berkeley.edu/~cs188/` (a redirect stub), skillscommons.org
+  (certificate error).
+
+### Findings
+
+- **MDC prerequisite mismatch** (`COP3350` on the competency sheets, `COP 3530` on the syllabi) and **`CAI4505C` description against
+  competencies** (survey against team project): both written into the guides.
+- **`CET2615C` spans Cisco curriculum generations**; the guide's required content is what they share (switching, VLANs, STP, OSPF,
+  device security) and the rest is labelled by college.
+- **Private-only numbers**: three *No public carrier* guides; their `offering_notes` are omitted (public offerings only), as for `ETI1180C`.

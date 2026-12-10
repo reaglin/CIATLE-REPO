@@ -4481,6 +4481,25 @@ None blocks anything; points for Ron when convenient.
 - **`CAI4775` (FIU, from 2026-08)** names five biomedical data types (mass spectrometry, EEG, MRI, PET, EHR); FIU does not publish
   contact hours, so 45 is derived. FIU's graduate `HIM6705` *Machine Learning for Healthcare Applications* is not listed on the site.
 
+## 172. ℹ️ Batch 292 findings (informational, found 2026-12-10)
+
+None blocks anything; points for Ron when convenient.
+
+- **Miami Dade `CAI4505C` and `CAI4510C`: two prerequisite lists.** The Fall 2025 competency sheets name `CAI3822C` and **`COP3350`**;
+  the Fall 2026 syllabi name **`COP 3530`** and `CAI 3822C`. `COP3350` is not on Miami Dade's SCNS record (only FGCU carries it), so
+  `COP3530` is very likely meant. Both guides say so and tell students to confirm.
+- **`CAI4505C`'s description and competencies describe different courses**: a classic AI survey (search, CSPs, logic, uncertainty,
+  agents) against a team project course (statement of work, AI lifecycle, presentation, ethics). The guide lists both.
+- **`CET2615C` is the "third Cisco course" from different curriculum generations**: Seminole State teaches the current
+  *Enterprise Networking, Security, and Automation* (third of three); Valencia's syllabus is the older OSPF/EIGRP/VTP material (third of
+  four); NWFSC and SJR keep *LAN Switching and Wireless*, FGC *Scaling Networks*. Broward's 2026-27 catalogue no longer lists it, though
+  its `CET3620C` still requires it. The guide warns students moving between colleges mid-sequence.
+- **`CET1270`, `CET1271`, `CET1660`: no public carrier** (CBT Technology Institute only); written as *No public carrier* guides pointing
+  to the public A+ and Security+ courses. Their site titles are still all upper case (cosmetic; not changed).
+- **Applied Cybersecurity's 2026-27 framework adds `CTS0010` Cybersecurity Foundations (300 hours)**; CPALMS did not yet show where it
+  sits in the programme structure, and it is not in the SCNS flat file yet. The `CTS0018` guide mentions it; revisit when the 2026-27
+  structure is published.
+
 ## Resolved
 
 *(Nothing yet — items move here with the date and what was decided.)*
