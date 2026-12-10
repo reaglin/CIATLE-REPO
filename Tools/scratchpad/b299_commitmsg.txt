@@ -1,0 +1,26 @@
+Batch 299 live: cyber capstone, forensics, graduate network security, UNIX/Linux, A+ Core 2 (10)
+
+Scheduled request check. The first ten of twenty waiting requests were
+written, validated clean, pushed and confirmed live; none declined or held:
+
+  CET2894C Projects in Cyber Security: Capstone   3 cr, 60 h, Valencia
+  CET4885  Digital Forensics for Info Security    3 cr, 45 h, Daytona State (limited information)
+  CET6882  Network Performance Monitoring & Sec   3 cr, 45 h, UWF (graduate)
+  CTS1106C Introduction to UNIX                   3 cr, 60 h, North Florida (limited information)
+  CTS1132C Operating Systems and Security         3 cr, 60 h, Polk State
+  CTS1321  Linux Networking and System Admin      3 cr, 45 h, Eastern Florida State
+  CTS1387  Introduction to Linux                  3 cr, 45 h, St. Johns River State
+  CTS1387C Linux/UNIX Fundamentals                3 cr, 60 h, North Florida (limited information)
+  CTS2106C Linux+                                 3 cr, 60 h, Pensacola State (limited information)
+  CTS2301C Linux Administration I                 3 cr, 60 h, Hillsborough
+
+Base data sent for all ten (stateTitle, contact hours). Ten guide requests
+(CTS2312 ... CTS2858) and no career-path requests remain waiting.
+
+REVIEW_QUEUE item 180: CET4885 dropped from Daytona's catalogues after
+2021-22; North Florida's CTS1106C/CTS1387C not in its 2026-27 catalogue;
+CTS1132C's statewide title is the hardware half of A+ while Polk teaches
+Core 2; CTS2301C's statewide title names NFS. Sources in SOURCES.md batch
+299; scripts in scratchpad/b299/.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

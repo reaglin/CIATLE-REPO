@@ -27186,3 +27186,51 @@ data sent for all five (stateTitle, contact hours; 5 updated). 0 guide requests 
 
 - **`CET2685C` absent from NWFSC's current catalogue** though SCNS still lists it; **`CET2890` vs `CET2890C` are different courses**;
   **`CET2894`/`CET2894C` one capstone filed two ways**: item 179.
+
+## Batch 299 — scheduled request check (capstone, forensics, graduate network security, UNIX/Linux, A+ Core 2), 2026-12-10
+
+Twenty requests waiting at the start, none held; review_lookup matched `CET2894C` (item 179) and `CTS2301C` (item 173) by mention only.
+The first ten in rank order (`CET2894C`, `CET4885`, `CET6882`, `CTS1106C`, `CTS1132C`, `CTS1321`, `CTS1387`, `CTS1387C`, `CTS2106C`,
+`CTS2301C`) were **all written, validated clean, pushed and confirmed live**; none declined or held. Four are limited-information guides
+(`CET4885`, `CTS1106C`, `CTS1387C`, `CTS2106C`). Base data sent for all ten (stateTitle, contact hours; 10 updated). 10 guide requests
+(`CTS2312` … `CTS2858`) and 0 career-path requests waiting at the end. Scripts: `scratchpad/b299/` (`g.py` writes the drafts, importing
+`b296/common.py`; `send_base.py [--push]`, now reads `.env` itself; `rows.py` SCNS rows; `ssall.py` Simple Syllabus; `fetchall.py`, `dsc.py`,
+`links.py`, `facts.py`, `pdfgrep.py`, `links_in.py`). Findings for Ron: `REVIEW_QUEUE.md` item 180.
+
+### Source register
+
+- ✅ **SCNS flat file** (`b299/rows.py`): one public carrier each — `CET2894C` VC 3; `CET4885` DSC 3 (eff 2015-06, statewide *Investigative
+  Digital Technology (U)*); `CET6882` UWF 3; `CTS1106C` NFC 3 (2009-08); `CTS1132C` PSC 3 (statewide *A+ Hardware II*); `CTS1321` EFSC 3
+  (title eff 2026-08-01, statewide *Linux System Administration*); `CTS1387` SJRSC 3 and `CTS1387C` NFC 3 (statewide *Linux/UNIX
+  Fundamentals - AS only*); `CTS2106C` PESC 3 (statewide *Introduction to UNIX*); `CTS2301C` HC 3 (statewide *Linux Network File System
+  and Automounter*). Private carriers of `CTS1321` and `CTS2106C` ignored.
+- ✅ **Simple Syllabus** (`b299/ssall.py`): `valenciacollege` CET 2894C (description, prereqs CET 2890C + CET 2892C, $50 fee, four outcomes);
+  `uwf` CET 6882 (description, four outcomes, topic list, Fall 2026 section 80738); `easternflorida` CTS 1321 (description, Spring 2027
+  hybrid); `pensacolastate` CTS 2106C (description only). ❌ No hits: `daytonastate` CET 4885, `nfc` CTS 1106C.
+- ✅ **Valencia** `catalog.valenciacollege.edu/coursedescriptions/coursesoffered/cet/` (saved in b298): CET 2894C title and 3/2/2 only.
+- ✅ **Daytona State smartcatalogiq**: CET 4885 exists in `en/2019-2020/…` and `en/2021-2022/…/cet-computer-electronic-tech/4000/cet4885`
+  (one-sentence description, prereqs CET4884 + CIS4360); ❌ 404 in 2022-23, 2023-24, 2024-25, 2025-26 and 2026-27. ⚠ DSC's CET slug is
+  **`cet-computer-electronic-tech`**. 2026-27 `cet4860` (*Introduction to Digital Forensics*, prereq CIS4360), `cet4884`, CIS slug
+  `cis-computer-science` (`cis4360` *Applied Cybersecurity*).
+- ✅ **UWF** `catalog.uwf.edu/courseinformation/courses/cet/` (CET 6882, 3 sh, not repeatable) and `catalog.uwf.edu/graduate/
+  informationtechnology/` (MSIT core; proficiency CGS 3763 + CNT 3004; six transferred hours maximum).
+- ✅ **EFSC CourseLeaf** `catalog.easternflorida.edu/course-descriptions-information/cts/` (CTS 1321, 3 cr, lab fee, no prereq).
+- ✅ **Pensacola smartcatalogiq** 2025-26 `…/cts-computer-technology-and-skills/2000/cts-2106c` (two sentences, prereq printed "GGS 1061C or
+  CGS 1570C", FA/SP, lab fee).
+- ✅ **Polk acalog** `catalog.polk.edu/preview_course_nopop.php?catoid=54&coid=88173` (2025-26 archived: CTS 1132C, 3 lecture + 1 lab, 3 cr,
+  not an AA elective, A+ Core 2 description) and ✅ **St. Johns River acalog** `catalog.sjrstate.edu/preview_course_nopop.php?catoid=2&coid=1251`
+  (2025-26 archived: CTS 1387, prereq CGS 1060 grade C, LPIC-1, F/S/Su, 3 contact hours). Both URLs found via the CampusAnswers mirror's
+  "Source" link (`campusanswers.pages.dev/polk/…`, `/sjrstate/…`), then fetched directly. ❌ CampusAnswers 404 for `sjr`, `dsc`,
+  `daytonastate`, `daytona`, `nfc` slugs.
+- ✅ **Hillsborough 2026-27 catalogue PDF** (`b272/hc_2026_27.pdf`, p. 236, plain pypdf via `b299/pdfgrep.py`): CTS 2301C description, prereq
+  CTS 1106; pp. 134-187 programme sheets; p. 230 CIS 2352/2353/2381C suggest it.
+- ❌ **North Florida College 2026-27 catalogue PDF** (`b249/nfc_catalog.pdf`, read with `b260_pdf.py`): **no CTS (or CET) courses at all**.
+- ✅ **Outside links read**: comptia.org A+ (Core 1 hardware and networking, Core 2 operating systems and security, either order; the page
+  does not state the version); lpi.org LPIC-1 (**version 5.0, exams 101-500 and 102-500, valid five years**); csrc SP 800-86 (August 2006).
+  Reused: ccdc.io, SP 800-41 r1, SP 800-61 r3, NIST CSF, MITRE ATT&CK, Security+, Linux+, LPI Linux Essentials, TLCL, NICE, O*NET
+  15-1212/1244/1231/1299.06.
+
+### Findings
+
+- **`CET4885` dropped from DSC's catalogues after 2021-22**; **NFC's `CTS1106C`/`CTS1387C` not in its 2026-27 catalogue**; **`CTS1132C`'s
+  statewide title is the hardware half of A+ while Polk teaches Core 2**; **`CTS2301C`'s statewide title names NFS**: item 180.

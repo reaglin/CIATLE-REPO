@@ -27,9 +27,9 @@ continues around every one of them.
 | | Count |
 |---|---|
 | ⏳ **Awaiting a decision from Ron** | **94** |
-| Informational — recorded, no decision needed | 54 |
+| Informational — recorded, no decision needed | 55 |
 | ✅ Resolved | 31 |
-| **Total items** | **179** |
+| **Total items** | **180** |
 
 ---
 
@@ -132,7 +132,7 @@ continues around every one of them.
 | **143** | `STA3024` — one number, two subjects: Statistics II vs SAS programming (found 2026-11-23, batch 254) — **split candidate** |
 | **178** | 18 live CET/EET guides show raw `(cite index="…">…</cite>` markup (found 2026-12-10, batch 297) |
 
-### Informational — no decision needed (54)
+### Informational — no decision needed (55)
 
 | # | Item |
 |---|---|
@@ -190,6 +190,7 @@ continues around every one of them.
 | 176 | ℹ️ Batch 296 findings (informational, found 2026-12-10) |
 | 177 | ℹ️ Batch 297 findings (informational, found 2026-12-10) |
 | 179 | ℹ️ Batch 298 findings (informational, found 2026-12-10) |
+| 180 | ℹ️ Batch 299 findings (informational, found 2026-12-10) |
 
 ### ✅ Resolved (31)
 
@@ -4636,6 +4637,22 @@ None blocks anything; points for Ron when convenient.
 - **`CET2685` (St. Petersburg) targets "Cisco Certified Specialist"**, and its description dates from the CCNA Security era; the guide asks
   the reader to confirm which Cisco exam it now prepares for. Eastern Florida's `CET2894` prerequisite is printed as "CETC 2890" (its
   notation for `CET 2890C`).
+
+## 180. ℹ️ Batch 299 findings (informational, found 2026-12-10)
+
+None blocks anything; points for Ron when convenient.
+
+- **`CET4885` looks retired at Daytona State.** SCNS still lists it (*Digital Forensics for Information Security*, 3 cr, eff 2015-06,
+  statewide *Investigative Digital Technology (U)*), and it is in DSC's 2019-20 and 2021-22 smartcatalogs, but the 2022-23 to 2026-27
+  catalogues have no page for it. DSC now teaches forensics as `CET4860` (prereq CIS 4360), `CET4861`, `CET4862`. Written as a
+  limited-information guide pointing to `CET4860`; if DSC confirms it is retired, set `isActive: false`.
+- **`CTS1106C` and `CTS1387C` look stale at North Florida College.** SCNS lists both (from 2009-08 and 2014-08, no end date), but NFC's
+  2026-27 catalogue PDF has no CTS courses at all. Both written as limited-information guides that say so.
+- **`CTS1132C`'s statewide title is the wrong half of A+.** SCNS: *A+ Hardware II*; Polk State's only offering is *Operating Systems and
+  Security*, CompTIA A+ **Core 2** (operating systems and security; Core 1 is the hardware exam). The guide says so.
+- **`CTS2301C`'s statewide title** (*Linux Network File System and Automounter*) again names a subject Hillsborough does not teach
+  (same finding as `CTS2301`, item 176).
+- **Pensacola State prints `CTS2106C`'s prerequisite as "GGS 1061C"** (2025-26 smartcatalog); read as CGS 1061C in the guide.
 
 ## Resolved
 
