@@ -1,5 +1,5 @@
 {
-  "about": "Every PlusBook listed as a Course Resource on floridacourserepo.com (portfolio rule, Ron, 2026-12-11). 'mapped' = the courses the book follows (its outcome map): listed with the plain summary. 'related' = other courses its content serves (course-match test, Tools/resources/APPROVAL_RULES.md): listed with 'Developed for <developedFor> with application to this course.' first. Checked and applied by plusbook_listings.py.",
+  "about": "Every PlusBook listed as a Course Resource on floridacourserepo.com (portfolio rule, Ron, 2026-12-11). 'mapped' = the courses the book follows (its outcome map): listed with the plain summary. 'related' = other courses its content serves (course-match test, Tools/resources/APPROVAL_RULES.md): listed with 'Developed for <developedFor> with application to this course.' first. A course may list several books (Ron, 2026-12-11: 'It is OK to have courses that are supported by multiple books.'). Checked and applied by plusbook_listings.py.",
   "excluded": {
     "HSEarthScience+": "a high-school book; floridacourserepo.com lists Florida's college courses (SCNS)"
   },

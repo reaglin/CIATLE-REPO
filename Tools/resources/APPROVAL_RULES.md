@@ -25,6 +25,26 @@ A website or YouTube video listed for a course. It may be:
 4. **Is it already listed?** (duplicate check)
 5. **Write the summary**, then list it for this course and any others it genuinely suits.
 
+## An organization's suggested listing is the default (Ron, 2026-12-11)
+
+Ron: *"if an organization requests a resource, the information entered should be the default for approval."*
+
+When the suggestion comes from an **organization** (a publisher, vendor, college, agency or nonprofit: its "Note to
+the reviewer" says so, or the link is on its own site) and it filled in the suggested **title**, **summary** or
+**other courses**, **approve with what it entered.** Steps 1–4 above still apply: look at the resource, check the
+course match, the always-reject list and duplicates. Change the entered text **only where a rule on this page
+requires it**, and change no more than that rule needs:
+
+- the summary must say **who offers it and what it costs**: add that sentence if it is missing; do not rewrite the rest;
+- a claim the page does not support, or marketing language ("the best", "leading"): remove that phrase only;
+- the length limits (title ≤ 200, summary 20–2000 characters), and plain text;
+- other courses: list every one that passes the course-match test; leave off only those that do not;
+- on another course than the one it was built for, the "Developed for … with application to this course." sentence
+  goes first (rule below).
+
+**Say in the decisions shown to Ron which entries were changed and why**; an unchanged entry needs no comment. A
+visitor who is not an organization still gets the ordinary handling: their suggestion is a starting point.
+
 ## Course match — the only relevance test
 
 **Reject only resources that do not match the course.** Judge against the course title and its curriculum
