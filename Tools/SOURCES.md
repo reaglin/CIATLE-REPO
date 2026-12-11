@@ -27281,3 +27281,42 @@ Ten requests waiting at the start (`CTS2312`, `CTS2312C`, `CTS2315`, `CTS2317C`,
 
 - **`CTS2376C` and `CTS2381` statewide titles name subjects their only carriers do not teach**; **`CTS2858` not found at Santa Fe**;
   **`CTS2317C` description names ISA Server and the SCNP exam**; **`CTS2322C` at 2 credits**: item 181.
+
+## Batch 301 — scheduled request check (Linux, Red Hat, Security+, CISSP, capstone), 2026-12-10
+
+Seven requests waiting at the start (`CTS3165`, `CTS3326C`, `CTS4121`, `CTS4337`, `CTS4348C`, `CTS4935`, `CTS5129`), none held;
+review_lookup matched `CTS4348C` by mentions in items 33, 43 and 175 (none a hold). **All seven written, validated (one expected warning:
+`CTS3326C` is a C course at Broward's published 48 hours), pushed and confirmed live**; none declined or held. `CTS3165` and `CTS4337` are
+limited-information guides; `CTS4935` is written as a capstone (experiential) guide. Base data sent for all seven (stateTitle, contact hours,
+titles; `CTS4348C` set to the catalogue's 4 credits; 7 updated). 0 guide requests and 0 career-path requests waiting at the end. Scripts:
+`scratchpad/b301/` (`g.py` writes the drafts, importing `b296/common.py`; `send_base.py [--push]`; `ssall.py` Simple Syllabus;
+`fetchall.py`, `fetch2.py`, `grep.py`, `links.py`, `exists.py`, `live.py`). Findings for Ron: `REVIEW_QUEUE.md` item 182.
+
+### Source register
+
+- ✅ **SCNS flat file** (`b299/rows.py`): one public carrier each — `CTS3165` USF 3 (eff 2011-03, **discontinued 2027-08-01**); `CTS4337` USF 3
+  (eff 2017-03, **discontinued 2027-08-01**); `CTS3326C` BC 3 (eff 2022-08); `CTS4348C` BC 3 (*Linux System Administrator*, statewide *UNIX
+  System Administration - Upper*); `CTS4121` UWF 3 (eff 2025-08); `CTS5129` UWF 3 (eff 2026-08-24); `CTS4935` SFC 3 (eff 2026-07-22, statewide
+  *Networking Capstone*).
+- ✅ **Broward** `catalog.broward.edu/course-descriptions/cts/` (⚠ prerequisites print AFTER each course's hours, not before): CTS3326C 3 cr,
+  48 h (32 + 16), prereq CTS1111C (C), RHCSA; CTS4348C *Red Hat System Administration 3*, **4 cr, 64 h** (32 + 32), $36 fee, prereq CTS1111C
+  (C), Ansible/RH294. Mirror `campusanswers.org/broward/courses/cts3326c`, `/cts4348c` agree.
+- ✅ **UWF** `catalog.uwf.edu/courseinformation/courses/cts/` (CTS 4121: three prerequisite routes, DoD wording, 80% pre-test; CTS 5129:
+  eight CISSP domains) and **Simple Syllabus `uwf`** CTS 4121 (Spring 2027 section 11492: topic list, BS/BSEE only) and CTS 5129 (section
+  12924: domain list).
+- ✅ **Santa Fe**: mirror `campusanswers.org/santafe/courses/cts4935` (3 cr, description, prereqs CGS4097, CNT4502, CNT4524, ISM3361;
+  Information Systems Technology B.A.S.) and **Simple Syllabus `sfcollege`** CTS 4935 (Spring 2027 online asynchronous, Jan 6 – May 1).
+  ❌ The mirror's source `catalog.sfcollege.edu/preview_course_nopop.php?catoid=26&coid=30195` answers 404 with an empty shell.
+- ❌ **USF**: `catalog.usf.edu` search and filter pages return **empty 202** (catoid 3 is current); CampusAnswers has no USF CTS pages (404);
+  Simple Syllabus `usf` no hits; web search found nothing.
+- ✅ **Outside links read**: redhat.com RHCSA (EX200 task list; RH124 + RH134 path); RH134 outline; `redhat.com/en/services/certifications`
+  (Ansible engineer = EX200 + **EX294 "Red Hat Certified Advanced System Administrator in Ansible"**; the old `/certification/rhce` URL
+  redirects here); `…/training/rh294-…` **redirects to AU294** *Red Hat Enterprise Linux Automation with Ansible*; docs.ansible.com;
+  comptia.org Security+ (**V8 recommended; V7 English retires 2027-06-11**); lpi.org Linux Essentials (2.0, 010-200; 010-160 until April
+  2027); isc2.org CISSP. Reused: TLCL, Linux+, NIST CSF, NICE, O*NET 15-1212/1244/1231, 11-3021. ❌ Not used: `public.cyber.mil/dod-8140/`
+  (redirects to a DoD sign-in), pmi.org (403).
+
+### Findings
+
+- **`CTS4348C` catalogue (4 cr, Ansible) vs state record (3 cr)**; **USF end dates**; **Broward 48 h on a C course**; **UWF's DoD wording**:
+  item 182.

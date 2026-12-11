@@ -27,9 +27,9 @@ continues around every one of them.
 | | Count |
 |---|---|
 | ⏳ **Awaiting a decision from Ron** | **94** |
-| Informational — recorded, no decision needed | 55 |
+| Informational — recorded, no decision needed | 57 |
 | ✅ Resolved | 31 |
-| **Total items** | **180** |
+| **Total items** | **182** |
 
 ---
 
@@ -132,7 +132,7 @@ continues around every one of them.
 | **143** | `STA3024` — one number, two subjects: Statistics II vs SAS programming (found 2026-11-23, batch 254) — **split candidate** |
 | **178** | 18 live CET/EET guides show raw `(cite index="…">…</cite>` markup (found 2026-12-10, batch 297) |
 
-### Informational — no decision needed (55)
+### Informational — no decision needed (57)
 
 | # | Item |
 |---|---|
@@ -191,6 +191,8 @@ continues around every one of them.
 | 177 | ℹ️ Batch 297 findings (informational, found 2026-12-10) |
 | 179 | ℹ️ Batch 298 findings (informational, found 2026-12-10) |
 | 180 | ℹ️ Batch 299 findings (informational, found 2026-12-10) |
+| 181 | ℹ️ Batch 300 findings (informational, found 2026-12-10) |
+| 182 | ℹ️ Batch 301 findings (informational, found 2026-12-10) |
 
 ### ✅ Resolved (31)
 
@@ -4669,6 +4671,23 @@ None blocks anything; points for Ron when convenient.
   (SCNP) exam. The guide says so and suggests asking which certification the course now targets.
 - **Valencia carries `CTS2322C` at 2 credits** (*Red Hat Enterprise Linux*; RHCSA-shaped), where `CTS2322` elsewhere is 3; the guide warns
   a transferring student.
+
+## 182. ℹ️ Batch 301 findings (informational, found 2026-12-10)
+
+None blocks anything; points for Ron when convenient.
+
+- **`CTS4348C` (Broward): the catalogue and the state record disagree.** SCNS: *Linux System Administrator*, 3 credits. Broward's current
+  catalogue: *Red Hat System Administration 3*, **4 credits, 64 hours** (32 + 32, $36 lab fee), an **Ansible automation** course aligned to
+  Red Hat RH294. The guide and the course record follow the catalogue (4 cr, 64 h) and say the state record says 3. It also means
+  `CTS4348C` (Ansible) and bare `CTS4348` (general UNIX/Linux administration at FIU, USF, UWF) are different courses under one SCNS subject;
+  both guides now point at each other. This gives item 33's "C nobody carries" class a real carrier for `CTS4348C`.
+- **USF's `CTS3165`, `CTS4337` (and `CTS4348`) carry an end date of 2027-08-01 in the state file**, and USF's catalogue refused automated
+  reads (empty 202s) as in batch 295. Both written as limited-information guides that tell the student to ask; if USF confirms they end,
+  set `isActive: false` after that date.
+- **Broward `CTS3326C` publishes 48 contact hours** (32 lecture + 16 lab) on a 3-credit C course; the validator's 60-hour warning was
+  overridden with the published figure.
+- **UWF `CTS4121`'s description quotes the DoD Information Assurance requirement in its older (8570-era) wording**; the guide tells
+  students to check the current DoD 8140 requirements. Not linked: `public.cyber.mil/dod-8140/` now redirects to a DoD sign-in.
 
 ## Resolved
 
