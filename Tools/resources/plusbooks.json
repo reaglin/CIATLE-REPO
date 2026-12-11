@@ -1,0 +1,147 @@
+{
+  "about": "Every PlusBook listed as a Course Resource on floridacourserepo.com (portfolio rule, Ron, 2026-12-11). 'mapped' = the courses the book follows (its outcome map): listed with the plain summary. 'related' = other courses its content serves (course-match test, Tools/resources/APPROVAL_RULES.md): listed with 'Developed for <developedFor> with application to this course.' first. Checked and applied by plusbook_listings.py.",
+  "excluded": {
+    "HSEarthScience+": "a high-school book; floridacourserepo.com lists Florida's college courses (SCNS)"
+  },
+  "retired": [
+    { "url": "https://apps.microsoft.com/detail/9mv608s7m9x6?hl=en-US&gl=US", "why": "Statistle's Store link under its old name; replaced by the Statistics+ listing (softwareplus.ai/statistle/)" }
+  ],
+  "books": [
+    {
+      "name": "PLC+", "repo": "PLCPlus", "url": "https://softwareplus.ai/plcplus/",
+      "title": "PLC+ — PLC programming textbook with simulated machines (Windows)",
+      "summary": "PLC+ is a PlusBook: an interactive textbook for Windows by Dr. Ron Eaglin (SoftwarePlus.ai), free on the Microsoft Store with nothing to buy. It teaches PLC programming from electrical and logic foundations through ladder logic, timers, counters, analog I/O, PID and Structured Text, and every program is run and checked on a simulated machine. It works offline and includes free tools for practice outside the lessons.",
+      "developedFor": "ETS1542C",
+      "mapped": ["ETS1542C", "ETS1542", "ETS2542C", "ETS2544C", "ETS1540"],
+      "related": ["EET1542", "EET2525C", "ETI2542C", "ETS1540C", "ETS1633", "ETS2542", "ETS2544", "ETS2633C", "ETS2673C", "ETS3543", "ETS3543C", "ETS3543L", "ETS4543C"]
+    },
+    {
+      "name": "Statistics+", "repo": "Statistle", "url": "https://softwareplus.ai/statistle/",
+      "title": "Statistics+ — probability and statistics textbook with a statistics Workbench (Windows)",
+      "summary": "Statistics+ is a PlusBook: an interactive textbook for Windows by Dr. Ron Eaglin (SoftwarePlus.ai), free on the Microsoft Store with no add-ons and no account. It covers probability and statistics for engineers and scientists, from descriptive statistics and distributions to confidence intervals, hypothesis tests and regression, with answers checked. Its Workbench runs each analysis on your own data and writes the matching Python and R code.",
+      "developedFor": "EGN3443",
+      "mapped": ["EGN3443", "STA2023", "STA3032"],
+      "related": ["EGN2400", "EGN2440", "EGS3441", "MAP3162", "STA1013", "STA2014", "STA2014C", "STA2023C", "STA2122", "STA2171", "STA3033", "STA3111", "STA4032"]
+    },
+    {
+      "name": "AppliedDatabase+", "repo": "AppliedDatabasePlus", "url": "https://softwareplus.ai/applieddatabase/",
+      "title": "AppliedDatabase+ — SQL and database design textbook with a real database inside (Windows)",
+      "summary": "AppliedDatabase+ is a PlusBook: an interactive textbook for Windows by Dr. Ron Eaglin (SoftwarePlus.ai), free on the Microsoft Store. It teaches relational databases by doing: SQL queries, joins and aggregates, database design, ER diagrams and normalization, run against a real SQLite database inside the program, with every answer checked.",
+      "developedFor": "COP4708",
+      "mapped": ["COP4708", "COP4709", "COP2700", "COP4710", "CTS2433", "CTS2445", "COP3703", "CGS1540"],
+      "related": ["CGS1540C", "CGS1543", "CGS2540", "CGS2540C", "CGS2541", "CGS2545C", "COP1700", "COP1700C", "COP1704C", "COP2071", "COP2071C", "COP2701", "COP2704", "COP2704C", "COP3540", "COP3710", "COP3718", "COP4703", "CTS1441", "CTS2433C", "CTS2440"]
+    },
+    {
+      "name": "PythonProgramming+", "repo": "PythonPlus", "url": "https://softwareplus.ai/python/",
+      "title": "PythonProgramming+ — Python programming textbook with Python built in (Windows)",
+      "summary": "PythonProgramming+ is a PlusBook: an interactive textbook for Windows by Dr. Ron Eaglin (SoftwarePlus.ai), free on the Microsoft Store. It teaches programming in a real Python inside the program, from a first program through functions, data structures, files and objects to NumPy, plotting and an introduction to machine learning; code is run, checked and stepped through line by line.",
+      "developedFor": "EGN3214",
+      "mapped": ["EGN3214", "COP1000", "COP2034", "COP2047", "COP1047C"],
+      "related": ["CGS3465", "COP1000C", "COP1044", "COP2000", "COP2034C", "COP2047C", "COP2080", "COP2271", "COP2271L", "COP2273", "COP3035C", "COP3045", "COP4045"]
+    },
+    {
+      "name": "DataStructures+", "repo": "DataStructuresPlus", "url": "https://softwareplus.ai/datastructures/",
+      "title": "DataStructures+ — data structures textbook in Python and JavaScript (Windows)",
+      "summary": "DataStructures+ is a PlusBook: an interactive textbook for Windows by Dr. Ron Eaglin (SoftwarePlus.ai), free on the Microsoft Store with nothing to buy. It covers data structures and algorithms in Python or JavaScript: lists, stacks, queues, linked lists, trees, heaps, hash tables, graphs, sorting and searching, with the structures your code builds drawn as nodes and arrows and every exercise checked.",
+      "developedFor": "COP3530",
+      "mapped": ["COP3530", "COP3538", "COP2535", "COP3375", "COP3410C", "COP3415", "COP4530"],
+      "related": ["COP1411", "COP2535C", "COP3375C", "COP3410", "COP3530C", "COP4530C", "COP4538"]
+    },
+    {
+      "name": "WebDevelopment+", "repo": "WebDevelopmentPlus", "url": "https://softwareplus.ai/webdevelopment/",
+      "title": "WebDevelopment+ — web development textbook with a live page and checks (Windows)",
+      "summary": "WebDevelopment+ is a PlusBook: an interactive textbook for Windows by Dr. Ron Eaglin (SoftwarePlus.ai), free on the Microsoft Store. It teaches building for the web, HTML, CSS, JavaScript and data-driven web applications, with your page shown live as you type and checked in a real browser engine.",
+      "developedFor": "COP4813",
+      "mapped": ["COP4813", "COP4834"],
+      "related": ["CGS2821", "CGS2822", "CGS3850", "COP2801", "COP2803", "COP2822", "COP2822C", "COP2830", "COP2833", "COP2840", "COP2842", "COP2844", "COP3813", "COP3813C", "COP3834", "COP4808", "COP4864"]
+    },
+    {
+      "name": "CollegeAlgebra+", "repo": "CollegeAlgebraPlus", "url": "https://softwareplus.ai/collegealgebra/",
+      "title": "CollegeAlgebra+ — college algebra textbook with your working checked (Windows)",
+      "summary": "CollegeAlgebra+ is a PlusBook: an interactive textbook for Windows by Dr. Ron Eaglin (SoftwarePlus.ai), free on the Microsoft Store. It runs from the arithmetic algebra is built on to the end of a first college algebra course: answers are typed as on a calculator and checked by value and form, your working is checked line by line, and a grapher is always beside you.",
+      "developedFor": "MAC1105",
+      "mapped": ["MAC1105", "MAT1033", "MAT0018", "MAT0028", "MAT0022"],
+      "related": ["MAC1000", "MAC1101C", "MAC1105C", "MAC1105L", "MAC1106", "MAC1140", "MAT0018C", "MAT0022C", "MAT0028C", "MAT0055", "MAT0056", "MAT0057", "MAT1032", "MAT1033C", "MAT1033L", "MAT1034"]
+    },
+    {
+      "name": "HumanAnatomy+", "repo": "HumanAnatomyPlus", "url": "https://softwareplus.ai/anatomy/",
+      "title": "HumanAnatomy+ — anatomy and physiology textbook with an atlas and 3D body (Windows)",
+      "summary": "HumanAnatomy+ is a PlusBook: an interactive textbook for Windows by Dr. Ron Eaglin (SoftwarePlus.ai) on the Microsoft Store. Part I is free; Part II, The Body's Systems at Work, is a $14.99 in-app purchase. It teaches human anatomy and physiology by looking, naming and trying: labelled figures and slides, an anatomy atlas, a 3D skeleton and muscles, flashcards, names checked fairly, and simulated physiology experiments.",
+      "developedFor": "BSC1085C",
+      "mapped": ["BSC1085C", "BSC1085", "BSC1085L", "BSC1086C", "BSC1086", "BSC1086L"],
+      "related": ["BSC1080", "BSC1080L", "BSC1083", "BSC1084C", "BSC1092", "BSC2084C", "BSC2085", "BSC2085C", "BSC2085L", "BSC2086", "BSC2086C", "BSC2086L", "BSC2093C", "BSC2094C"]
+    },
+    {
+      "name": "GeneralChemistry+", "repo": "GeneralChemistryPlus", "url": "https://softwareplus.ai/chemistry/",
+      "title": "GeneralChemistry+ — general chemistry I and II textbook with labs (Windows)",
+      "summary": "GeneralChemistry+ is a PlusBook: an interactive textbook for Windows by Dr. Ron Eaglin (SoftwarePlus.ai) on the Microsoft Store. Part I, Atoms, Molecules and Reactions, is free; Part II is a $14.99 in-app purchase. It covers General Chemistry I and II and their labs: chemistry typed plainly, answers checked with their units and significant figures, and your working checked line by line.",
+      "developedFor": "CHM2045",
+      "mapped": ["CHM2045", "CHM2045C", "CHM2045L", "CHM2046", "CHM2046C", "CHM2046L"],
+      "related": ["CHM1040", "CHM1041", "CHM1045", "CHM1045C", "CHM1045L", "CHM1046", "CHM1046C", "CHM1046L", "CHM2032", "CHM2047", "CHM2047L", "CHM2050", "CHM2051", "CHM2095", "CHM2096", "CHM2097"]
+    },
+    {
+      "name": "Accounting+", "repo": "AccountingPlus", "url": "https://softwareplus.ai/accounting/",
+      "title": "Accounting+ — financial and managerial accounting textbook, checked as you work (Windows)",
+      "summary": "Accounting+ is a PlusBook: an interactive textbook for Windows by Dr. Ron Eaglin (SoftwarePlus.ai) on the Microsoft Store. Part I, Financial Accounting, is free; Part II, Managerial Accounting, is a $14.99 in-app purchase. Journal entries are checked line by line with each mistake named and posted to T-accounts and the trial balance; statements, costing, budgets and variances are checked; it has three practice sets and four free tools (loan, depreciation, break-even, ratios).",
+      "developedFor": "ACG2021",
+      "mapped": ["ACG2021", "ACG2071"],
+      "related": ["ACG1001", "ACG2001", "ACG2011", "ACG2021C", "ACG2021L", "ACG2022", "ACG2071C", "ACG2071L", "APA1111", "APA1111C"]
+    },
+    {
+      "name": "MusicTheory+", "repo": "MusicTheoryPlus", "url": "https://softwareplus.ai/musictheory/",
+      "title": "MusicTheory+ — music theory and ear training textbook (Windows)",
+      "summary": "MusicTheory+ is a PlusBook: an interactive textbook for Windows by Dr. Ron Eaglin (SoftwarePlus.ai) on the Microsoft Store. Part I is free; Part II, Harmony in Motion, is a $14.99 in-app purchase. It teaches music theory and aural skills by writing, hearing and checking: notes, scales, chords and four-part writing on the staff, played back and checked against the rules with each mistake named, and ear training and sight singing.",
+      "developedFor": "MUT1111",
+      "mapped": ["MUT1111", "MUT1112", "MUT1241", "MUT1242"],
+      "related": ["MUT1003", "MUT1011", "MUT1011C", "MUT1111C", "MUT1112C", "MUT1121", "MUT1122", "MUT1221", "MUT1222", "MUT1241C", "MUT1241L", "MUT1242C", "MUT1242L"]
+    },
+    {
+      "name": "CollegeCalculus+", "repo": "CollegeCalculusPlus", "url": "https://softwareplus.ai/collegecalculus/",
+      "title": "CollegeCalculus+ — Calculus I–III and differential equations textbook (Windows)",
+      "summary": "CollegeCalculus+ is a PlusBook: an interactive textbook for Windows by Dr. Ron Eaglin (SoftwarePlus.ai) for the Microsoft Store. Part I, Limits, Derivatives and Integrals, is free; Parts II, III and IV are each a $14.99 in-app purchase. It covers Calculus I, II and III and differential equations: derivatives, integrals, series, several variables and differential equations typed as on a calculator, checked by value and form, with your working checked line by line.",
+      "developedFor": "MAC2311",
+      "mapped": ["MAC2311", "MAC2312", "MAC2313", "MAP2302", "MAC2281", "MAC2282", "MAC2283"],
+      "related": ["MAC1281", "MAC1311", "MAC2233", "MAC2241", "MAC2242", "MAC2311C", "MAC2311L", "MAC2312C", "MAC2312L", "MAC2313C", "MAC2313L", "MAP2302C"]
+    },
+    {
+      "name": "Physics+", "repo": "PhysicsPlus", "url": "https://softwareplus.ai/physics/",
+      "title": "Physics+ — introductory college physics textbook with labs (Windows)",
+      "summary": "Physics+ is a PlusBook: an interactive textbook for Windows by Dr. Ron Eaglin (SoftwarePlus.ai) for the Microsoft Store. Parts I and III are free; Parts II and IV are each a $14.99 in-app purchase. It covers introductory college physics and its labs, algebra- and calculus-based: answers with units checked, symbolic answers checked for their units first, vectors, free-body diagrams you draw, and your working checked line by line.",
+      "developedFor": "PHY1053C",
+      "mapped": ["PHY1053C", "PHY1053", "PHY1053L", "PHY1054C", "PHY1054", "PHY1054L", "PHY2048", "PHY2048C", "PHY2048L", "PHY2049", "PHY2049C", "PHY2049L"],
+      "related": ["PHY2053", "PHY2053C", "PHY2053L", "PHY2054", "PHY2054C", "PHY2054L"]
+    },
+    {
+      "name": "Circuits+", "repo": "CircuitsPlus", "url": "https://softwareplus.ai/circuits/",
+      "title": "Circuits+ — DC and AC circuits textbook with a circuit bench (Windows)",
+      "summary": "Circuits+ is a PlusBook: an interactive textbook for Windows by Dr. Ron Eaglin (SoftwarePlus.ai) for the Microsoft Store. Parts I and II are free; Part III is a $14.99 in-app purchase. It covers DC and AC circuits and their labs: values typed as technicians write them, your working checked line by line, color codes and schematics read, and a circuit bench with a supply and a multimeter for measuring and finding faults.",
+      "developedFor": "EET1015C",
+      "mapped": ["EET1015C", "EET1011"],
+      "related": ["EET1005C", "EET1011C", "EET1013C", "EET1015", "EET1021", "EET1021C", "EET1025", "EET1025C", "EET1033C", "EET1035C", "EET1036C", "EET1037C", "EET2035", "EET2035C", "EET2036C", "EEV0811C", "EEV0812C"]
+    },
+    {
+      "name": "Instrumentation+", "repo": "InstrumentationPlus", "url": "https://softwareplus.ai/instrumentation/",
+      "title": "Instrumentation+ — metrology, measurement and instrumentation textbook (Windows)",
+      "summary": "Instrumentation+ is a PlusBook: an interactive textbook for Windows by Dr. Ron Eaglin (SoftwarePlus.ai) for the Microsoft Store; the whole book is free. It covers metrology, measurement and instrumentation: calipers, micrometers, indicators and height gauges drawn to read and set, with each misreading named; gauge blocks, tolerances, fits and uncertainty budgets checked line by line.",
+      "developedFor": "ETM1010C",
+      "mapped": ["ETM1010C", "ETS4502C", "ETI1852C", "ETI2121C", "ETM1010", "ETI1151", "ETI2151C", "ETI1152C"],
+      "related": ["EET1205C", "EET1205L", "ETI1010C", "ETI2415C", "ETM2010C", "ETS1520", "ETS1520C", "ETS2520", "ETS2520C"]
+    },
+    {
+      "name": "Robotics+", "repo": "RoboticsPlus", "url": "https://softwareplus.ai/robotics/",
+      "title": "Robotics+ — industrial robotics textbook with a 3D robot cell (Windows)",
+      "summary": "Robotics+ is a PlusBook: an interactive textbook for Windows by Dr. Ron Eaglin (SoftwarePlus.ai) for the Microsoft Store; the whole book is free. It has a 3D robot cell inside: robot programs run in the cell and are checked by running them, with the teach pendant, frames and kinematics, robot safety, industrial applications, and a small programmable robot.",
+      "developedFor": "ETS1603C",
+      "mapped": ["ETS1603C", "ETS2540C", "ETS2604", "ETS2604C", "ETS2604L", "ETS2606C", "ETS1633C", "ETS2676"],
+      "related": ["ETS1540", "ETS1540C", "ETS1603", "ETS2633C"]
+    },
+    {
+      "name": "ManufacturingFundamentals+", "repo": "ManufacturingFundamentalsPlus", "url": "https://softwareplus.ai/manufacturing/",
+      "title": "ManufacturingFundamentals+ — manufacturing fundamentals textbook (Windows)",
+      "summary": "ManufacturingFundamentals+ is a PlusBook: an interactive textbook for Windows by Dr. Ron Eaglin (SoftwarePlus.ai) for the Microsoft Store; the whole book is free. It covers the fundamentals of manufacturing: workplace safety with a lockout bench and plant walks, reading prints and CAD with the book's own sketcher, materials and processes with a CNC backplot, and additive manufacturing with a teaching slicer.",
+      "developedFor": "ETI1420",
+      "mapped": ["ETI1420", "ETI1420C", "ETI1411", "ETI1701", "ETI1701C", "ETI1700", "ETI1710", "ETI1720C", "ETI1830C", "ETI2411", "ETI2411C", "ETI2420", "ETD1100", "ETD1103C", "ETD1320", "ETD1320C", "ETD2320", "ETD2320C", "ETD2364C", "ETD2371", "ETD2371C", "ETD2372", "ETD2372C", "EGN1110C", "EGN1111C"],
+      "related": ["ETD1100C", "ETD1102", "ETI1002C", "ETI1832C", "ETI2411L"]
+    }
+  ]
+}

@@ -306,6 +306,24 @@ Ron: *"Yes, lets do 1 and 2."*
 | 16.3 | ⚠️ **Built 2026-12-02, not deployed** (Ron: with the next site additions). The header's visitor figure had vanished: with the scraper's days gone and only touched pages counted, the last 7 days fell under the public minimum of 100 (2 Dec: about 86 visitor-days), so it hid itself. Ron, 2026-12-02: *"Use 1"* — on a week below the minimum the header shows the last 30 days instead ("556 visitors in the last 13 days" while counting is younger than 30 days) and links to `/visitors?days=30`; the 7-day figure returns by itself once a week reaches 100. `/admin/visitors` says which the public sees. Test added to `VisitCounterTests`; 87 tests green | ⚠ After the deploy: the header on any public page shows a visitor figure again, and its link opens the matching range on `/visitors` |
 | 16.4 | ⚠️ **Built 2026-12-02, not deployed.** Guide requests are worked **every morning at 4 AM Eastern** by the Task Scheduler task "FCR check-requests (daily 4 AM)" on Ron's computer (`Tools\check_requests.ps1 -Unattended`: no questions; held requests are left for `decide-requests.cmd`). Ron, 2026-12-02: *"We can also note on the site that requests are processed daily at 4AM EST."* The "updated weekly" wording on `/queue/guides`, `/request-guide`, the home page and the Request Guide button now says so ("4 AM Eastern time", right in summer too). Resource suggestions keep their "weekly" wording (a separate loop). Ron: deploy with the next site additions | ⚠ After the deploy: those pages say 4 AM Eastern; the first mornings' reports appear in `Tools\logs\` |
 
+## Phase 17 — Every PlusBook a Course Resource (Ron, 2026-12-11)
+
+Ron, 2026-12-11: *"The PlusBooks are resources for a large number of courses in the FloridaCourseRepo.com - these should be
+added in every case as a resource on the site whenever they can be used as a resource."* A portfolio rule, checked regularly.
+His answers the same day: link each book's **softwareplus.ai page**; **all PlusBooks now**, released or not; the courses in each
+book's **outcome map plus related catalog courses** (those open *"Developed for <course> with application to this course"*,
+`Tools/resources/APPROVAL_RULES.md`); checked **at every release, by a script, and on a schedule**. No server change: the
+listings go through `POST /api/v1/resources` (`Tools/RESOURCE_API.md`).
+
+| # | Task | Done when |
+|---|---|---|
+| 17.1 | ⚠️ **Done 2026-12-11.** `Tools/resources/plusbooks.json`: 17 books (HSEarthScience+ left out, a high-school book), each with its page, title, a summary that says who offers it and what is free or $14.99, `mapped` (its outcome map; ManufacturingFundamentals+ from its softwareplus.ai page, no repo here) and `related` courses chosen from the catalog by subject and level (undergraduate and developmental, the same core topics) | Ron: read the list of related courses and say any to drop or add |
+| 17.2 | ⚠️ **Done 2026-12-11.** `Tools/resources/plusbook_listings.py` `check` (read-only: gaps, outcome-map courses missing from the list, PlusBook repos with no entry, retired links still active; exit 1 on a gap; `--report` writes `Tools/logs/plusbook-listings-<date>.txt`) and `apply` (`--book`, `--dry-run`) | — |
+| 17.3 | ⚠️ **Done 2026-12-11.** **321 listings live**: every book on its 12–30 courses; `check` reports no gaps. Statistle's two old listings (its Store link, old name, on EGN3443 and EGS3441) marked removed, replaced by Statistics+ | Ron: look at a course's Resources page, e.g. `/courses/ets2673c/resources` |
+| 17.4 | ⚠️ **Done 2026-12-11.** The monthly check: Task Scheduler task **"FCR PlusBook listings (monthly)"**, 1st of the month 5 AM, runs `Tools/check_plusbook_listings.ps1` (Windows PowerShell; read-only); test run returned 0 and wrote the report | — |
+| 17.5 | ⚠️ **Done 2026-12-11.** Every release: `plusbook-release` skill, go-live step 7 (`..\.claude\skills\plusbook-release\references\go-live.md`) | — |
+| 17.6 | ⚠️ **Found 2026-12-11, not changed.** Task 16.4's "FCR check-requests (daily 4 AM)" returned **0x80070002 (file not found)** on its last run (2026-12-11 4:00): it starts `pwsh.exe`, a Microsoft Store app alias that Task Scheduler cannot start. The new task in 17.4 uses `C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe` and runs | Ron: say whether to point 16.4's task at Windows PowerShell or the full pwsh path |
+
 ---
 
 ## Open questions for Ron

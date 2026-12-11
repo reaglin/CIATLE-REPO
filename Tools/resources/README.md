@@ -9,6 +9,7 @@ links suggested by visitors and vendors on a course's Resources page.
 | `APPROVAL_RULES.md` | **what to approve and reject** (Ron's rules; draft) |
 | `../RESOURCE_API.md` | the API contract: endpoints, payloads, error codes |
 | `review_resources.log` | append-only record of everything this client did |
+| `plusbooks.json` · `plusbook_listings.py` | **every PlusBook listed on every course it serves** (portfolio rule, Ron, 2026-12-11; plan Phase 17): `check` (read-only, monthly by Task Scheduler via `../check_plusbook_listings.ps1`) and `apply`. A PlusBook suggested through the queue is judged as any resource; the curated list is these two files |
 
 The `/resources` skill drives the whole loop in a Claude Code session started in `Tools/`.
 
