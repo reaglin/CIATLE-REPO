@@ -2887,7 +2887,6 @@ GLY4244C,BIOGEOCHEMISTRY,1,queued,999,2026-09-04T01:12:12Z,,,"UWF build 2026-09-
 INP3004C,INDUSTRIAL PSYCHOLOGY,1,queued,999,2026-09-04T01:12:12Z,,,"HELD batch 178 - inventory carries the C suffix but UWF and FIU both carry INP3004 (no C). Subject is NOT in doubt (industrial/organisational psychology, consistent at both). Third instance of the same class problem after TPA3230C and COP3014C. See REVIEW_QUEUE item 28, which asks for one decision covering all three."
 STA3162C,APPLIED STATISTICS,1,queued,999,2026-09-04T01:12:13Z,,,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 TPA3230C,COSTUME DESIGN,1,queued,999,2026-09-04T01:12:12Z,,,HELD for Ron - batch 173. THREE subjects under one number: UWF TPA3230 = Costume Construction; FGCU TPA3230 = Costume Design; FIU TPA3230 = Costume History; FSU TPA3230 = Costuming I (sewing). Also NO institution carries the C suffix. Statewide title (Costume Design) matches only the FGCU minority reading. See REVIEW_QUEUE item 25.
-CTS4348C,LINUX ADMINISTRATION,1,pushed,999,2026-09-04T01:12:12Z,2026-12-11T01:06:26Z,2026-12-11T01:07:18Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 BCN3731C,CONSTRUCTION SAFETY,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T09:53:10Z,2026-09-15T09:53:29Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 BCN4564,CONSTRUCTION MECHANICS II,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T09:53:10Z,2026-09-15T09:53:29Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 CAI4525C,ARTIFICIAL INTELLIGENCE SYSTEMS AUTOMATION,1,pushed,999,2026-12-09T18:51:23Z,2026-12-09T18:51:22Z,2026-12-09T18:51:35Z,(added by reconcile from orphan draft)
@@ -2905,6 +2904,7 @@ CTS2301C,LINUX FUNDAMENTALS,1,pushed,999,2026-12-10T22:56:22Z,2026-12-10T22:55:4
 CTS2312C,CLOUD SECURITY,1,pushed,999,2026-12-10T23:07:54Z,2026-12-10T23:07:22Z,2026-12-10T23:07:58Z,(added by reconcile from orphan draft)
 CTS2317C,ADVANCED NETWORKING SECURITY,1,pushed,999,2026-12-10T23:07:54Z,2026-12-10T23:07:22Z,2026-12-10T23:07:58Z,(added by reconcile from orphan draft)
 CTS2371C,VIRTUAL INFRASTRUCTURE: DEPLOYMENT - SECURITY AND ANALYSIS,1,pushed,999,2026-12-10T23:07:54Z,2026-12-10T23:07:22Z,2026-12-10T23:07:58Z,(added by reconcile from orphan draft)
+CTS4348C,LINUX ADMINISTRATION,1,pushed,999,2026-09-04T01:12:12Z,2026-12-11T01:06:26Z,2026-12-11T01:07:18Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 DIG2040C,HISTORY OF VIDEO GAMES,1,pushed,999,2026-11-24T22:55:39Z,2026-11-24T22:45:19Z,2026-11-24T22:56:05Z,(added by reconcile from orphan draft)
 EEL3004C,LINEAR CIRCUITS I,1,pushed,999,2026-11-21T22:42:53Z,2026-11-21T22:42:21Z,2026-11-21T22:42:59Z,(added by reconcile from orphan draft)
 EEL4242C,POWER ELECTRONIC CIRCUITS,1,pushed,999,2026-11-21T22:14:20Z,2026-11-21T22:14:15Z,2026-11-21T22:14:23Z,(added by reconcile from orphan draft)
@@ -2938,12 +2938,9 @@ TPA4045C,COSTUME DESIGN I,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T21:38:44Z
 TPA4077C,SCENE PAINTING,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T21:38:44Z,2026-09-15T21:39:11Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 TTE3004C,TRANSPORTATION ENGINEERING,1,pushed,999,2026-09-04T01:12:12Z,2026-09-12T02:27:38Z,2026-09-12T02:27:51Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 COM4564C,SOCIAL MEDIA MANAGEMENT,1,skipped,999,2026-09-04T01:12:12Z,,,"No PUBLIC carrier: only carrier is Keiser (private), and the public-institution scope rule applies. Guide written at the bare number COM4564 (UWF), same statewide title and description."
-CTS3165,Linux Essentials,,pushed,1000,2026-12-11T01:06:56Z,2026-12-11T01:06:26Z,2026-12-11T01:07:18Z,(added by reconcile from orphan draft)
-CTS3326C,Red Hat System Administration 2,,pushed,1000,2026-12-11T01:06:56Z,2026-12-11T01:06:26Z,2026-12-11T01:07:19Z,(added by reconcile from orphan draft)
-CTS4121,Information Technology Applications in CompTIA Security+,,pushed,1000,2026-12-11T01:06:56Z,2026-12-11T01:06:26Z,2026-12-11T01:07:19Z,(added by reconcile from orphan draft)
-CTS4337,Linux Workstations System Administration for IT,,pushed,1000,2026-12-11T01:06:56Z,2026-12-11T01:06:26Z,2026-12-11T01:07:19Z,(added by reconcile from orphan draft)
-CTS4935,Networking and Security Capstone Project,,pushed,1000,2026-12-11T01:06:56Z,2026-12-11T01:06:26Z,2026-12-11T01:07:19Z,(added by reconcile from orphan draft)
-CTS5129,Certified Information Systems Security Professional (CISSP),,pushed,1000,2026-12-11T01:06:56Z,2026-12-11T01:06:26Z,2026-12-11T01:07:19Z,(added by reconcile from orphan draft)
+EEE3308,EEE3308: Electronic Circuits (Microelectronics I),,pushed,1000,2026-12-13T09:09:34Z,2026-12-13T09:08:43Z,2026-12-13T09:10:13Z,(added by reconcile from orphan draft)
+EEL4248,EEL4248: Fundamentals of RF and Power Electronic Devices,,pushed,1000,2026-12-13T09:09:35Z,2026-12-13T09:08:43Z,2026-12-13T09:10:13Z,(added by reconcile from orphan draft)
+PCB3090,PCB3090: Conducting Science with Integrity,,pushed,1000,2026-12-13T09:09:54Z,2026-12-13T09:08:43Z,2026-12-13T09:10:13Z,(added by reconcile from orphan draft)
 ACG2021,Principles of Financial Accounting,,pushed,1000,2026-10-01T21:24:02Z,2026-10-01T21:23:56Z,2026-10-01T21:24:10Z,(added by reconcile from orphan draft)
 ACG2061,Computers and Accounting,,pushed,1000,2026-11-24T22:55:33Z,2026-11-24T22:54:31Z,2026-11-24T22:56:06Z,(added by reconcile from orphan draft)
 ACG2071,Managerial Accounting,,pushed,1000,2026-11-22T16:43:31Z,2026-11-22T16:43:10Z,2026-11-22T16:43:39Z,(added by reconcile from orphan draft)
@@ -3126,7 +3123,13 @@ CTS2433,SQL Programming (MS Database Design and Implementation),,pushed,1000,202
 CTS2445,SQL Programming,,pushed,1000,2026-12-01T13:45:41Z,2026-12-01T13:45:40Z,2026-12-01T13:45:45Z,(added by reconcile from orphan draft)
 CTS2664,CCNA Security / Router and Switch Security,,pushed,1000,2026-12-10T20:47:13Z,2026-12-10T20:46:43Z,2026-12-10T20:47:25Z,(added by reconcile from orphan draft)
 CTS2858,Internet Security,,pushed,1000,2026-12-10T23:07:54Z,2026-12-10T23:07:22Z,2026-12-10T23:08:00Z,(added by reconcile from orphan draft)
+CTS3165,Linux Essentials,,pushed,1000,2026-12-11T01:06:56Z,2026-12-11T01:06:26Z,2026-12-11T01:07:18Z,(added by reconcile from orphan draft)
+CTS3326C,Red Hat System Administration 2,,pushed,1000,2026-12-11T01:06:56Z,2026-12-11T01:06:26Z,2026-12-11T01:07:19Z,(added by reconcile from orphan draft)
+CTS4121,Information Technology Applications in CompTIA Security+,,pushed,1000,2026-12-11T01:06:56Z,2026-12-11T01:06:26Z,2026-12-11T01:07:19Z,(added by reconcile from orphan draft)
+CTS4337,Linux Workstations System Administration for IT,,pushed,1000,2026-12-11T01:06:56Z,2026-12-11T01:06:26Z,2026-12-11T01:07:19Z,(added by reconcile from orphan draft)
 CTS4348,UNIX / Linux System Administration (CTS4348),,pushed,1000,2026-12-10T18:34:53Z,2026-12-10T18:34:34Z,2026-12-10T18:34:56Z,(added by reconcile from orphan draft)
+CTS4935,Networking and Security Capstone Project,,pushed,1000,2026-12-11T01:06:56Z,2026-12-11T01:06:26Z,2026-12-11T01:07:19Z,(added by reconcile from orphan draft)
+CTS5129,Certified Information Systems Security Professional (CISSP),,pushed,1000,2026-12-11T01:06:56Z,2026-12-11T01:06:26Z,2026-12-11T01:07:19Z,(added by reconcile from orphan draft)
 ECH3702,Instrument Systems I,,pushed,1000,2026-11-21T23:13:09Z,2026-11-21T23:13:01Z,2026-11-21T23:13:11Z,(added by reconcile from orphan draft)
 ECH4714,Chemical Process Safety,,pushed,1000,2026-09-18T12:05:02Z,2026-09-18T12:04:50Z,2026-09-18T12:05:06Z,(added by reconcile from orphan draft)
 ECP3524,The Economics of Religion,,pushed,1000,2026-11-02T18:57:30Z,2026-11-02T18:57:08Z,2026-11-02T19:07:36Z,(added by reconcile from orphan draft)

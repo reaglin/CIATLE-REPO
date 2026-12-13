@@ -27,9 +27,9 @@ continues around every one of them.
 | | Count |
 |---|---|
 | ⏳ **Awaiting a decision from Ron** | **94** |
-| Informational — recorded, no decision needed | 57 |
+| Informational — recorded, no decision needed | 58 |
 | ✅ Resolved | 31 |
-| **Total items** | **182** |
+| **Total items** | **183** |
 
 ---
 
@@ -132,7 +132,7 @@ continues around every one of them.
 | **143** | `STA3024` — one number, two subjects: Statistics II vs SAS programming (found 2026-11-23, batch 254) — **split candidate** |
 | **178** | 18 live CET/EET guides show raw `(cite index="…">…</cite>` markup (found 2026-12-10, batch 297) |
 
-### Informational — no decision needed (57)
+### Informational — no decision needed (58)
 
 | # | Item |
 |---|---|
@@ -193,6 +193,7 @@ continues around every one of them.
 | 180 | ℹ️ Batch 299 findings (informational, found 2026-12-10) |
 | 181 | ℹ️ Batch 300 findings (informational, found 2026-12-10) |
 | 182 | ℹ️ Batch 301 findings (informational, found 2026-12-10) |
+| 183 | ℹ️ Batch 302 findings (informational, found 2026-12-13) |
 
 ### ✅ Resolved (31)
 
@@ -4688,6 +4689,23 @@ None blocks anything; points for Ron when convenient.
   overridden with the published figure.
 - **UWF `CTS4121`'s description quotes the DoD Information Assurance requirement in its older (8570-era) wording**; the guide tells
   students to check the current DoD 8140 requirements. Not linked: `public.cyber.mil/dod-8140/` now redirects to a DoD sign-in.
+
+## 183. ℹ️ Batch 302 findings (informational, found 2026-12-13)
+
+None blocks anything; points for Ron when convenient.
+
+- **Corrected a live guide: `EEE3308C` said UF carries it at 3 credits; it is 4** (SCNS effective 2022-08, UF's catalogue, and UF's
+  Fall 2025 syllabus all say 4). Republished as v1.1 (4 cr, 75 h derived), the "credit difference" warning replaced by the 2026-09-17
+  packaging rule (lecture + lab = combined course), and a link to the new bare `EEE3308` guide. Course record set to 4 cr.
+- **`EEE3308` at Florida Poly may be the SECOND electronics course.** Its 2018–19 BSEE sheet lists *EEE 3308 Transistor Circuit Design*
+  as a program elective with prerequisite `EEE 3304C` Analog Electronics; at UNF and UWF `EEE3308` is the first electronics course. The
+  guide says so and that the record is old (Florida Poly's current Acalog still returns empty 202s).
+- **`PCB3090` (UNF) is in the state file (effective 2025-08) but in neither UNF's 2025–26 nor 2026–27 course list** (UNF's catalogue API,
+  below); only a Spring 2026 syllabus with seven outcomes is public. Written as a limited-information guide.
+- **UF prints `EEE 3396` (no `C`) for Solid-State Electronic Devices while `EEL 4248` and others still name `EEE 3396C`.** The live guide is
+  `EEE3396C`; the `EEL4248` guide says they are the same course.
+- **Source found: UNF's catalogue has a JSON API** — `webappsapi.unf.edu/cascade/api/v1/catalog/GetCourses/course?year=2026-2027` (every
+  undergraduate and graduate course with prerequisite and description). This ends the "no route to a UNF description" note in earlier batches of `SOURCES.md`.
 
 ## Resolved
 

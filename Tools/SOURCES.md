@@ -27320,3 +27320,43 @@ titles; `CTS4348C` set to the catalogue's 4 credits; 7 updated). 0 guide request
 
 - **`CTS4348C` catalogue (4 cr, Ansible) vs state record (3 cr)**; **USF end dates**; **Broward 48 h on a C course**; **UWF's DoD wording**:
   item 182.
+
+---
+
+## Batch 302 — scheduled request check (RF/power devices, electronic circuits, research integrity), 2026-12-13
+
+Three requests waiting at the start (`EEL4248`, `EEE3308`, `PCB3090`), none held; review_lookup matched `EEE3308` by mentions only (split
+family, item 133), not a hold. **All three written, validated clean, pushed and confirmed live**; none declined or held. `EEL4248` and
+`PCB3090` are limited-information guides. **Also corrected the live `EEE3308C` guide to v1.1** (UF carries it at 4 credits, not 3). Base data
+sent for all four (4 updated). 0 guide requests and 0 career-path requests waiting at the end. Scripts: `scratchpad/b302/` (`g.py` writes the
+drafts, importing `b296/common.py`; `fix_eee3308c.py`; `send_base.py [--push]`; `ssall.py`, `dump.py` Simple Syllabus; `unf.py`, `unfapi.py`
+UNF catalogue API; `fetchall.py`, `probe.py`, `pdfgrep.py`, `docx.py`, `links.py`, `grep.py`, `ctx.py`, `live.py`, `check.py`). Findings for
+Ron: `REVIEW_QUEUE.md` item 183.
+
+### Source register
+
+- ✅ **SCNS flat file** (`b299/rows.py`): `EEL4248` UF 3 (eff 2019-01); `EEE3308` UNF *Microelectronics* 3 (changed 2026-08), UWF *Electronic
+  Circuits 1* 3, FLPOLY *Transistor Circuit Design* 3 (eff 2014), statewide *Electronic Circuits*; `EEE3308L` UWF 1; **`EEE3308C` UF 4**
+  (eff 2022-08); `PCB3090` UNF 3 (eff 2025-08), statewide *Conducting Science with Integrity*.
+- ✅ **UF** `catalog.ufl.edu/UGRD/courses/electrical_and_computer_engineering/`: EEL 4248 one-sentence description, prereq EEE 3396C; EEE 3308C
+  4 cr; EEE 3396 printed without the C; EEE 4373 RF Integrated Circuits 1. **UF ECE syllabi** `ece.ufl.edu/academics/course-syllabi` →
+  `SyllabusEEE3308CF25.docx` (4 credit hours; Sedra/Smith 7th/8th; lecture MWF 50 min + lab). No EEL 4248 syllabus listed; the 2023
+  technical-electives page now 404s.
+- ✅ **UWF** `catalog.uwf.edu/courseinformation/courses/eee/`: EEE 3308 / 3308L reciprocal concurrency, C or better, EEL 3304 exclusion.
+- ✅✅ **UNF catalogue API (new)**: `webappsapi.unf.edu/cascade/api/v1/catalog/GetCourses/course?year=2026-2027` (found in
+  `www.unf.edu/velocity/sites/catalog/course-API-data.js`), ~3,500 records with prerequisite + description; 2025-2026 works too. Cached copy
+  `scratchpad/unf_courses_2026-2027.json`. EEE 3308 *Microelectronics I*, prereq EEL 3111, description. **PCB 3090 absent from both years.**
+- ✅ **Simple Syllabus `unf`**: EEE 3308 (Fall 2026, Spring 2027: six outcomes) and PCB 3090 (Spring 2026 section *Science Integrity*: seven
+  RCR outcomes, no description). `floridapoly` and `ufl` sites: no hits.
+- ✅ **Florida Poly** `floridapolytechnic.catalog.acalog.com/mime/media/12/490/BS+in+Electrical+Engineering_2018-2019.pdf`: EEE 3308 a program
+  elective, prereq EEE 3304C. ❌ `catalog.floridapoly.edu` search still empty 202 (catoid 39 and 26); `floridapoly.edu/.../bs_ee.pdf` 404;
+  CampusAnswers has no UNF/FLPOLY/UF pages for these ids.
+- ✅ **Outside links read**: Stanford `bulletin.stanford.edu/courses/ee-218`; MIT OCW 6.334 and 6.012; `ori.hhs.gov` (home; the
+  `/content/responsible-conduct-research-rcr` page 404s); eCFR 42 CFR Part 93 (§ 93.75: applies to allegations from 2026-01-01; § 93.234
+  definition); `research.ufl.edu/rcr/` and its NSF requirement page; FAU RCR page. ❌ Not used: National Academies *On Being a Scientist*
+  (403), analog.com LTspice (connection reset).
+
+### Findings
+
+- **`EEE3308C` 4 credits (live guide said 3) — corrected**; **Florida Poly's `EEE3308` follows `EEE3304C`**; **`PCB3090` not in UNF's
+  catalogue**; **UF `EEE 3396` vs `EEE 3396C`**; **the UNF API**: item 183.
