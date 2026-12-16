@@ -27,9 +27,9 @@ continues around every one of them.
 | | Count |
 |---|---|
 | ⏳ **Awaiting a decision from Ron** | **94** |
-| Informational — recorded, no decision needed | 58 |
+| Informational — recorded, no decision needed | 59 |
 | ✅ Resolved | 31 |
-| **Total items** | **183** |
+| **Total items** | **184** |
 
 ---
 
@@ -132,7 +132,7 @@ continues around every one of them.
 | **143** | `STA3024` — one number, two subjects: Statistics II vs SAS programming (found 2026-11-23, batch 254) — **split candidate** |
 | **178** | 18 live CET/EET guides show raw `(cite index="…">…</cite>` markup (found 2026-12-10, batch 297) |
 
-### Informational — no decision needed (58)
+### Informational — no decision needed (59)
 
 | # | Item |
 |---|---|
@@ -194,6 +194,7 @@ continues around every one of them.
 | 181 | ℹ️ Batch 300 findings (informational, found 2026-12-10) |
 | 182 | ℹ️ Batch 301 findings (informational, found 2026-12-10) |
 | 183 | ℹ️ Batch 302 findings (informational, found 2026-12-13) |
+| 184 | ℹ️ Batch 303 findings (informational, found 2026-12-16) |
 
 ### ✅ Resolved (31)
 
@@ -4706,6 +4707,22 @@ None blocks anything; points for Ron when convenient.
   `EEE3396C`; the `EEL4248` guide says they are the same course.
 - **Source found: UNF's catalogue has a JSON API** — `webappsapi.unf.edu/cascade/api/v1/catalog/GetCourses/course?year=2026-2027` (every
   undergraduate and graduate course with prerequisite and description). This ends the "no route to a UNF description" note in earlier batches of `SOURCES.md`.
+
+## 184. ℹ️ Batch 303 findings (informational, found 2026-12-16)
+
+None blocks anything; points for Ron when convenient.
+
+- **`EIN4333`: one number, six titles, one subject.** Statewide *Production Control*; FAMU/FSU *Design of Integrated Production Systems
+  and Facilities Layout*, UCF *Production and Distribution Systems*, USF *Production Control*, Florida Poly *Production and Operations
+  Planning* (new, effective 2025-08), FIU *Productivity Planning*. Every published description is production planning and control
+  (forecasting, inventory, MRP, scheduling), so one guide, not a split.
+- **The FAMU-FSU title names facilities layout but its description does not.** FSU's catalogue text covers only the planning functions;
+  the guide says the layout share is the instructor's and points to `EIN4360`/`EIN3365`, where UF, UCF and Florida Poly teach layout.
+- **FIU's `EIN4333` is active in SCNS but inactive in FIU's catalogue since a 2004 clean-up** (Coursedog cache: *"Course was
+  inactivated"*). FIU teaches the subject as `EIN4334` Production Planning & Control. The course record still lists FIU because SCNS does;
+  the guide says the course is inactive there. Worth reporting to SCNS if Ron wants the state record cleaned.
+- **UCF's Kuali record gives `labStudioFieldWorkHours: 3`** on a lecture course described with no laboratory; probably the weekly class
+  hours in the wrong field. Not used in the guide.
 
 ## Resolved
 

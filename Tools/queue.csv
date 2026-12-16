@@ -1700,6 +1700,7 @@ MVW4345,PRINCIPAL APPLIED SAXOPHONE,7,skipped,993,2026-09-04T01:12:11Z,,,Applied
 PCB4723C,ANIMAL PHYSIOLOGY,7,skipped,993,2026-09-04T01:12:11Z,,,"UWF publishes no C-suffix entry for this number. The UWF halves are published separately and both are live: the lecture and the L laboratory (batches 134-135). Standing split-family rule, Tools/CLAUDE.md."
 SLS2940,SERVICE LEARNING,7,skipped,993,2026-08-31T00:09:01Z,,,Daytona State College project - skipped: shell course (internship/special topics/thesis etc.)
 TPP3251C,ACTING THE SONG,7,skipped,993,2026-09-04T01:12:11Z,,,"No UWF equivalent at any suffix. UWF's musical theatre line runs TPP2167C, TPP2715L, TPP3252C, TPP3257L and TPP3250; it publishes no TPP3251. Genuine no-coverage, not a split family."
+EIN4333,DESIGN OF INTEGRATED PRODUCTION SYSTEMS AND FACILITIES LAYOUT,6,pushed,994,2026-12-16T09:05:28Z,2026-12-16T09:04:49Z,2026-12-16T09:05:46Z,(added by reconcile from orphan draft)
 ACG1001,PRINCIPLES OF ACCOUNTING,6,pushed,994,2026-10-01T21:18:37Z,2026-10-01T21:18:23Z,2026-10-01T21:19:06Z,(added by reconcile from orphan draft)
 ACG3111,FINANCIAL ACCOUNTING & REPORTING II,6,pushed,994,2026-09-04T01:12:11Z,2026-09-06T03:07:13Z,2026-09-06T03:07:51Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 AFR4211,U.S. DEFENSE POLICY & STRATEG. FORMULAT.,6,pushed,994,2026-09-04T01:12:11Z,2026-09-06T03:42:25Z,2026-09-06T03:42:52Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -2938,9 +2939,6 @@ TPA4045C,COSTUME DESIGN I,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T21:38:44Z
 TPA4077C,SCENE PAINTING,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T21:38:44Z,2026-09-15T21:39:11Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 TTE3004C,TRANSPORTATION ENGINEERING,1,pushed,999,2026-09-04T01:12:12Z,2026-09-12T02:27:38Z,2026-09-12T02:27:51Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 COM4564C,SOCIAL MEDIA MANAGEMENT,1,skipped,999,2026-09-04T01:12:12Z,,,"No PUBLIC carrier: only carrier is Keiser (private), and the public-institution scope rule applies. Guide written at the bare number COM4564 (UWF), same statewide title and description."
-EEE3308,EEE3308: Electronic Circuits (Microelectronics I),,pushed,1000,2026-12-13T09:09:34Z,2026-12-13T09:08:43Z,2026-12-13T09:10:13Z,(added by reconcile from orphan draft)
-EEL4248,EEL4248: Fundamentals of RF and Power Electronic Devices,,pushed,1000,2026-12-13T09:09:35Z,2026-12-13T09:08:43Z,2026-12-13T09:10:13Z,(added by reconcile from orphan draft)
-PCB3090,PCB3090: Conducting Science with Integrity,,pushed,1000,2026-12-13T09:09:54Z,2026-12-13T09:08:43Z,2026-12-13T09:10:13Z,(added by reconcile from orphan draft)
 ACG2021,Principles of Financial Accounting,,pushed,1000,2026-10-01T21:24:02Z,2026-10-01T21:23:56Z,2026-10-01T21:24:10Z,(added by reconcile from orphan draft)
 ACG2061,Computers and Accounting,,pushed,1000,2026-11-24T22:55:33Z,2026-11-24T22:54:31Z,2026-11-24T22:56:06Z,(added by reconcile from orphan draft)
 ACG2071,Managerial Accounting,,pushed,1000,2026-11-22T16:43:31Z,2026-11-22T16:43:10Z,2026-11-22T16:43:39Z,(added by reconcile from orphan draft)
@@ -3137,6 +3135,7 @@ EDG1931,Special Topics (Education),,pushed,1000,2026-11-24T22:55:40Z,2026-11-24T
 EDG7365,Practitioner Research: Data Collection and Analysis,,pushed,1000,2026-11-23T20:05:53Z,2026-11-23T20:05:30Z,2026-11-23T20:05:55Z,(added by reconcile from orphan draft)
 EDH6046,Diversity Issues in Higher Education,,pushed,1000,2026-11-23T18:55:10Z,2026-11-23T18:54:43Z,2026-11-23T18:55:28Z,(added by reconcile from orphan draft)
 EDH6051,Introduction to Higher Education,,pushed,1000,2026-11-02T18:57:30Z,2026-11-02T18:55:54Z,2026-11-02T19:07:36Z,(added by reconcile from orphan draft)
+EEE3308,EEE3308: Electronic Circuits (Microelectronics I),,pushed,1000,2026-12-13T09:09:34Z,2026-12-13T09:08:43Z,2026-12-13T09:10:13Z,(added by reconcile from orphan draft)
 EEE3342C,EEE3342C: Digital Systems,,pushed,1000,2026-09-09T20:40:51Z,2026-09-09T20:40:18Z,2026-09-09T20:49:40Z,(added by reconcile from orphan draft)
 EEE4351,Solid-State Electronic Devices,,pushed,1000,2026-11-21T21:41:10Z,2026-11-21T21:40:27Z,2026-11-21T21:41:31Z,(added by reconcile from orphan draft)
 EEE4775-SCNS,EEE4775-SCNS: Massive Storage and I/O for Big Data Computing,,pushed,1000,2026-09-09T20:40:51Z,2026-09-09T20:40:18Z,2026-09-09T20:49:40Z,(added by reconcile from orphan draft)
@@ -3168,6 +3167,7 @@ EEL4210,Smart Distribution Systems,,pushed,1000,2026-11-21T21:41:10Z,2026-11-21T
 EEL4213L,Energy Conversion Lab,,pushed,1000,2026-11-21T21:41:10Z,2026-11-21T21:40:27Z,2026-11-21T21:41:32Z,(added by reconcile from orphan draft)
 EEL4215,Power Systems III,,pushed,1000,2026-11-21T21:41:10Z,2026-11-21T21:40:27Z,2026-11-21T21:41:32Z,(added by reconcile from orphan draft)
 EEL4242,Power Electronic Circuits,,pushed,1000,2026-11-21T22:14:20Z,2026-11-21T22:14:15Z,2026-11-21T22:14:24Z,(added by reconcile from orphan draft)
+EEL4248,EEL4248: Fundamentals of RF and Power Electronic Devices,,pushed,1000,2026-12-13T09:09:35Z,2026-12-13T09:08:43Z,2026-12-13T09:10:13Z,(added by reconcile from orphan draft)
 EEL4448,Optoelectronics,,pushed,1000,2026-11-24T22:55:40Z,2026-11-24T22:54:08Z,2026-11-24T22:56:09Z,(added by reconcile from orphan draft)
 EEL4611,Control Systems II,,pushed,1000,2026-11-21T22:14:20Z,2026-11-21T22:14:15Z,2026-11-21T22:14:24Z,(added by reconcile from orphan draft)
 EEL4635,Digital Control Systems,,pushed,1000,2026-09-04T11:38:49Z,2026-09-04T11:37:15Z,2026-09-04T11:38:56Z,(added by reconcile from orphan draft)
@@ -3369,6 +3369,7 @@ NUR4828,Systems Innovation and Change Agents in Healthcare,,pushed,1000,2026-09-
 NUR4895,Evidence-Based Population Health Practice,,pushed,1000,2026-09-04T13:23:50Z,2026-09-04T13:23:42Z,2026-09-04T13:23:53Z,(added by reconcile from orphan draft)
 PCB3043,Ecology,,pushed,1000,2026-09-04T15:55:54Z,2026-09-04T15:51:30Z,2026-09-04T15:56:02Z,(added by reconcile from orphan draft)
 PCB3063,Genetics,,pushed,1000,2026-09-04T15:55:54Z,2026-09-04T15:55:43Z,2026-09-04T15:56:02Z,(added by reconcile from orphan draft)
+PCB3090,PCB3090: Conducting Science with Integrity,,pushed,1000,2026-12-13T09:09:54Z,2026-12-13T09:08:43Z,2026-12-13T09:10:13Z,(added by reconcile from orphan draft)
 PCB3103,Cell Biology,,pushed,1000,2026-09-04T15:55:54Z,2026-09-04T15:55:43Z,2026-09-04T15:56:02Z,(added by reconcile from orphan draft)
 PCB3703,Human Physiology I,,pushed,1000,2026-11-29T16:18:50Z,2026-11-29T16:18:33Z,2026-11-29T16:19:08Z,(added by reconcile from orphan draft)
 PCB4233,Immunology,,pushed,1000,2026-09-04T15:55:54Z,2026-09-04T15:55:43Z,2026-09-04T15:56:02Z,(added by reconcile from orphan draft)

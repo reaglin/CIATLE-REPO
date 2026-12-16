@@ -27360,3 +27360,36 @@ Ron: `REVIEW_QUEUE.md` item 183.
 
 - **`EEE3308C` 4 credits (live guide said 3) — corrected**; **Florida Poly's `EEE3308` follows `EEE3304C`**; **`PCB3090` not in UNF's
   catalogue**; **UF `EEE 3396` vs `EEE 3396C`**; **the UNF API**: item 183.
+
+---
+
+## Batch 303 — scheduled request check (production planning and control), 2026-12-16
+
+One request waiting at the start (`EIN4333`, auto-requested as a most-read course), no REVIEW_QUEUE note. **Written, validated clean,
+pushed and confirmed live**; none declined or held. Base data sent (1 updated: state title *PRODUCTION CONTROL (U)*, 45 h, six SCNS
+carriers). 0 guide requests and 0 career-path requests waiting at the end. Scripts: `scratchpad/b303/` (`g.py` writes the draft, importing
+`b296/common.py`; `send_base.py [--push]`; `fetch.py`, `grep.py`); also `b302/ssall.py`, `b302/dump.py`, `b259_ucf.py`, `coursedog.py`.
+
+### Source register
+
+- ✅ **SCNS flat file** (`b299/rows.py`): `EIN4333` statewide *Production Control (U)*, 3 cr at FAMU (title changed 2024-05), FIU
+  (*Productivity Planning*, 1990), USF, UCF (2024-05), FSU, FLPOLY (*Production and Operations Planning*, eff 2025-08).
+- ✅ **Coursedog FSU** (`coursedog.py find fsu EIN4333`): description (forecasting, process planning, master scheduling, expediting,
+  quality control, inventory control, case studies with computer implementation); 3 contact hours a week. **Coursedog FIU**: inactivated
+  2004-07-28; FIU's live course is `EIN4334` (description read).
+- ✅ **FAMU-FSU IME advising handbook** `eng.famu.fsu.edu/sites/default/files/pdfs/ime/IME-Advising-Handbook-Revision-04-23-21.pdf` (the
+  `upcbnu1751` path now redirects there): EIN 4333 required, prereqs EGN 2123, EGN 3613, ESI 3312. ❌ The IME `Undergraduate-Course-List.pdf`
+  and `/ime/academics/undergraduate/courses` 404.
+- ✅ **UCF Kuali** (`b259_ucf.py`): *Production and Distribution Systems*, ESI4312 C, Spring, description.
+- ✅ **USF course inventory** `cloud.usf.edu/academic-programs/details/prefix/EIN/code/4333` (WebFetch) and **Simple Syllabus `usf`**
+  (Spring 2027): description, prereq ESI 4312 C and (EGN 3443 or EGN 2440) C.
+- ✅ **Simple Syllabus `floridapoly`** Fall 2026 *Production & Operations Plan*: description (ML forecasting, inventory, MRP, scheduling by
+  optimisation); no prerequisite field. ❌ `catalog.floridapoly.edu` search now **403** (was an empty 202).
+- ✅ **Outside links read**: MIT OCW 2.854 and 15.760B, `iise.org`, `ascm.org` home, O*NET 17-2112.00, 11-3051.00, 13-1081.00. ❌ Not
+  used: the ASCM CPIM page (empty, client-rendered); the NCEES FE Industrial and Systems specification (no PDF link found on
+  `ncees.org/exams/fe-exam/`), so the guide names the exam without listing its topics.
+
+### Findings
+
+- **Six titles, one subject**; **FAMU-FSU's layout title vs its description**; **FIU inactive since 2004 but still in SCNS**; **UCF's
+  lab/studio-hours field**: item 184.
