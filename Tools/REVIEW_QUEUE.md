@@ -27,9 +27,9 @@ continues around every one of them.
 | | Count |
 |---|---|
 | ⏳ **Awaiting a decision from Ron** | **94** |
-| Informational — recorded, no decision needed | 59 |
+| Informational — recorded, no decision needed | 60 |
 | ✅ Resolved | 31 |
-| **Total items** | **184** |
+| **Total items** | **185** |
 
 ---
 
@@ -132,7 +132,7 @@ continues around every one of them.
 | **143** | `STA3024` — one number, two subjects: Statistics II vs SAS programming (found 2026-11-23, batch 254) — **split candidate** |
 | **178** | 18 live CET/EET guides show raw `(cite index="…">…</cite>` markup (found 2026-12-10, batch 297) |
 
-### Informational — no decision needed (59)
+### Informational — no decision needed (60)
 
 | # | Item |
 |---|---|
@@ -195,6 +195,7 @@ continues around every one of them.
 | 182 | ℹ️ Batch 301 findings (informational, found 2026-12-10) |
 | 183 | ℹ️ Batch 302 findings (informational, found 2026-12-13) |
 | 184 | ℹ️ Batch 303 findings (informational, found 2026-12-16) |
+| 185 | ℹ️ Batch 304 findings (informational, found 2026-12-17) |
 
 ### ✅ Resolved (31)
 
@@ -4723,6 +4724,19 @@ None blocks anything; points for Ron when convenient.
   the guide says the course is inactive there. Worth reporting to SCNS if Ron wants the state record cleaned.
 - **UCF's Kuali record gives `labStudioFieldWorkHours: 3`** on a lecture course described with no laboratory; probably the weekly class
   hours in the wrong field. Not used in the guide.
+
+## 185. ℹ️ Batch 304 findings (informational, found 2026-12-17)
+
+None blocks anything; points for Ron when convenient.
+
+- **`EEL5245` is two kinds of course under one number.** UCF and Florida Poly teach the first graduate power electronics course
+  (devices, rectifiers, dc-dc converters, inverters, resonant converters); UWF titles it *Advanced Topics in Power Electronics* (renewables,
+  EV, grid synchronisation, multilevel, wide-bandgap) and teaches it concurrently with `EEL4241`. Same subject, different stage, so one guide
+  with a two-way syllabus test, not a split; it agrees with the live `EEL4241` guide's UWF warning.
+- **UWF's undergraduate `EEL4241` and graduate `EEL5245` carry the identical title and description**, differing only by "graduate students
+  will be assigned additional work". The guide tells a UWF student who has taken `EEL4241` to ask whether `EEL5245` can also count.
+- **Listed on the way:** `EEE5317C` (UF *Introduction to Power Electronics*, graduate; was not on the site) and `EEE4309C` (UCF
+  *Electronics II*, 4 cr; was a placeholder title).
 
 ## Resolved
 

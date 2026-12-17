@@ -27393,3 +27393,26 @@ carriers). 0 guide requests and 0 career-path requests waiting at the end. Scrip
 
 - **Six titles, one subject**; **FAMU-FSU's layout title vs its description**; **FIU inactive since 2004 but still in SCNS**; **UCF's
   lab/studio-hours field**: item 184.
+
+---
+
+## Batch 304 — scheduled request check (graduate power electronics), 2026-12-17
+
+One request waiting at the start (`EEL5245`), no REVIEW_QUEUE note; four older open requests (`EEL4248`, `EEE3308`, `PCB3090`, `EIN4333`)
+already have live guides. **Written, validated clean, pushed and confirmed live**; none declined or held. Base data sent for `EEL5245`,
+`EEL6246`, `EEE5317C` (new) and `EEE4309C` (placeholder title fixed): 1 created, 3 updated, 0 failed. 0 guide requests and 0 career-path
+requests waiting at the end. Scripts: `scratchpad/b304/` (`g.py` writes the draft, importing `b296/common.py`; `send_base.py [--push]`;
+`fetch.py`; `pdftext.py` (pypdf, not importable under `python -I`); `ctx.py`); also `b281/kuali_find.py`, `b280/kuali.py`.
+
+### Source register
+
+- ✅ **SCNS flat file**: `EEL5245` statewide *Power Electronics I (G)*, 3 cr at FLPOLY, UCF, UWF (*Advanced Topics in Power Electronics*).
+  `EEL6246` *Power Electronics II (G)* at UCF, UF, UWF (*Power Electronics and Utility Applications*). UF's graduate course is `EEE5317C`.
+- ✅ **UCF Kuali graduate catalogue 2026-27** (`69f8a823d7e6fbc6da4e875b`): `EEL5245` description, prereq `EEE 4309C`, Fall, lab hours 0;
+  `EEL6246` description, prereq `EEL 5245`, Occasional.
+- ✅ **UWF prefix PDF** `catalog.uwf.edu/courseinformation/courses/eel/eel.pdf` and search `catalog.uwf.edu/search/?P=EEL%205245`: the graduate
+  entries are in the same PDF as the undergraduate ones. `EEL 5245` concurrent with `EEL 4241`, no prerequisite printed.
+- ✅ **Florida Poly syllabus** `floridapoly.edu/wp-content/uploads/2026/01/EEL-5245-01_SP-2026.pdf` (found in batch 248): catalogue
+  description, graduate standing or chair approval, 3 lecture h / 0 lab, Rashid texts, LTspice, 6 CLOs, week-by-week topics.
+- ✅ **Outside links read**: MIT OCW 6.334 (Spring 2007); `catalog.colorado.edu/search/?P=ECEN%205797`. ❌ Not used: the CU ECEE course page
+  (404) and `powerelectronics.org` (DNS failure).
