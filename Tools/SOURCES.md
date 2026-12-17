@@ -27558,3 +27558,38 @@ three, importing `b296/common.py`), `send_base.py [IDS] [--push]` (now prints `c
 - **`EDF4782`**: FIU 3 credits, FSW 2 (resolved by name in the guide); FSW cites the superseded 6B rule numbers. `EDF4603` (7) covers related
   ground.
 - **`EDF3604`**: both carriers describe a sociology-of-education, writing-heavy course; FIU's old record is inactive.
+
+## Batch 309 — scheduled request check (education foundations V), 2026-12-17
+
+Five requests waiting (`EME2040`, `EDG2940`, `RED2010`, `TSL2084`, `EDG2000`), all asked for an Education PlusBook; no REVIEW_QUEUE note on
+any. **All five written, validated clean, pushed and confirmed live**; none declined or held. Base data sent (5 updated, 0 failed; `EDG2000`
+keeps its listed title, UNF's). 0 guide requests and 0 career-path requests waiting at the end. Scripts in `scratchpad/b309/`: `g.py` (all
+five, importing `b296/common.py`), `send_base.py [IDS] [--push]`, `fetch.py`, `show.py` (as in b308); a local, gitignored `inv.txt` /
+`inv_eme.txt` (statewide inventory rows; regenerate with `b271_inv.py`).
+
+### Source register
+
+- ✅ **Statewide inventory** (`b271_inv.py`): descriptions for all 38 `EME 2040` rows (34 public; FLAC, KU, EWU, DORAL private, not used);
+  UNF/UCF/VC `EDG 2000`; EFSC (outcomes), VC (FEAP topics), UCF, SSCF (Lyman Academy, Marzano) and FSCJ (outcomes, Nilsen text) `EDG 2940`;
+  SSCF, CF, IRSC (FTCE GK text), SFC (*Heads Up! Reading*) `RED 2010`; CF and SSCF `TSL 2084` (Peregoy and Boyle). ⚠ PESC's `EME 2040`
+  outcomes are early childhood programme outcomes copied from another course; not quoted.
+- ✅ **Seminole State** `seminolestate.edu/catalog/courses/{eme2040,red2010,tsl2084,edg2940}` (2026-27: RED2010 now science of reading,
+  six components, dyslexia; TSL2084 Peregoy 8th ed.; EME2040 text listed as Hughes, *Integrating Educational Technology into Teaching*).
+  **Valencia** `.../coursesoffered/eme/` (*"generally required as a prerequisite for state university teacher education programs"*) and
+  `.../edg/` (`EDG 2000` K-12 careers, `EDG 2940` prerequisite EDF 2005, 3 contact hours). **EFSC** `catalog.easternflorida.edu/
+  course-descriptions-information/edg/` (`EDG 2940`: EDF 1005 grade C, 45 field hours, lab fee). **UF** `catalog.ufl.edu/search/?P=EME%202040`
+  (critical tracking EDF 1005, EDF 2085/EEX 2000, EME 2040).
+- ✅ **FSCJ cache**: `EDG2940` *Observing and Recording Child Behavior*, active from 2026-08-26, **6 credits, 165 contact hours**,
+  supervised field experience, work-based learning.
+- ✅ Law and links read: Rule 6A-6.053 (six components, four assessments, three tiers); F.S. 1001.215 (three-cueing ban); Rule 6A-6.0907 (60
+  points or 3 semester hours for math/science/social studies/computer literacy teachers, 18 or 3 for others); Rule 6A-4.0244 (ESOL
+  Endorsement, 15 semester hours in five areas); Rule 6A-1.0503 (read, not cited); ISTE Standards for Educators (seven roles); O*NET home,
+  21-1012, 25-3011, 25-9031 (lists "Instructional Technologist"); Colorín Colorado; Reading Rockets; EdTech Books; Common Sense Education
+  (redirects to its digital literacy page). ❌ UNF catalogue search (404, as before); CF and SFC catalogue searches (empty 202).
+
+### Findings (REVIEW_QUEUE item 189)
+
+- **`EDG2000`**: UCF/Valencia education careers vs UNF general career planning — split candidate.
+- **`EDG2940`**: three courses under an experiential heading; FSCJ's is 6 credits/165 hours (early childhood observation).
+- **`RED2010`**: reading methods (CF, SSCF), PK-6 content (IRSC), early childhood language arts (SFC); CF's outline still says five elements.
+- **`EME2040`**: 34 carriers, uniform 3 credits; content ranges from productivity to AI; UWF's covers organisational settings too.

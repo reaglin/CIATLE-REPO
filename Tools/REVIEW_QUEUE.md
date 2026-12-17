@@ -26,14 +26,14 @@ continues around every one of them.
 
 | | Count |
 |---|---|
-| ⏳ **Awaiting a decision from Ron** | **97** |
+| ⏳ **Awaiting a decision from Ron** | **98** |
 | Informational — recorded, no decision needed | 60 |
 | ✅ Resolved | 31 |
-| **Total items** | **188** |
+| **Total items** | **189** |
 
 ---
 
-### ⏳ Awaiting a decision (97)
+### ⏳ Awaiting a decision (98)
 
 | # | Item |
 |---|---|
@@ -134,6 +134,7 @@ continues around every one of them.
 | **186** | `EDF3132`, `EDF3122`, `EDF3115` — one number, two age ranges (found 2026-12-17, batch 305) — **split candidates** |
 | **187** | `EDF2005`/`EDF1005` and `EEX2000`/`EEX2010` — one course, two numbers, no overlap (found 2026-12-17, batch 306) — **decide whether the live `EDF1005` guide should name its twin** |
 | **188** | `DEP2102`/`DEP2002` — one subject, two numbers, no overlap; `EDF4604` two different courses (found 2026-12-17, batch 307) — **decide whether the live `DEP2002` guide should name its twin, and whether `EDF4604` is a split** |
+| **189** | `EDG2000`, `EDG2940`, `RED2010` — one number, different courses (found 2026-12-17, batch 309) — **split candidates** |
 
 ### Informational — no decision needed (60)
 
@@ -4819,6 +4820,32 @@ Informational, no decision needed:
 - **`EDF2720`** (EFSC, SSCF, UCF, VC) has an upper-division counterpart, `EDF4603` (7 carriers incl. UCF); the guide warns that a 2000-level
   course cannot supply upper-division hours. `EDF4603` has no guide.
 - **`EDF3514`** (UF, USF): FIU teaches the same ground as `EDF3521` *Education in History* (a University Core course); the guide names it.
+
+## 189. ⚠ `EDG2000`, `EDG2940`, `RED2010` — one number, different courses (found 2026-12-17, batch 309) — **split candidates**
+
+Five requested courses were published in batch 309 (`EME2040`, `EDG2940`, `RED2010`, `TSL2084`, `EDG2000`), each with its finding in the guide.
+
+- **`EDG2000`** (statewide *Teaching as a Career*): UCF (*Careers in K-12 Education*) and Valencia (*Exploring Careers in Education*) share one
+  description about careers in education; ⚠ **UNF's *Career Planning and Professional Success* is general career planning for any major**
+  (resume, interviewing, choosing a major; close to `SLS1301`). Published as one guide with both labelled. **Split candidate**: the `-SCNS`
+  half would be the UCF/Valencia reading, `-UNF` the general course. The site's course title stays UNF's (the requested title).
+- **`EDG2940`** (statewide *Internships/Practicums/Clinical Practice*, an experiential heading): EFSC, UCF and Valencia teach a 3-credit field
+  course for future teachers (EFSC: 45 field hours); ⚠ **FSCJ teaches *Observing and Recording Child Behavior* at 6 credits, 165 contact hours**
+  (early childhood up to VPK, new from 2026-08-26); Seminole State's is a dual-enrollment practicum for its Lyman Academy only. Written as an
+  experiential guide covering all three. Informational unless Ron wants FSCJ's split out.
+- **`RED2010`** (statewide *Intro to Reading Language Arts*): CF and Seminole State teach reading methods (Seminole's current text follows the
+  six components and the science of reading; CF's outline still says "five major elements"); IRSC teaches PK-6 literacy content knowledge with
+  an FTCE General Knowledge text; ⚠ Santa Fe teaches early childhood language arts (Head Start *Heads Up! Reading*). One guide, three
+  labelled readings; the guide quotes s. 1001.215's three-cueing ban and Rule 6A-6.053's six components.
+
+Informational, no decision needed:
+
+- **`EME2040`**: 34 public carriers, all 3 credits, the commonly expected pre-transfer course for teacher education (UF critical tracking).
+  Content ranges from computer productivity (UF, Valencia descriptions) to integration, data and AI (SJRSC). ⚠ UWF's *Introduction to
+  Emerging Technology* covers organisational settings too. PESC's inventory row carries early childhood programme outcomes copied from another
+  course; not used.
+- **`TSL2084`** (CF, SSCF): identical outcomes and text. Whether it counts toward Rule 6A-6.0907 ESOL training or the 15-hour ESOL
+  Endorsement (Rule 6A-4.0244) is the district's call; the guide says ask.
 
 ## Resolved
 
