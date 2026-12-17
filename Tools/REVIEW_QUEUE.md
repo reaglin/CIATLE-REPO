@@ -26,14 +26,14 @@ continues around every one of them.
 
 | | Count |
 |---|---|
-| ⏳ **Awaiting a decision from Ron** | **96** |
+| ⏳ **Awaiting a decision from Ron** | **97** |
 | Informational — recorded, no decision needed | 60 |
 | ✅ Resolved | 31 |
-| **Total items** | **187** |
+| **Total items** | **188** |
 
 ---
 
-### ⏳ Awaiting a decision (96)
+### ⏳ Awaiting a decision (97)
 
 | # | Item |
 |---|---|
@@ -133,6 +133,7 @@ continues around every one of them.
 | **178** | 18 live CET/EET guides show raw `(cite index="…">…</cite>` markup (found 2026-12-10, batch 297) |
 | **186** | `EDF3132`, `EDF3122`, `EDF3115` — one number, two age ranges (found 2026-12-17, batch 305) — **split candidates** |
 | **187** | `EDF2005`/`EDF1005` and `EEX2000`/`EEX2010` — one course, two numbers, no overlap (found 2026-12-17, batch 306) — **decide whether the live `EDF1005` guide should name its twin** |
+| **188** | `DEP2102`/`DEP2002` — one subject, two numbers, no overlap; `EDF4604` two different courses (found 2026-12-17, batch 307) — **decide whether the live `DEP2002` guide should name its twin, and whether `EDF4604` is a split** |
 
 ### Informational — no decision needed (60)
 
@@ -4791,6 +4792,29 @@ Informational, no decision needed:
   global/society rather than classroom; UF lets `EDF2085` or `EEX2000` fill one critical-tracking slot. The statewide inventory shows SFSC
   and TSC rows the SCNS flat file does not; FSCJ's Coursedog record is inactive since 2025.
 - **`EDF3609`**: two carriers, two audiences (UF junior standing; Valencia's Educator Preparation Institute for degree holders).
+
+## 188. ⚠ `DEP2102`/`DEP2002` — one subject, two numbers, no overlap; `EDF4604` two different courses (found 2026-12-17, batch 307) — **decide whether the live `DEP2002` guide should name its twin, and whether `EDF4604` is a split**
+
+Five requested courses were published in batch 307, each with the finding in its guide; the live twins were not touched.
+
+- **`DEP2102` (4 public carriers: CC, HC, PBSC, SPC) and `DEP2002` (8)**: statewide titles *Intro to Child Psychology* and *Child
+  Psychology*, the same subject, and **no public institution carries both** (12 in all). FSCJ's old `DEP2102` record is inactive and it now
+  teaches the subject as `DEP2002`. The `DEP2102` guide says so; **the live `DEP2002` guide (v1.0, batch 306) does not mention `DEP2102`.**
+  A one-paragraph twin note would bump it to v1.1: **decide whether to** (same question as item 187 for `EDF1005`).
+- **`EDF4604`** (FIU, SPC; statewide *Foundations of Education*): FIU teaches *Cultural & Social Foundations of Education* (school, policy and
+  society; Global Learning), SPC teaches *Education in America*, mostly conflict resolution, communication and professional soft skills. Two
+  carriers, two courses: published as one guide with both labelled and a transfer warning. **A split candidate in the `CLP4302` sense**;
+  the `-SCNS` half would be FIU's reading. ⚠ SPC's course page marks the only programme it admits (Educational Studies and Community
+  Leadership B.S.) "(Historical)", so SPC may no longer teach it; if confirmed, the split is moot and the SPC half could be dropped.
+
+Informational, no decision needed:
+
+- **`EDF3214`** (10 carriers, 9 of them state colleges with education B.S. degrees): St. Johns River teaches it for early childhood, USF for
+  adolescence; several descriptions still name "learning styles" (the guide notes the research). SPC's page also marks its programmes
+  "(Historical)".
+- **`EDF2720`** (EFSC, SSCF, UCF, VC) has an upper-division counterpart, `EDF4603` (7 carriers incl. UCF); the guide warns that a 2000-level
+  course cannot supply upper-division hours. `EDF4603` has no guide.
+- **`EDF3514`** (UF, USF): FIU teaches the same ground as `EDF3521` *Education in History* (a University Core course); the guide names it.
 
 ## Resolved
 

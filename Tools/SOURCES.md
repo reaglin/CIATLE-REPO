@@ -27492,3 +27492,35 @@ REGEX [WIDTH] [MAX]` for windows from saved pages.
 - **`EEX2000` (3) vs `EEX2010` (18)**: no overlap; UF's `EEX2000` is a disability-studies course, not the teacher-preparation one.
 - **`DEP2002`** age range ends at middle childhood (SJRSC) or puberty (SFC) at two carriers; not `DEP2004`.
 - **`EDF2085`** field hours 15/18/30 by university; **`EDF3609`** two audiences (UF major vs Valencia EPI).
+
+## Batch 307 — scheduled request check (education foundations III), 2026-12-17
+
+Five requests waiting (`EDF3214`, `EDF4604`, `EDF3514`, `DEP2102`, `EDF2720`), all asked for an Education PlusBook; no REVIEW_QUEUE note on
+any. **All five written, validated clean, pushed and confirmed live**; none declined or held. Base data sent (5 updated, 0 failed). 0 guide
+requests and 0 career-path requests waiting at the end. Scripts in `scratchpad/b307/`: `g.py` (all five, importing `b296/common.py`),
+`send_base.py [IDS] [--push]`, `fetch.py`, `show.py` (as in b306), and a local, gitignored `inv.txt` (the statewide inventory rows for the five; regenerate with `b271_inv.py`).
+
+### Source register
+
+- ✅ **Statewide inventory** (`b271_inv.py`): descriptions for every carrier of all five, outcomes for USF, SJRSC, IRSC, FSWSC, SPC, CFK
+  (`EDF3214`), USF topic list and Spring text (`EDF3514`), FIU and SPC (`EDF4604`), SPC and PBSC (`DEP2102`), EFSC, SSCF and UCF
+  (`EDF2720`); and `EDF 4603` (UCF outline: the upper-division twin of `EDF2720`).
+- ✅ **SPC** `courses.spcollege.edu/description/{DEP-2102,EDF-3214,EDF-4604}/expopup` (current text; programmes listed are marked
+  "(Historical)"). **Chipola** `chipola.edu/archived-course-syllabi/{dep2102,edf3214}/` (2023-24 records, texts Rathus *CDEV* and Santrock
+  *Educational Psychology* 7th).
+- ✅ **UF** `catalog.ufl.edu/search/?P=EDF%203514` (sophomore standing; Schools, Society, and Policy specialization) and `?P=EDF%203604`.
+  **Seminole State** `/catalog/courses/edf2720` (prerequisite ENC 1101 or a non-degree TEACH plan). **Valencia** EDF list (`EDF 2720`, 3
+  contact hours).
+- ✅ **Caches**: FIU `EDF4604` (active, Global Learning, no requisites) and `EDF3521` *Education in History* (active, University Core);
+  FSCJ `DEP2102` (inactive, *Child Psychology*); NWFSC `EDF3214` (upper-division standing; EDG 3410C and EDG 3343; summer); FAU `EDF3610`.
+- ✅ Law pages read: Rule 6A-10.081 on Cornell LII (48-hour self-report), F.S. 1006.07 (active assailant drills), 1002.22, 1003.21;
+  `studentprivacy.ed.gov/ferpa`. ❌ fldoe.org professional-practices page (403, as before); PBSC smartcatalog `dep2102` path (404); FIU
+  catalogue search (JavaScript-only, cache used instead); USF catalogue not tried (403 in earlier batches).
+
+### Findings (REVIEW_QUEUE item 188)
+
+- ⚠⚠ **`DEP2102` (4) and `DEP2002` (8): one subject, two numbers, no overlap across 12 public institutions** — the third gateway twin in the
+  education set after `EDF2005`/`EDF1005` and `EEX2000`/`EEX2010` (item 187). FSCJ moved from `DEP2102` to `DEP2002`.
+- **`EDF4604`**: FIU social foundations vs SPC professional soft skills; split candidate, SPC's programme possibly closed.
+- **`EDF3214`**: nine of ten carriers are state colleges with education B.S. degrees; age focus differs (SJR early childhood, USF adolescence).
+- **`EDF2720`** vs **`EDF4603`**: lower and upper division on the same ground, both at UCF.
