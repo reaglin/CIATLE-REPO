@@ -27416,3 +27416,45 @@ requests waiting at the end. Scripts: `scratchpad/b304/` (`g.py` writes the draf
   description, graduate standing or chair approval, 3 lecture h / 0 lab, Rashid texts, LTspice, 6 CLOs, week-by-week topics.
 - ✅ **Outside links read**: MIT OCW 6.334 (Spring 2007); `catalog.colorado.edu/search/?P=ECEN%205797`. ❌ Not used: the CU ECEE course page
   (404) and `powerelectronics.org` (DNS failure).
+
+---
+
+## Batch 305 — scheduled request check (introduction to kinesiology, education foundations), 2026-12-17
+
+One request waiting at the start (`APK3004`), no REVIEW_QUEUE note. **Seven more arrived during the run** (`EDF1030`, `EDF2051`,
+`EDF2130`, `EDF3115`, `EDF3122`, `EDF3132`, `EDF3210`, all within minutes of each other), none with a REVIEW_QUEUE note; taken in rank
+order (8 of the 10 allowed). **All eight written, validated clean, pushed and confirmed live**; none declined or held. Base data sent for
+all eight (8 updated, 0 failed). 0 guide requests and 0 career-path requests waiting at the end. Scripts in `scratchpad/b305/`: `g.py`
+(APK3004), `g_dev.py` (EDF2130/3132/3122/3115), `g_edf.py` (EDF1030/2051/3210), all importing `b296/common.py`; `send_base.py [IDS]
+[--push]`; `fetch.py` (`KEY=<regex>` first argument prints a text window); `edf_cr.py`, `rows_dev.py`, `listed.py`, `pdfre.py`.
+
+### Source register
+
+- ✅ **FIU** `catalog.fiu.edu/courses/0266151` (APK3004: description, 3 cr, not repeatable) and the FIU Coursedog cache (no requisites,
+  Fall/Spring/Summer, Teaching & Learning). The statewide inventory row adds FIU's 7 outcomes and the Lumpkin text.
+- ✅ **Statewide inventory** (`b271_inv.py "APK 3004"`): ⚠ statewide title *Kinesiology*; private carriers (FLAC, BU, TCJ) teach
+  structural kinesiology; UNF `PET 3310` is the public structural course. `PET 3102` FAU (3 cr) and FSU rows.
+- ✅ **UWF** `catalog.uwf.edu/search/?P=APK%202000`: description almost word for word FIU's APK3004, plus sport nutrition and careers.
+- ✅ **Texas A&M** `catalog.tamu.edu/search/?P=KINE%20213` (*Foundations of Kinesiology*, 3 cr); ❌ UT Austin, UNC, Penn State searches found
+  no match; `catalog.uga.edu` DNS failure; `catalog.umd.edu` 202 empty; `catalog.uh.edu` certificate mismatch.
+- ✅ Links read: O*NET 29-1128, 39-9031, 29-9091, 29-1123, 27-2022; NATA athletic training (accredited master's required);
+  floridasathletictraining.gov; ODPHP Physical Activity Guidelines (2nd ed.) and Healthy People 2030; OpenStax A&P 2e chapter 1 (the
+  `details/books` page renders a title only). ❌ acsm.org and nsca.com (403 Cloudflare).
+- ✅ **EDF, development set**: Valencia and EFSC EDF course lists; Seminole State `seminolestate.edu/catalog/courses/edf2130`; MDC
+  competency PDFs (EDF2130, EDF3115); UCF Elementary Education K-6 page (common prerequisite `EDF 2005`; `EDF 2130` one of 11, choose 4);
+  UF `catalog.ufl.edu/search/?P=EDF%203132` (and 3122, 3115) and the UF Online early childhood plan; USF inventory pages (3132, 3122);
+  FGCU search for EDF 3132. Outside: Texas A&M EPSY 320; UW-Madison ED PSYCH 320/321; Rule 6A-5.065 (FEAPs) on Cornell LII; FTCE home;
+  DCF Abuse Hotline; LibreTexts Paris et al.; OpenStax *Psychology 2e* ch. 9; Harvard Center on the Developing Child. ❌ old EFSC
+  description URL (404), CDC milestones (403), OpenStax *Lifespan Development* (did not render/404), FGCU EDF PDF (404), Florida Gateway
+  catalogue (404), FAMU catalogue (empty); the Common Prerequisites Manual is JavaScript-only.
+- ✅ **EDF1030/2051/3210**: PBSC and PHSC 2026-27 catalogue pages (PHSC publishes 45 class hours); `seminolestate.edu/catalog/courses/edf2051`
+  and `/education/epi`; Valencia EDF list, Teacher Preparation page, EPI progression page and EPI Student Handbook 2026-27 (3 h/week, 15-hour
+  field experience); UF `search/?P=EDF%203210` and the Educational Psychology programme page; F.S. 1004.85 and 1012.32; Seifert & Sutton on
+  LibreTexts; UW-Madison ED PSYCH 301. ❌ SCF and FAMU catalogue searches (empty 202); fldoe.org (403); FAU PDFs (404).
+
+### Findings (REVIEW_QUEUE item 186)
+
+- **`EDF3132`, `EDF3122`, `EDF3115`**: one number, two age ranges each (split candidates).
+- **`EDF2130`** is not a single common prerequisite (UCF: `EDF 2005`); **`EDF3210`** UF survey vs FAU teacher-preparation; **`EDF2051`**
+  Valencia teaches it inside its EPI; **`APK3004`** statewide *Kinesiology* means the structural course elsewhere; **`DEP3402`** has no
+  public carrier, not listed.

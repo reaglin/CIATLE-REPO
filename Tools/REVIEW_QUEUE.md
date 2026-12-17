@@ -26,14 +26,14 @@ continues around every one of them.
 
 | | Count |
 |---|---|
-| ⏳ **Awaiting a decision from Ron** | **94** |
+| ⏳ **Awaiting a decision from Ron** | **95** |
 | Informational — recorded, no decision needed | 60 |
 | ✅ Resolved | 31 |
-| **Total items** | **185** |
+| **Total items** | **186** |
 
 ---
 
-### ⏳ Awaiting a decision (94)
+### ⏳ Awaiting a decision (95)
 
 | # | Item |
 |---|---|
@@ -131,6 +131,7 @@ continues around every one of them.
 | **133** | ℹ️ Power electronics under four numbers; UF prints a prerequisite that does not exist; UWF dropped `EEL4610` (batch 248) |
 | **143** | `STA3024` — one number, two subjects: Statistics II vs SAS programming (found 2026-11-23, batch 254) — **split candidate** |
 | **178** | 18 live CET/EET guides show raw `(cite index="…">…</cite>` markup (found 2026-12-10, batch 297) |
+| **186** | `EDF3132`, `EDF3122`, `EDF3115` — one number, two age ranges (found 2026-12-17, batch 305) — **split candidates** |
 
 ### Informational — no decision needed (60)
 
@@ -4737,6 +4738,35 @@ None blocks anything; points for Ron when convenient.
   will be assigned additional work". The guide tells a UWF student who has taken `EEL4241` to ask whether `EEL5245` can also count.
 - **Listed on the way:** `EEE5317C` (UF *Introduction to Power Electronics*, graduate; was not on the site) and `EEE4309C` (UCF
   *Electronics II*, 4 cr; was a placeholder title).
+
+## 186. ⚠ `EDF3132`, `EDF3122`, `EDF3115` — one number, two age ranges (found 2026-12-17, batch 305) — **split candidates**
+
+All three requested ×1 and published as ONE guide each, both readings labelled with a syllabus test (as `CLP4302`/`APK4200` were).
+Same subject (development for teachers), different age range, so a narrowing rather than two subjects; **decide whether any should
+split.**
+
+- **`EDF3132`**: statewide *Pre and Early Adolescent Development*. UF (*The Young Adolescent*, ages 10–15, service-learning in grades
+  6–12) and FGCU (*Adolescent Growth & Development*, secondary B.A. Block 1) teach adolescence; **USF teaches infancy through
+  adolescence**, which matches the lower-division `EDF2130` in scope.
+- **`EDF3122`**: statewide *The Young Child*. UF teaches it (infancy and early childhood, nursery/kindergarten observation; the campus Early
+  Childhood major is "not currently enrolling", the course survives in the UF Online plan). **USF titles it *Learning and the Developing
+  Child*** and teaches child development as educational psychology (required in its PE programme).
+- **`EDF3115`**: MDC covers fertilization to age 8 (early childhood); Florida Gateway covers ages 5–12 (elementary). Overlap 5–8 only.
+  UF's catalogue lists an `EDF 3115` *Child Development for Inclusive Education* that the SCNS flat file does not show for UF; the guide says so.
+
+Informational, no decision needed:
+
+- **`EDF2130` is not a single common prerequisite.** UCF's Elementary Education K-6 names `EDF 2005` as the common prerequisite and lists
+  `EDF 2130` as one of 11 courses (choose 4); UF's early childhood major takes `EDF 2110` or `DEP 3053`. The guide does not claim it is common.
+- **`EDF3210`**: UF teaches a broad educational-psychology survey; FAU (*Applied Learning Theory*) a teacher-preparation course assessed
+  against the FEAPs. Same subject; flagged in the guide, no split proposed. FAMU's current catalogue could not be read.
+- **`EDF2051`**: Seminole State (*Learning Theory and Assessment*) gives assessment a large share; Valencia teaches it inside its Educator
+  Preparation Institute (bachelor's degree, 2.5 GPA) with a 15-hour field experience.
+- **`EDF1030`**: three titles at PBSC, PHSC, SCF; SCF's catalogue blocked automated reads, so its row rests on the statewide record.
+- **`APK3004`**: FIU is the only public carrier and teaches an *introduction to the discipline*; the statewide title is just *Kinesiology*,
+  and the private carriers in the statewide inventory teach **structural kinesiology** (anatomy prerequisite). The guide explains both
+  meanings and points to `PET3310` (UNF) for the structural course. No split: the `-SCNS` half has no public carrier.
+- **`DEP3402`** came up in research; it has no public carrier, so it was not listed.
 
 ## Resolved
 
