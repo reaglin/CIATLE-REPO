@@ -26,14 +26,14 @@ continues around every one of them.
 
 | | Count |
 |---|---|
-| ⏳ **Awaiting a decision from Ron** | **95** |
+| ⏳ **Awaiting a decision from Ron** | **96** |
 | Informational — recorded, no decision needed | 60 |
 | ✅ Resolved | 31 |
-| **Total items** | **186** |
+| **Total items** | **187** |
 
 ---
 
-### ⏳ Awaiting a decision (95)
+### ⏳ Awaiting a decision (96)
 
 | # | Item |
 |---|---|
@@ -132,6 +132,7 @@ continues around every one of them.
 | **143** | `STA3024` — one number, two subjects: Statistics II vs SAS programming (found 2026-11-23, batch 254) — **split candidate** |
 | **178** | 18 live CET/EET guides show raw `(cite index="…">…</cite>` markup (found 2026-12-10, batch 297) |
 | **186** | `EDF3132`, `EDF3122`, `EDF3115` — one number, two age ranges (found 2026-12-17, batch 305) — **split candidates** |
+| **187** | `EDF2005`/`EDF1005` and `EEX2000`/`EEX2010` — one course, two numbers, no overlap (found 2026-12-17, batch 306) — **decide whether the live `EDF1005` guide should name its twin** |
 
 ### Informational — no decision needed (60)
 
@@ -4767,6 +4768,29 @@ Informational, no decision needed:
   and the private carriers in the statewide inventory teach **structural kinesiology** (anatomy prerequisite). The guide explains both
   meanings and points to `PET3310` (UNF) for the structural course. No split: the `-SCNS` half has no public carrier.
 - **`DEP3402`** came up in research; it has no public carrier, so it was not listed.
+
+## 187. ⚠ `EDF2005`/`EDF1005` and `EEX2000`/`EEX2010` — one course, two numbers, no overlap (found 2026-12-17, batch 306) — **decide whether the live `EDF1005` guide should name its twin**
+
+Five requested courses were published in batch 306, each with the finding in its guide; the live twins were not touched.
+
+- **`EDF2005` (14 public carriers) and `EDF1005` (24)** share the statewide title *Introduction to the Education Profession*, and **no
+  public institution carries both** (38 in all). FAU (from August 2026), Valencia, Palm Beach State, Seminole State and Miami Dade (on
+  `EDF1005`) publish the same new description word for word. The `EDF2005` guide says so; **the live `EDF1005` guide (v1.0) does not mention
+  `EDF2005`**, and says the course is at "approximately 27" institutions. Republishing it with a one-paragraph twin note would bump it to
+  v1.1: **decide whether to.**
+- **`EEX2000` (3: FSCJ, MDC, UF) and `EEX2010` (18)**: no public institution carries both. MDC and FSCJ teach the same teacher-preparation
+  introduction as `EEX2010`; **UF's `EEX2000` is a different course** (*Impact of Disabilities: Home, Community and Workplace*, Disabilities in
+  Society minor). Published as one guide with both versions labelled and a syllabus test (a split candidate in the `CLP4302` sense; the
+  `-SCNS` half would be the MDC/FSCJ reading). The live `EEX2010` guide does not mention `EEX2000`.
+
+Informational, no decision needed:
+
+- **`DEP2002`**: St. Johns River (birth to middle childhood) and Santa Fe (conception to puberty) stop before adolescence; Broward and PHSC
+  carry it as Gordon Rule writing. Not the same course as `DEP2004` (lifespan); the guide says so.
+- **`EDF2085`**: field hours differ (15 UCF/FAMU, 18 UNF, 30 UF); USF (*Education, Diversity, and Global Society*) and FSU frame it as
+  global/society rather than classroom; UF lets `EDF2085` or `EEX2000` fill one critical-tracking slot. The statewide inventory shows SFSC
+  and TSC rows the SCNS flat file does not; FSCJ's Coursedog record is inactive since 2025.
+- **`EDF3609`**: two carriers, two audiences (UF junior standing; Valencia's Educator Preparation Institute for degree holders).
 
 ## Resolved
 

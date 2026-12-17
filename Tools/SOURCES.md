@@ -27458,3 +27458,37 @@ all eight (8 updated, 0 failed). 0 guide requests and 0 career-path requests wai
 - **`EDF2130`** is not a single common prerequisite (UCF: `EDF 2005`); **`EDF3210`** UF survey vs FAU teacher-preparation; **`EDF2051`**
   Valencia teaches it inside its EPI; **`APK3004`** statewide *Kinesiology* means the structural course elsewhere; **`DEP3402`** has no
   public carrier, not listed.
+
+## Batch 306 — scheduled request check (education foundations II), 2026-12-17
+
+Five requests waiting (`EDF2005`, `EDF2085`, `EDF3609`, `DEP2002`, `EEX2000`), all asked for an Education PlusBook; one REVIEW_QUEUE mention
+(`EDF2005` in item 186, a mention only, not a hold). **All five written, validated clean, pushed and confirmed live**; none declined or held.
+Base data sent (5 updated, 0 failed). 0 guide requests and 0 career-path requests waiting at the end. Scripts in `scratchpad/b306/`: `g.py`
+(all five, importing `b296/common.py`), `send_base.py [IDS] [--push]`, `fetch.py` (`KEY=<regex>` and `N=<n>` before the URLs), `show.py FILE
+REGEX [WIDTH] [MAX]` for windows from saved pages.
+
+### Source register
+
+- ✅ **Statewide inventory** (`b271_inv.py`): descriptions for every carrier of `EDF2085`, `EDF3609`, `EEX2000`, `DEP2002` (outcomes for PHSC,
+  SJRSC, BC, UNF, FSCJ, LSSC, SFSC, FSU, USF, MDC; texts Berger at LSSC, Papalia at SJRSC).
+- ✅ **UF** `catalog.ufl.edu/search/?P=EDF%202085` (30 field hours, 15 diverse; critical tracking *EDF 1005, EDF 2085 / EEX 2000, EME 2040*),
+  `?P=EDF%203609` (junior standing), `?P=EEX%202000`, and `/UGRD/colleges-schools/UGEDU/DIS_UMN/`.
+- ✅ **Valencia** EDF list (`EDF 2005` new shared description, 3 contact/week; `EDF 3609` EPI only; `EDF 3940` 60 clinical hours).
+- ✅ **The shared `EDF2005` description**: PBSC smartcatalog `edf2005`, `seminolestate.edu/catalog/courses/edf2005`, FAU Coursedog cache
+  (effective 2026-08-15), MDC `EDF1005` competency PDF (same text). ❓ The text says *"in accordance with Florida Statutes"*: a search pointed
+  to ch. 2025-107 (CERT pathway, s. 1012.552) but the enacted course requirement was **not** confirmed, so the guide names no statute for it.
+  `flsenate.gov/Laws/Statutes/2026/1004.04` read (uniform core curricula on the FEAPs; 60 preservice field hours before student teaching).
+- ✅ **UCF** `ucf.edu/degree/elementary-education-bs/k-6-certification/` (`EDF 2005` in the first fall term).
+- ✅ **FSCJ** Coursedog cache: `DEP2002` (45 contact hours; prerequisite `PSY1012`, "a state requirement", and ENC1101 placement); `EDF2085`
+  inactive since 2025-08-21. **FIU** cache `EDF2085`. **PHSC** smartcatalog `dep-2002` (Gordon Rule, `PSY 1012`).
+- ✅ **MDC** competency PDF `EEX2000 Introduction to Exceptional Student Education.pdf`. ❌ MDC `EDF2085` PDF 404 (MDC does not carry it).
+- ✅ Links read: exceptionalchildren.org; O*NET 25-2011, 21-1021, 39-9011, 21-1093, 21-1015, 25-9031, 25-2052, 25-9042. ❌ sites.ed.gov/idea
+  (403); UNF catalogue search URLs (404); LSSC smartcatalog `dep-2002` path (404).
+
+### Findings (REVIEW_QUEUE item 187)
+
+- ⚠⚠ **`EDF2005` (14) and `EDF1005` (24): one course, two numbers, same statewide title, zero overlap across 38 public institutions**, now
+  with one shared word-for-word description. The gateway-split drill (Tools/CLAUDE.md, general chemistry) applies to education too.
+- **`EEX2000` (3) vs `EEX2010` (18)**: no overlap; UF's `EEX2000` is a disability-studies course, not the teacher-preparation one.
+- **`DEP2002`** age range ends at middle childhood (SJRSC) or puberty (SFC) at two carriers; not `DEP2004`.
+- **`EDF2085`** field hours 15/18/30 by university; **`EDF3609`** two audiences (UF major vs Valencia EPI).
