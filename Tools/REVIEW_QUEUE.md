@@ -4801,6 +4801,10 @@ Five requested courses were published in batch 307, each with the finding in its
   Psychology*, the same subject, and **no public institution carries both** (12 in all). FSCJ's old `DEP2102` record is inactive and it now
   teaches the subject as `DEP2002`. The `DEP2102` guide says so; **the live `DEP2002` guide (v1.0, batch 306) does not mention `DEP2102`.**
   A one-paragraph twin note would bump it to v1.1: **decide whether to** (same question as item 187 for `EDF1005`).
+- ⚠ **Extended in batch 308: there is a THIRD number, `DEP2001`** (4 public carriers: FGC, FIU, GCSC, PESC; statewide *Basic Devel
+  Psy/Infancy & Childhood*), again with no overlap, so 16 public institutions teach the subject under three numbers. The new `DEP2001`
+  guide names both twins; **neither the `DEP2002` nor the `DEP2102` guide names `DEP2001`.** Same decision: whether to add twin notes (v1.1)
+  to the two live guides.
 - **`EDF4604`** (FIU, SPC; statewide *Foundations of Education*): FIU teaches *Cultural & Social Foundations of Education* (school, policy and
   society; Global Learning), SPC teaches *Education in America*, mostly conflict resolution, communication and professional soft skills. Two
   carriers, two courses: published as one guide with both labelled and a transfer warning. **A split candidate in the `CLP4302` sense**;

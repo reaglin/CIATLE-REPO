@@ -27524,3 +27524,37 @@ requests and 0 career-path requests waiting at the end. Scripts in `scratchpad/b
 - **`EDF4604`**: FIU social foundations vs SPC professional soft skills; split candidate, SPC's programme possibly closed.
 - **`EDF3214`**: nine of ten carriers are state colleges with education B.S. degrees; age focus differs (SJR early childhood, USF adolescence).
 - **`EDF2720`** vs **`EDF4603`**: lower and upper division on the same ground, both at UCF.
+
+## Batch 308 — scheduled request check (education foundations IV), 2026-12-17
+
+Three requests waiting (`EDF3604`, `DEP2001`, `EDF4782`), all asked for an Education PlusBook; one REVIEW_QUEUE mention (`DEP2001` via
+item 188, a mention only, not a hold). **All three written, validated clean, pushed and confirmed live**; none declined or held. Base data
+sent (3 updated, 0 failed). 0 guide requests and 0 career-path requests waiting at the end. Scripts in `scratchpad/b308/`: `g.py` (all
+three, importing `b296/common.py`), `send_base.py [IDS] [--push]` (now prints `clockHours` too), `fetch.py`, `show.py` (as in b307).
+
+### Source register
+
+- ✅ **Statewide inventory** (`b271_inv.py`): descriptions for every carrier; USF `EDF 3604` outcomes and readings (Arum and Beattie, Spring,
+  Tozer); PESC `DEP 2001` outcomes and text (Martorell, *Child* 3rd); FGC `DEP 2001` (prenatal through late teens; ENC/REA readiness
+  prerequisite); FIU `EDF 4782` outcomes, 18-item topic list and text (Essex); FSW `EDF 4782` outline, outcomes and critical tasks (IDEA,
+  META Consent Decree, old rule numbers 6B-1.001/6B-1.006). ⚠ FIU's `EDF 4782` Global Learning outcomes in the inventory speak of *"early
+  American history"* — copied from another course; not quoted. Keiser (private) also carries `EDF 3604`; not used.
+- ✅ **UF** `catalog.ufl.edu/search/?P=EDF%203604` (sophomore standing; 6,000 words of the writing requirement; B.A. Education Sciences
+  specializations). **Gulf Coast** `gulfcoast.edu/catalog/current/courses/dep/index.html` (`DEP 2001` *Infant and Child Psychology*, fall and
+  spring, 3 lecture hours). **Pensacola State** smartcatalogiq 2025-2026 `.../courses/dep-developmental-psychology/2000/dep-2001` (FCCPC/CDA
+  120 hours; FA, SP, SU; the 10 observation hours are only in the older inventory record).
+- ✅ **FIU cache**: `DEP2001` active (Fall/Spring/Summer, no requisites); `EDF4782` active since 2024-08-01, Fall Term Only, Global Learning;
+  ⚠ `EDF3604` *Schooling in America* **inactive** (3.33 credits, a 1979 record) — so SCNS's two carriers are UF and USF.
+- ✅ Law and links read: Rule 6A-10.081 on Cornell LII (history: *"Formerly 6B-1.006"*, amended 2016–2024); F.S. 1012.795 (EPC discipline);
+  F.S. 402.305(3) (one CDA/FCCPC-credentialed staff member per 20 children; level 2 screening); `cdacouncil.org`; `studentprivacy.ed.gov/ferpa`;
+  Rule 6A-5.065; O*NET 25-1081, 11-9032, 11-9031. ❌ Florida Gateway 2026-27 catalogue PDF (404); DCF child care training page (404);
+  `supreme.justia.com` (403 Cloudflare), so no case links; FSW catalogue not tried (empty 202 before).
+
+### Findings (REVIEW_QUEUE item 188, extended)
+
+- ⚠⚠ **Introductory child psychology runs under THREE numbers with no overlap: `DEP2001` (4: FGC, FIU, GCSC, PESC), `DEP2002` (8),
+  `DEP2102` (4) — 16 public institutions.** `DEP2004` (30) is the lifespan course, not a twin. `DEP2001`'s span differs by carrier: GCSC ends
+  at early childhood, PESC and FGC run through adolescence.
+- **`EDF4782`**: FIU 3 credits, FSW 2 (resolved by name in the guide); FSW cites the superseded 6B rule numbers. `EDF4603` (7) covers related
+  ground.
+- **`EDF3604`**: both carriers describe a sociology-of-education, writing-heavy course; FIU's old record is inactive.
