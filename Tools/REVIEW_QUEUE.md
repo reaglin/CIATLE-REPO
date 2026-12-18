@@ -26,14 +26,14 @@ continues around every one of them.
 
 | | Count |
 |---|---|
-| ⏳ **Awaiting a decision from Ron** | **98** |
+| ⏳ **Awaiting a decision from Ron** | **99** |
 | Informational — recorded, no decision needed | 60 |
 | ✅ Resolved | 31 |
-| **Total items** | **189** |
+| **Total items** | **190** |
 
 ---
 
-### ⏳ Awaiting a decision (98)
+### ⏳ Awaiting a decision (99)
 
 | # | Item |
 |---|---|
@@ -135,6 +135,7 @@ continues around every one of them.
 | **187** | `EDF2005`/`EDF1005` and `EEX2000`/`EEX2010` — one course, two numbers, no overlap (found 2026-12-17, batch 306) — **decide whether the live `EDF1005` guide should name its twin** |
 | **188** | `DEP2102`/`DEP2002` — one subject, two numbers, no overlap; `EDF4604` two different courses (found 2026-12-17, batch 307) — **decide whether the live `DEP2002` guide should name its twin, and whether `EDF4604` is a split** |
 | **189** | `EDG2000`, `EDG2940`, `RED2010` — one number, different courses (found 2026-12-17, batch 309) — **split candidates** |
+| **190** | `EEX3754` two courses on one number; adolescent psychology on three numbers by level (found 2026-12-18, batch 310) — **split candidate** |
 
 ### Informational — no decision needed (60)
 
@@ -4846,6 +4847,31 @@ Informational, no decision needed:
   course; not used.
 - **`TSL2084`** (CF, SSCF): identical outcomes and text. Whether it counts toward Rule 6A-6.0907 ESOL training or the 15-hour ESOL
   Endorsement (Rule 6A-4.0244) is the district's call; the guide says ask.
+
+## 190. ⚠ `EEX3754` two courses on one number; adolescent psychology on three numbers by level (found 2026-12-18, batch 310) — **split candidate**
+
+Five requested courses were published in batch 310 (`DEP2302`, `EEX4094`, `EEX3294`, `EEX3754`, `EEX4024`), each with its finding in the guide.
+
+- **`EEX3754`** (statewide *Family Focused Involvement in Early Childhood*): ⚠ **UNF teaches *Impact of Disabilities on Families, Schools, and
+  Communities* at 3 credits** (Disability Services minor elective, interviews with people with disabilities, adult and community settings);
+  **FAU teaches *Building Family, Community and School Partnerships* at 2 credits** (B.E.C.E. majors only, family partnerships in early care).
+  Different subject and credit; FAU's is closer to the statewide title. Published as one guide with both labelled, credits 3 (UNF, the
+  requested title; the site already showed 3; base data sent with `creditHours` 3 over a 2-2 tie). **Split candidate**: `-SCNS`/`-FAU` would be
+  the family-partnership course, `-UNF` the disability-impact course.
+
+Informational, no decision needed:
+
+- **Adolescent psychology runs on three numbers split by level, no overlap**: `DEP2302` (5 FCS: BC, FSCJ, FSWSC, PHSC, SJRSC), `DEP3305` (FIU,
+  FSU), `DEP4305` (FAU, FGCU, UF, UWF; live guide). The `DEP2302` guide warns that a 2000-level course cannot supply upper-division hours.
+  Ron may want the live `DEP4305` guide to name `DEP2302` (same pattern as items 187-188).
+- **`EEX4024`**: Miami Dade (P-12 special education law for teachers) vs UNF (disability law across school, college and agencies, Disability
+  Services minor); same subject, different audience; guide carries a syllabus test. Twins `EEX4520` (UF), `EEX3520` (LSSC).
+- **`EEX4094`**: FIU, MDC, IRSC teach education of autistic students (FIU: written to the state nature-of-autism and 20-hour field requirement,
+  Rule 6A-4.01796 areas a and e); ⚠ SPC's *Nature and Diagnostic Assessment of Autism* leans to diagnosis (others teach that in `EEX4232`).
+  LSSC has no description in the statewide record.
+- **`EEX3294`** (CC, FGC, PSC; state-college bachelor's programmes): differentiation also runs as `EEX4294` (MDC, SPC, UF), `EEX4486` (BC, FSU),
+  `EEX3084` (VC). Chipola's outcomes teach learning styles and multiple intelligences; the guide notes the research does not support
+  learning-styles matching.
 
 ## Resolved
 

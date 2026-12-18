@@ -27593,3 +27593,35 @@ five, importing `b296/common.py`), `send_base.py [IDS] [--push]`, `fetch.py`, `s
 - **`EDG2940`**: three courses under an experiential heading; FSCJ's is 6 credits/165 hours (early childhood observation).
 - **`RED2010`**: reading methods (CF, SSCF), PK-6 content (IRSC), early childhood language arts (SFC); CF's outline still says five elements.
 - **`EME2040`**: 34 carriers, uniform 3 credits; content ranges from productivity to AI; UWF's covers organisational settings too.
+
+## Batch 310 — scheduled request check (education foundations VI), 2026-12-18
+
+Five requests waiting (`DEP2302`, `EEX4094`, `EEX3294`, `EEX3754`, `EEX4024`), all asked for an Education PlusBook; no REVIEW_QUEUE note on
+any. **All five written, validated clean, pushed and confirmed live**; none declined or held. Base data sent (5 updated, 0 failed; `EEX3754`
+kept at 3 credits over a 2-2 tie). 0 guide requests and 0 career-path requests waiting at the end. Scripts in `scratchpad/b310/`: `g.py` (all
+five, importing `b296/common.py`), `send_base.py [IDS] [--push]`, `fetch.py`, `show.py`, `cache.py` (Coursedog cache records), `exists.py`
+(is a course listed, does it have a guide); a local `inv.txt` (statewide inventory rows; regenerate with `b271_inv.py`).
+
+### Source register
+
+- ✅ **Statewide inventory** (`b271_inv.py`): descriptions for all five `DEP 2302` carriers (FSCJ topic outline with hours per topic, Santrock
+  text; PHSC's record is a 1970s-era objectives list, not quoted beyond Kohlberg); FIU, IRSC (Scheuermann), MDC (5 competencies), SPC (Buron
+  and Wolfberg) `EEX 4094`, ⚠ **LSSC has no row**; CC (Smith et al.), PSC (ESOL standards, grade 4-6 placement), FGC (RTI/MTSS) `EEX 3294`;
+  FAU (Berger) and UNF (Marini and Stebnicki) `EEX 3754`; MDC (3 competencies) and UNF (Weber) `EEX 4024`.
+- ✅ **Coursedog caches**: FIU `EEX4094` *Autism: Nature and Needs*, active, 3 credits; FAU `EEX3754` active since 2020, 2 credits, 2 contact
+  hours a week, B.E.C.E. only; FSCJ `DEP2302` active from 2026-08-26, **45 contact hours published**.
+- ✅ Law and links read 2026-12-18 (Cornell LII): **Rule 6A-4.01796 Endorsement in Autism** (12 semester hours: nature; AT and AAC; behaviour
+  and PBS; assessment and diagnosis; field experience); Rule 6A-4.01793 Severe or Profound (ASD option: 6 hours incl. 3 of field
+  experience); Rule 6A-4.01795 ESE K-12 Plan Two; Rule 6A-6.03023 (ASD eligibility, definition read); ⚠ 6A-4.01791 is the **Gifted**
+  endorsement and 6A-4.01792 PreK Disabilities — not autism. F.S. 1003.57 (the 80 percent "regular class" term). ADA.gov; CAST UDL
+  Guidelines; Family Network on Disabilities (`fndusa.org`, four languages); 988lifeline.org; O*NET 25-2052, 25-2058, 25-9042, 21-1093.
+  ❌ `sites.ed.gov/idea` and `ed.gov` IDEA page (403 "Service unavailable"); `cdc.gov/autism` (403 Akamai); IRIS Center (403); OpenStax
+  *Lifespan Development* page renders client-side, content not readable, so not linked.
+
+### Findings (REVIEW_QUEUE item 190)
+
+- **`EEX3754`**: UNF disability-impact course (3 cr) vs FAU early-care family partnerships (2 cr) — split candidate.
+- **Adolescent psychology**: `DEP2302` (5 FCS) / `DEP3305` (FIU, FSU) / `DEP4305` (FAU, FGCU, UF, UWF) — three numbers by level, no overlap.
+- **`EEX4024`**: MDC P-12 teacher law vs UNF disability services (school, college, agency) — audience divergence.
+- **`EEX4094`**: SPC's version leans to diagnostic assessment; FIU's is written to the state autism requirements.
+- **`EEX3294`**: differentiation also under `EEX4294`, `EEX4486`, `EEX3084`.
