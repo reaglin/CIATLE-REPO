@@ -418,3 +418,16 @@ python queue_mgr.py mark BSC1005C --state queued
    misleading (it shows you what it parsed, which may include corrupted
    characters), so confirm the actual file content with `Format-Hex` or
    `Get-Content -Encoding Byte`.
+
+## Unattended sign-in (check-requests)
+
+`check_requests.ps1` starts Claude Code with `claude -p`. With no token it uses the interactive Claude Code
+sign-in, which expires every few weeks; the scheduled 4 AM run then fails. To make it last a year:
+
+1. In a terminal, run `claude setup-token`, sign in in the browser it opens, and copy the token it prints.
+2. Save it, outside git, with PowerShell:
+   `Set-Content "$env:USERPROFILE\.claude\fcr-oauth-token.txt" '<the token>'`
+3. Run `check-requests -CheckOnly` and then `check-requests`: the script prints *Using the long-lived token*.
+
+The token is set only for that run (`CLAUDE_CODE_OAUTH_TOKEN`), so interactive sessions keep their own sign-in.
+When it expires (a year), repeat steps 1-2.

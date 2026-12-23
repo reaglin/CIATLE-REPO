@@ -136,6 +136,17 @@ $allowed = @(
     'PowerShell(Get-Content *)', 'PowerShell(Invoke-RestMethod *)'
 )
 
+# The interactive Claude Code sign-in expires every few weeks; an unattended run needs a long-lived token
+# (made once with `claude setup-token`, valid a year). It is kept outside git in this file, and is set only for
+# this run, so Ron's interactive sessions keep their own sign-in.
+$tokenFile = Join-Path $env:USERPROFILE '.claude\fcr-oauth-token.txt'
+if (Test-Path $tokenFile) {
+    $env:CLAUDE_CODE_OAUTH_TOKEN = (Get-Content $tokenFile -Raw).Trim()
+    Write-Host "Using the long-lived token in $tokenFile."
+} else {
+    Write-Host "No long-lived token ($tokenFile): using your Claude Code sign-in, which expires. See Tools\README.md, 'Unattended sign-in'." -ForegroundColor Yellow
+}
+
 Write-Host "Starting Claude Code (this usually takes a while; the report appears when it finishes)..."
 Write-Host "Log: $log"
 Write-Host ""
