@@ -26,14 +26,14 @@ continues around every one of them.
 
 | | Count |
 |---|---|
-| ⏳ **Awaiting a decision from Ron** | **100** |
+| ⏳ **Awaiting a decision from Ron** | **101** |
 | Informational — recorded, no decision needed | 60 |
 | ✅ Resolved | 31 |
-| **Total items** | **191** |
+| **Total items** | **192** |
 
 ---
 
-### ⏳ Awaiting a decision (100)
+### ⏳ Awaiting a decision (101)
 
 | # | Item |
 |---|---|
@@ -137,6 +137,7 @@ continues around every one of them.
 | **189** | `EDG2000`, `EDG2940`, `RED2010` — one number, different courses (found 2026-12-17, batch 309) — **split candidates** |
 | **190** | `EEX3754` two courses on one number; adolescent psychology on three numbers by level (found 2026-12-18, batch 310) — **split candidate** |
 | **191** | `CIS3361` three courses on one number (found 2026-12-22, batch 312) — **split candidate** |
+| **192** | `CIS2350` two courses on one number (found 2026-12-23, batch 313) — **split candidate** |
 
 ### Informational — no decision needed (60)
 
@@ -4892,6 +4893,21 @@ Informational, no decision needed:
   when the SCNS flat file is next refreshed. UCF and USF teach the subject as `CIS3362`.
 - **`CNT4406`** and **`CNT4403`** are near twins with no overlap in carriers (5 and 7); the live `CNT4403` guide does not name `CNT4406`.
 - **`CIS4204`** / `CIS4200` (upper division, USF carries both) / `CIS2352` (nine state colleges): one subject, three numbers.
+
+## 192. ⚠ `CIS2350` two courses on one number (found 2026-12-23, batch 313) — **split candidate**
+
+Ten requested courses were published in batch 313 (`CIS4200`, `CIS4253`, `CIS4365`, `CIS4364`, `CIS4203`, `CIS2352`, `CIS2381`, `CIS1531`, `CIS2350`,
+`CIS2772`), each with its finding in the guide.
+
+- **`CIS2350`** (statewide *Computer Security*): **Miami Dade (4 cr) and Florida Gateway (3 cr) teach intermediate cybersecurity analysis** (Florida Gateway
+  names CompTIA CySA+); ⚠ **Daytona State (3 cr) teaches *Principles of Information Assurance***, an introductory security course, and has its analysis course on
+  `CIS2121`. Published as one guide on the analysis course, with Daytona's labelled and pointed to `CTS1120`. **Split candidate**: `-SCNS`, `-DSC`.
+
+Informational, no decision needed:
+
+- **CySA+ V3 (English) retired on 2026-12-22.** Live guides written before that date and naming the exam say it "retires"; reword them when next republished.
+- **`CIS2772`** (FSW, Hillsborough, Tallahassee State) and Pensacola's **`CIS2722C`** have the same title, one digit apart. Possibly a mistyped number; the guide warns about it.
+- **`CIS4253`** at Broward: required by the 2026-27 catalogue, which prints no entry for it.
 
 ## Resolved
 
