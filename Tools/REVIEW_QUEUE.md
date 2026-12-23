@@ -26,14 +26,14 @@ continues around every one of them.
 
 | | Count |
 |---|---|
-| ⏳ **Awaiting a decision from Ron** | **101** |
+| ⏳ **Awaiting a decision from Ron** | **102** |
 | Informational — recorded, no decision needed | 60 |
 | ✅ Resolved | 31 |
-| **Total items** | **192** |
+| **Total items** | **193** |
 
 ---
 
-### ⏳ Awaiting a decision (101)
+### ⏳ Awaiting a decision (102)
 
 | # | Item |
 |---|---|
@@ -138,6 +138,7 @@ continues around every one of them.
 | **190** | `EEX3754` two courses on one number; adolescent psychology on three numbers by level (found 2026-12-18, batch 310) — **split candidate** |
 | **191** | `CIS3361` three courses on one number (found 2026-12-22, batch 312) — **split candidate** |
 | **192** | `CIS2350` two courses on one number (found 2026-12-23, batch 313) — **split candidate** |
+| **193** | `CIS4367` two courses on one number (found 2026-12-23, batch 314) — **split candidate** |
 
 ### Informational — no decision needed (60)
 
@@ -4908,6 +4909,18 @@ Informational, no decision needed:
 - **CySA+ V3 (English) retired on 2026-12-22.** Live guides written before that date and naming the exam say it "retires"; reword them when next republished.
 - **`CIS2772`** (FSW, Hillsborough, Tallahassee State) and Pensacola's **`CIS2722C`** have the same title, one digit apart. Possibly a mistyped number; the guide warns about it.
 - **`CIS4253`** at Broward: required by the 2026-27 catalogue, which prints no entry for it.
+
+## 193. ⚠ `CIS4367` two courses on one number (found 2026-12-23, batch 314) — **split candidate**
+
+Five requested courses were published in batch 314 (`CIS4622`, `CNT4524`, `CJE4694`, `CIS4367`, `CTS1110`), each with its finding in the guide.
+
+- **`CIS4367`** (statewide *Architecting Operating System Security*): **FAU teaches operating systems security** after COP 4610; ⚠ **Florida Polytechnic teaches
+  *Computer Security***, a broader first course (access control, database security, malware, policy) after programming, close to `CIS4360`. Published as one guide on the
+  shared core, with a table and a test for telling the two apart. **Split candidate**: `-SCNS` (from FAU), `-FLPOLY` (⚠ six letters; the id pattern allows five).
+
+Informational, no decision needed:
+
+- **`CIS4622`**: Florida Polytechnic's *Secure Systems Lab* needs three security courses first; FGCU and USF need one programming course. Same subject, different level.
 
 ## Resolved
 
