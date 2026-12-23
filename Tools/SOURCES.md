@@ -27647,3 +27647,38 @@ course listed).
   `goglobal.fiu.edu/courses/graduation-requirement/` (301 → 404); smarthistory.org (403); Khan Academy (client challenge); Met Heilbrunn
   Timeline (429). ⚠ FIU's Global Learning requirement: a search result cites an FIU advising PDF saying it ends Fall 2026 — unconfirmed, so
   the guide tells students to ask an adviser.
+
+## Batch 312 — scheduled request check (upper-division cybersecurity), 2026-12-22
+
+Five requests waiting (`CIS3360`, `CIS4204`, `CIS4362`, `CNT4406`, `CIS3361`), all asked for a Cybersecurity PlusBook; no REVIEW_QUEUE note
+on any. **All five written, validated clean, pushed and confirmed live** (live HTML length equals the draft); none declined or held. Base
+data sent (5 updated, 0 failed). 0 guide requests and 0 career-path requests waiting at the end. Scripts in `scratchpad/b312/`: `g.py` (all
+five, importing `b296/common.py`), `send_base.py [--push]` (one flat-file pass), `fetch.py` (parallel, one request at a time per host),
+`show.py REGEX WIDTH FILE...`; and `scratchpad/b312_recs.py ID...` (flat-file rows and Coursedog cache records).
+
+### Source register
+
+- ✅ **Statewide inventory** (`b271_inv.py`): descriptions for every public carrier of all five. ⚠ It also holds **USF `CIS 4362`**
+  *Cryptography: Theory and Practice* (post-quantum, OpenSSL), which is in neither the SCNS flat file (September copy) nor USF's inventory.
+- ✅ **UF** `catalog.ufl.edu/search/?P=CIS%204362` and `%204204` (CIS4362 now lists COT 3100 only). ✅ **USF**
+  `cloud.usf.edu/academic-programs/details/prefix/CIS/code/{3360,3362,4204}`: server-rendered, one page per course; 4362 returns an error page.
+- ✅ **Miami Dade competency PDFs** need the exact title in the file name: `CIS3360%20Principles%20of%20Information%20Security.pdf`,
+  `CIS3361%20Information%20Security%20Management.pdf`, `CIS4204%20Ethical%20Hacking%20I.pdf` (Fall 2025), under `mdc.edu/asa/documents/competencies/pdf/`.
+- ✅ **IRSC** `irsc.smartcatalogiq.com/en/current/catalog/courses/cnt-computer-information-technology/4000/cnt-4406` (2026-27, rewritten
+  description, $20 lab fee) and **PBSC** `palmbeachstate.smartcatalogiq.com/en/current/catalog/courses/cnt-bas-information-management/4000/cnt4406`.
+- ✅ **Florida Poly syllabi** `floridapoly.edu/wp-content/uploads/2026/01/CIS-4204-01_SP-2026.pdf` and `CIS-4362-01_SP-2026.pdf` (its
+  prerequisites differ from the state record). ✅ Seminole State `CIS3360`; FSU `CNT5412` syllabus; UCF `CIS3362` Fall 2026 syllabus.
+- ✅ **Coursedog caches**: FAU `CIS4362`, FSU `CNT4406` (3 hours a week), FIU `CNT4406` *"Inactivated per 2024 SCNS review"*.
+- ❌ No current page found: UCF `CIS3360` (only a 2012 syllabus; guide says to confirm), Pensacola State and Florida SouthWestern `CIS3361`
+  (404 / empty 202), UNF, FAMU, St. Johns River. The state record is used and labelled in the guides.
+- ✅ **Outside links read**: NIST SP 800-12 r1, 800-30 r1, 800-34 r1, 800-52 r2 (⚠ revision announced 2026-11-19), 800-53 r5, 800-77 r1,
+  800-100, 800-115; FIPS 197, 203, 204; RFC 8446; Boneh-Shoup; Handbook of Applied Cryptography; Cryptopals; SEED Labs; Anderson; MIT 6.875;
+  OWASP WSTG and Top 10 (now at `owasp.org/projects/...`); Kali; Wireshark; OverTheWire; ISACA CISM; ISC2 CC and CISSP (⚠ new CISSP outline
+  2027-04-15); PenTest+; OffSec PEN-200; F.S. ch. 815, 501.171, 282.318; O*NET 15-1299.04/.05, 15-1252, 15-2021. ❌ EC-Council CEH (403), not linked.
+
+### Findings (REVIEW_QUEUE item 191)
+
+- **`CIS3361`**: three courses on one number (management; computer security; penetration testing) — split candidate.
+- **`CIS3360`**: technical (UCF) vs organisational (USF) introduction. **`CNT4406`**: applied cryptography, attack and defence, or management (UNF).
+- **`CIS4204`**: also `CIS4200` at upper division (USF carries both) and `CIS2352` at nine state colleges.
+- ⚠ **FAMU `CNT4406`** names COP 2532, which no public institution carries (dangling for everybody).

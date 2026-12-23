@@ -26,14 +26,14 @@ continues around every one of them.
 
 | | Count |
 |---|---|
-| ⏳ **Awaiting a decision from Ron** | **99** |
+| ⏳ **Awaiting a decision from Ron** | **100** |
 | Informational — recorded, no decision needed | 60 |
 | ✅ Resolved | 31 |
-| **Total items** | **190** |
+| **Total items** | **191** |
 
 ---
 
-### ⏳ Awaiting a decision (99)
+### ⏳ Awaiting a decision (100)
 
 | # | Item |
 |---|---|
@@ -136,6 +136,7 @@ continues around every one of them.
 | **188** | `DEP2102`/`DEP2002` — one subject, two numbers, no overlap; `EDF4604` two different courses (found 2026-12-17, batch 307) — **decide whether the live `DEP2002` guide should name its twin, and whether `EDF4604` is a split** |
 | **189** | `EDG2000`, `EDG2940`, `RED2010` — one number, different courses (found 2026-12-17, batch 309) — **split candidates** |
 | **190** | `EEX3754` two courses on one number; adolescent psychology on three numbers by level (found 2026-12-18, batch 310) — **split candidate** |
+| **191** | `CIS3361` three courses on one number (found 2026-12-22, batch 312) — **split candidate** |
 
 ### Informational — no decision needed (60)
 
@@ -4872,6 +4873,25 @@ Informational, no decision needed:
 - **`EEX3294`** (CC, FGC, PSC; state-college bachelor's programmes): differentiation also runs as `EEX4294` (MDC, SPC, UF), `EEX4486` (BC, FSU),
   `EEX3084` (VC). Chipola's outcomes teach learning styles and multiple intelligences; the guide notes the research does not support
   learning-styles matching.
+
+## 191. ⚠ `CIS3361` three courses on one number (found 2026-12-22, batch 312) — **split candidate**
+
+Five requested courses were published in batch 312 (`CIS3360`, `CIS4204`, `CIS4362`, `CNT4406`, `CIS3361`), each with its finding in the guide.
+
+- **`CIS3361`** (statewide *Information Technology Security Management*): **Miami Dade (4 cr) and Florida SouthWestern (3 cr) teach security
+  management**, the statewide subject; ⚠ **Florida Polytechnic teaches *Fundamentals of Computer Security*** (access control, OS and database
+  security, after object-oriented programming); ⚠ **Pensacola State teaches *Security Testing and Auditing*, a penetration testing course**
+  (its record cites the CPTE exam). Published as one guide on the management course, with the other two labelled and pointed to `CIS3360`,
+  `CIS4360` and `CIS4204`. **Split candidate**: `-SCNS`, `-FLPOLY`, `-PESC`. The last two rest on the state record; no current catalogue page
+  was found for either.
+
+Informational, no decision needed:
+
+- **`CIS3360`**: UCF's is technical (C programming first); USF's is an organisational overview with no prerequisite. Same subject, one guide.
+- **`CIS4362`**: USF has filed the number in the statewide inventory but does not list it publicly, so it is not counted as a carrier. Re-check
+  when the SCNS flat file is next refreshed. UCF and USF teach the subject as `CIS3362`.
+- **`CNT4406`** and **`CNT4403`** are near twins with no overlap in carriers (5 and 7); the live `CNT4403` guide does not name `CNT4406`.
+- **`CIS4204`** / `CIS4200` (upper division, USF carries both) / `CIS2352` (nine state colleges): one subject, three numbers.
 
 ## Resolved
 

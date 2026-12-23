@@ -1632,6 +1632,7 @@ MVW4344,PRINCIPAL APPLIED BASSOON,8,skipped,992,2026-09-04T01:12:11Z,,,Applied m
 PCB4253C,DEVELOPMENTAL BIOLOGY,8,skipped,992,2026-09-04T01:12:11Z,,,"UWF publishes no C-suffix entry for this number. The UWF halves are published separately and both are live: the lecture and the L laboratory (batches 134-135). Standing split-family rule, Tools/CLAUDE.md."
 PLA2930,SELECTED TOPICS IN PARALEGAL STUDIES,8,skipped,992,2026-08-31T00:09:01Z,,,Daytona State College project - skipped: shell course (internship/special topics/thesis etc.)
 RET2934C,RESPIRATORY CARE SEMINAR,8,skipped,992,2026-08-31T00:09:01Z,,,Daytona State College project - skipped: shell course (internship/special topics/thesis etc.)
+CIS3360,PRINCIPLES OF INFORMATION SECURITY,7,pushed,993,2026-12-23T02:06:24Z,2026-12-23T02:06:21Z,2026-12-23T02:06:33Z,(added by reconcile from orphan draft)
 ACG4682,FRAUD EXAMINATION,7,pushed,993,2026-09-04T01:12:11Z,2026-09-05T20:50:48Z,2026-09-05T20:50:57Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 ANT3212,PEOPLES OF THE WORLD,7,pushed,993,2026-09-04T01:12:11Z,2026-09-04T09:35:16Z,2026-09-04T09:50:26Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 ANT3610,LANGUAGE AND CULTURE,7,pushed,993,2026-09-04T01:12:11Z,2026-09-04T09:37:19Z,2026-09-04T09:50:26Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -1704,6 +1705,7 @@ MVW4345,PRINCIPAL APPLIED SAXOPHONE,7,skipped,993,2026-09-04T01:12:11Z,,,Applied
 PCB4723C,ANIMAL PHYSIOLOGY,7,skipped,993,2026-09-04T01:12:11Z,,,"UWF publishes no C-suffix entry for this number. The UWF halves are published separately and both are live: the lecture and the L laboratory (batches 134-135). Standing split-family rule, Tools/CLAUDE.md."
 SLS2940,SERVICE LEARNING,7,skipped,993,2026-08-31T00:09:01Z,,,Daytona State College project - skipped: shell course (internship/special topics/thesis etc.)
 TPP3251C,ACTING THE SONG,7,skipped,993,2026-09-04T01:12:11Z,,,"No UWF equivalent at any suffix. UWF's musical theatre line runs TPP2167C, TPP2715L, TPP3252C, TPP3257L and TPP3250; it publishes no TPP3251. Genuine no-coverage, not a split family."
+CIS4204,ETHICAL HACKING,6,pushed,994,2026-12-23T02:06:24Z,2026-12-23T02:06:21Z,2026-12-23T02:06:33Z,(added by reconcile from orphan draft)
 ACG1001,PRINCIPLES OF ACCOUNTING,6,pushed,994,2026-10-01T21:18:37Z,2026-10-01T21:18:23Z,2026-10-01T21:19:06Z,(added by reconcile from orphan draft)
 ACG3111,FINANCIAL ACCOUNTING & REPORTING II,6,pushed,994,2026-09-04T01:12:11Z,2026-09-06T03:07:13Z,2026-09-06T03:07:51Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 AFR4211,U.S. DEFENSE POLICY & STRATEG. FORMULAT.,6,pushed,994,2026-09-04T01:12:11Z,2026-09-06T03:42:25Z,2026-09-06T03:42:52Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -1792,6 +1794,7 @@ MVS4343,APP MUS PRIN CELLO,6,skipped,994,2026-09-04T01:12:11Z,,,Applied music: i
 NUR3065L,HEALTH ASSESSMENT,6,skipped,994,2026-09-04T01:12:11Z,,,No UWF equivalent; UWF publishes NUR3067 Health Assessment and Promotion instead (published batch 128). Batch 129.
 NUR4828C,PROFESSIONAL NURSING III,6,skipped,994,2026-09-04T01:12:11Z,,,UWF publishes lecture-only NUR4828; covered by NUR4828 (published batch 128). Batch 129.
 PGY2905C,INDEPENDENT STUDY,6,skipped,994,2026-08-31T00:09:01Z,,,Daytona State College project - skipped: shell course (internship/special topics/thesis etc.)
+CNT4406,NETWORK SECURITY AND CRYPTOGRAPHY,5,pushed,995,2026-12-23T02:06:24Z,2026-12-23T02:06:21Z,2026-12-23T02:06:33Z,(added by reconcile from orphan draft)
 ADV2000C,ADVERTISING,5,pushed,995,2026-09-04T01:12:12Z,2026-09-07T15:04:22Z,2026-09-07T15:04:35Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 AMH4575,THE CIVIL RIGHTS MOVEMENT,5,pushed,995,2026-09-04T01:12:12Z,2026-09-07T01:08:06Z,2026-09-07T01:08:16Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 AMS2010,CIVIL DISCOURSE AND THE AMERICAN POLITICAL ORDER,5,pushed,995,2026-09-04T01:12:12Z,2026-09-07T01:46:47Z,2026-09-07T01:46:57Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -2970,7 +2973,8 @@ TPA4045C,COSTUME DESIGN I,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T21:38:44Z
 TPA4077C,SCENE PAINTING,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T21:38:44Z,2026-09-15T21:39:11Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 TTE3004C,TRANSPORTATION ENGINEERING,1,pushed,999,2026-09-04T01:12:12Z,2026-09-12T02:27:38Z,2026-09-12T02:27:51Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 COM4564C,SOCIAL MEDIA MANAGEMENT,1,skipped,999,2026-09-04T01:12:12Z,,,"No PUBLIC carrier: only carrier is Keiser (private), and the public-institution scope rule applies. Guide written at the bare number COM4564 (UWF), same statewide title and description."
-EUH4434,EUH4434: Italy During the Renaissance,,pushed,1000,2026-12-23T01:55:08Z,2026-12-23T01:55:03Z,2026-12-23T01:55:17Z,(added by reconcile from orphan draft)
+CIS3361,CIS3361: Information Security Management,,pushed,1000,2026-12-23T02:06:24Z,2026-12-23T02:06:21Z,2026-12-23T02:06:33Z,(added by reconcile from orphan draft)
+CIS4362,CIS4362: Introduction to Cryptology,,pushed,1000,2026-12-23T02:06:24Z,2026-12-23T02:06:21Z,2026-12-23T02:06:34Z,(added by reconcile from orphan draft)
 ACG2021,Principles of Financial Accounting,,pushed,1000,2026-10-01T21:24:02Z,2026-10-01T21:23:56Z,2026-10-01T21:24:10Z,(added by reconcile from orphan draft)
 ACG2061,Computers and Accounting,,pushed,1000,2026-11-24T22:55:33Z,2026-11-24T22:54:31Z,2026-11-24T22:56:06Z,(added by reconcile from orphan draft)
 ACG2071,Managerial Accounting,,pushed,1000,2026-11-22T16:43:31Z,2026-11-22T16:43:10Z,2026-11-22T16:43:39Z,(added by reconcile from orphan draft)
@@ -3341,6 +3345,7 @@ ETS2940,Biomedical Engineering Technology Internship,,pushed,1000,2026-05-06T11:
 ETS3543,Programmable Logic Controllers,,pushed,1000,2026-05-04T00:33:01Z,2026-05-02T14:43:58Z,2026-05-02T14:43:58.353700+00:00,(added by reconcile from orphan draft)
 ETS3543L,Introduction to Programmable Logic Controllers Lab,,pushed,1000,2026-11-24T22:55:43Z,2026-11-24T22:54:08Z,2026-11-24T22:56:10Z,(added by reconcile from orphan draft)
 ETS4543C,Applied Programmable Logic Controllers,,pushed,1000,2026-11-21T23:13:09Z,2026-11-21T23:13:01Z,2026-11-21T23:13:13Z,(added by reconcile from orphan draft)
+EUH4434,EUH4434: Italy During the Renaissance,,pushed,1000,2026-12-23T01:55:08Z,2026-12-23T01:55:03Z,2026-12-23T01:55:17Z,(added by reconcile from orphan draft)
 EUH6612,Gender and Power in Europe & Mediterranean,,pushed,1000,2026-11-24T22:55:43Z,2026-11-24T22:45:19Z,2026-11-24T22:56:10Z,(added by reconcile from orphan draft)
 GRA3887C,Traditional Methods in Cartoon Design,,pushed,1000,2026-09-16T15:06:38Z,2026-09-16T15:05:28Z,2026-09-16T15:06:44Z,(added by reconcile from orphan draft)
 HFT1102,Foundations & Pathways in Global Sustainable Tourism,,pushed,1000,2026-11-24T13:38:35Z,2026-11-24T13:38:23Z,2026-11-24T13:38:54Z,(added by reconcile from orphan draft)
