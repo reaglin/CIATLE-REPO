@@ -1792,8 +1792,6 @@ MVS4343,APP MUS PRIN CELLO,6,skipped,994,2026-09-04T01:12:11Z,,,Applied music: i
 NUR3065L,HEALTH ASSESSMENT,6,skipped,994,2026-09-04T01:12:11Z,,,No UWF equivalent; UWF publishes NUR3067 Health Assessment and Promotion instead (published batch 128). Batch 129.
 NUR4828C,PROFESSIONAL NURSING III,6,skipped,994,2026-09-04T01:12:11Z,,,UWF publishes lecture-only NUR4828; covered by NUR4828 (published batch 128). Batch 129.
 PGY2905C,INDEPENDENT STUDY,6,skipped,994,2026-08-31T00:09:01Z,,,Daytona State College project - skipped: shell course (internship/special topics/thesis etc.)
-DEP2302,ADOLESCENT PSYCHOLOGY,5,pushed,995,2026-12-18T09:06:43Z,2026-12-18T09:06:33Z,2026-12-18T09:07:05Z,(added by reconcile from orphan draft)
-EEX4094,NATURE AND NEEDS OF STUDENTS WITH AUTISM SPECTRUM DISORDERS,5,pushed,995,2026-12-18T09:06:46Z,2026-12-18T09:06:33Z,2026-12-18T09:07:05Z,(added by reconcile from orphan draft)
 ADV2000C,ADVERTISING,5,pushed,995,2026-09-04T01:12:12Z,2026-09-07T15:04:22Z,2026-09-07T15:04:35Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 AMH4575,THE CIVIL RIGHTS MOVEMENT,5,pushed,995,2026-09-04T01:12:12Z,2026-09-07T01:08:06Z,2026-09-07T01:08:16Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 AMS2010,CIVIL DISCOURSE AND THE AMERICAN POLITICAL ORDER,5,pushed,995,2026-09-04T01:12:12Z,2026-09-07T01:46:47Z,2026-09-07T01:46:57Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -1826,9 +1824,11 @@ COT4400,DESIGN AND ANALYSIS OF ALGORITHMS,5,pushed,995,2026-05-05T22:11:59Z,2026
 COT5405,DESIGN AND ANALYSIS OF ALGORITHMS,5,pushed,995,2026-05-05T22:11:59Z,2026-05-05T23:41:06Z,2026-05-05T22:12:21Z,(added by reconcile from orphan draft)
 CRW3110,FICTION WRITING,5,pushed,995,2026-09-04T01:12:12Z,2026-09-07T02:21:29Z,2026-09-07T02:21:40Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 CTS1650,NETWORK ESSENTIALS,5,pushed,995,2026-12-10T17:04:24Z,2026-12-10T17:04:15Z,2026-12-10T17:04:36Z,(added by reconcile from orphan draft)
+DEP2302,ADOLESCENT PSYCHOLOGY,5,pushed,995,2026-12-18T09:06:43Z,2026-12-18T09:06:33Z,2026-12-18T09:07:05Z,(added by reconcile from orphan draft)
 ECH4504,KINETICS AND REACTOR DESIGN,5,pushed,995,2026-09-18T12:05:02Z,2026-09-18T12:04:50Z,2026-09-18T12:05:04Z,(added by reconcile from orphan draft)
 EDG2940,EXPERIENTIAL LEARNING IN EDUCATION,5,pushed,995,2026-12-17T22:18:29Z,2026-12-17T22:18:09Z,2026-12-17T22:18:34Z,(added by reconcile from orphan draft)
 EET2325C,RF COMMUNICATION,5,pushed,995,2026-05-04T00:32:59Z,2026-05-02T10:27:56Z,2026-05-02T10:27:56.881415+00:00,(added by reconcile from orphan draft)
+EEX4094,NATURE AND NEEDS OF STUDENTS WITH AUTISM SPECTRUM DISORDERS,5,pushed,995,2026-12-18T09:06:46Z,2026-12-18T09:06:33Z,2026-12-18T09:07:05Z,(added by reconcile from orphan draft)
 EGN3613,ENGINEERING ECONOMIC ANALYSIS,5,pushed,995,2026-05-04T13:16:05Z,2026-05-04T19:36:22Z,2026-05-04T15:36:38Z,EGN remaining (all 55)
 EME3410,INTEGRATING TECHNOLOGY IN THE CLASSROOM,5,pushed,995,2026-09-04T01:12:12Z,2026-09-07T17:08:27Z,2026-09-07T17:09:00Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 EML3015C,FLUIDS,5,pushed,995,2026-09-03T00:18:12Z,2026-09-03T00:18:11Z,2026-09-03T00:18:45Z,(added by reconcile from orphan draft)
@@ -2086,7 +2086,6 @@ SPN2949,COOPERATIVE EDUCATION,4,skipped,996,2026-08-31T00:09:01Z,,,Daytona State
 STS1931,SURGICAL TECHNOLOGY SPECIAL TOPICS SEMINAR,4,skipped,996,2026-08-31T00:09:01Z,,,Daytona State College project - skipped: shell course (internship/special topics/thesis etc.)
 THE2949,THEATRE INTERNSHIP,4,skipped,996,2026-08-31T00:09:01Z,,,Daytona State College project - skipped: shell course (internship/special topics/thesis etc.)
 OCB3108C,MARINE FIELD STUDIES,3,queued,997,2026-09-04T01:12:12Z,,,"HELD for Ron - batch 203. NO institution carries the C suffix, and this is CONFIRMED ABSENT from the SCNS flat file rather than merely unreachable - a stronger finding than COP3014C or INP3004C. The real ids both exist and are carried: OCB3108 (USF, 'Marine Field Studies', 4 cr) and OCB3108L (UNF 'Field Studies in Marine Science' and UWF 'Study Abroad in Florida - Marine Field Studies', both 3-4 cr). Subject is NOT in doubt - statewide title is 'Study Abroad in Florida - Marine Field Studies' - only the suffix. Note the L form runs 3-4 credits, not the usual 1: it is a full field/study-abroad course numbered L because it is all fieldwork, not a lab attached to a lecture. RESOLUTION: OCB3108L promoted to this row's priority (997) so the real course gets written here. See REVIEW_QUEUE item 28, which asks for one decision covering the whole C-nobody-carries class."
-EEX3294,DIFFERENTIATED INSTRUCTION FOR THE INCLUSIVE CLASSROOM,3,pushed,997,2026-12-18T09:06:46Z,2026-12-18T09:06:33Z,2026-12-18T09:07:05Z,(added by reconcile from orphan draft)
 ACG4180,FINANCIAL STATEMENT ANALYSIS,3,pushed,997,2026-09-04T01:12:12Z,2026-09-08T20:29:23Z,2026-09-08T20:29:34Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 AFR4211L,PROFESSIONAL OFFICER COURSE LABORATORY,3,pushed,997,2026-09-04T01:12:12Z,2026-09-06T03:42:25Z,2026-09-06T03:42:53Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 AMH3540,AMERICAN MILITARY,3,pushed,997,2026-09-04T01:12:12Z,2026-09-09T00:54:21Z,2026-09-09T00:54:45Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -2199,6 +2198,7 @@ EEV0656,Instrument Technician,3,pushed,997,2026-05-04T00:33:00Z,2026-05-02T08:29
 EEV0658,Operating Engineer Assistant Stationary,3,pushed,997,2026-05-04T00:33:00Z,2026-05-02T08:31:55Z,2026-08-30T17:53:36Z,(added by reconcile from orphan draft)
 EEV0753,MECHATRONIC TECHNICIAN,3,pushed,997,2026-05-04T00:33:00Z,2026-05-02T08:35:53Z,2026-08-30T17:53:36Z,(added by reconcile from orphan draft)
 EEX2000,INTRODUCTION TO EXCEPTIONAL CHILD EDUCATION,3,pushed,997,2026-12-17T18:48:40Z,2026-12-17T18:48:34Z,2026-12-17T18:48:43Z,(added by reconcile from orphan draft)
+EEX3294,DIFFERENTIATED INSTRUCTION FOR THE INCLUSIVE CLASSROOM,3,pushed,997,2026-12-18T09:06:46Z,2026-12-18T09:06:33Z,2026-12-18T09:07:05Z,(added by reconcile from orphan draft)
 EEX4254,TCHING STUDENTS W/MILD-MOD DIS,3,pushed,997,2026-09-04T01:12:12Z,2026-09-08T11:44:58Z,2026-09-08T11:45:15Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 EEX4474,TCHNG STUDENTS MOD/SEV DISABIL,3,pushed,997,2026-09-04T01:12:12Z,2026-09-08T11:44:58Z,2026-09-08T11:45:15Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 EGN2123,COMPUTER GRAPHICS FOR ENGINEERS,3,pushed,997,2026-05-04T13:16:05Z,2026-05-04T22:30:24Z,2026-05-04T18:30:38Z,EGN remaining (all 55)
@@ -2441,8 +2441,6 @@ THE3112,THEATRE HISTORY I,2,queued,998,2026-09-04T01:12:13Z,,,"UWF build 2026-09
 THE3113,THEATRE HISTORY II,2,queued,998,2026-09-04T01:12:13Z,,,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 THE3243,MUSICAL THEATRE HISTORY,2,queued,998,2026-09-04T01:12:13Z,,,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 TRA4155,SUPPLY CHAIN MANAGEMENT,2,queued,998,2026-09-04T01:12:13Z,,,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
-EEX3754,BUILDING FAMILY - COMMUNITY AND SCHOOL PARTNERSHIPS,2,pushed,998,2026-12-18T09:06:46Z,2026-12-18T09:06:33Z,2026-12-18T09:07:05Z,(added by reconcile from orphan draft)
-EEX4024,DISABILITY LAWS AND POLICIES,2,pushed,998,2026-12-18T09:06:46Z,2026-12-18T09:06:33Z,2026-12-18T09:07:06Z,(added by reconcile from orphan draft)
 ACG4151,ACCOUNTING THEORY,2,pushed,998,2026-09-04T01:12:12Z,2026-09-14T20:49:07Z,2026-09-14T20:49:58Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 ADV4802,ADVERTISING CAMPAIGNS,2,pushed,998,2026-09-04T01:12:12Z,2026-09-14T20:49:07Z,2026-09-14T20:49:58Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 AFR1112,HERITAGE AND VALUES II,2,pushed,998,2026-09-04T01:12:12Z,2026-09-14T20:49:07Z,2026-09-14T20:49:58Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
@@ -2619,6 +2617,8 @@ EEV0165,LOW VOLTAGE TECHNICIAN 4,2,pushed,998,2026-05-04T00:33:00Z,2026-05-02T08
 EEV0166,LOW VOLTAGE TECHNICIAN 5,2,pushed,998,2026-05-04T00:33:00Z,2026-05-02T08:08:01Z,2026-05-04T00:33:39Z,(added by reconcile from orphan draft)
 EEV0210,CERTIFIED PRODUCTION TECHNICIAN,2,pushed,998,2026-05-04T00:33:00Z,2026-05-02T08:14:07Z,2026-05-04T00:33:39Z,(added by reconcile from orphan draft)
 EEV0752,ELECTROMECHNICAL ASSEMBLER,2,pushed,998,2026-05-04T00:33:00Z,2026-05-02T08:33:50Z,2026-08-30T17:53:37Z,(added by reconcile from orphan draft)
+EEX3754,BUILDING FAMILY - COMMUNITY AND SCHOOL PARTNERSHIPS,2,pushed,998,2026-12-18T09:06:46Z,2026-12-18T09:06:33Z,2026-12-18T09:07:05Z,(added by reconcile from orphan draft)
+EEX4024,DISABILITY LAWS AND POLICIES,2,pushed,998,2026-12-18T09:06:46Z,2026-12-18T09:06:33Z,2026-12-18T09:07:06Z,(added by reconcile from orphan draft)
 EGM3344,NUMERICAL METHODS,2,pushed,998,2026-09-04T01:12:12Z,2026-09-12T02:27:38Z,2026-09-12T02:27:50Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 EGM3401,ENGINEERING MECHANICS-DYNAMICS,2,pushed,998,2026-09-04T01:12:12Z,2026-09-12T02:27:38Z,2026-09-12T02:27:50Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 EGN1004L,FIRST YEAR ENGINEERING LABORATORY,2,pushed,998,2026-05-04T13:16:05Z,2026-05-04T22:30:24Z,2026-05-04T18:30:38Z,EGN remaining (all 55)
@@ -2970,6 +2970,7 @@ TPA4045C,COSTUME DESIGN I,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T21:38:44Z
 TPA4077C,SCENE PAINTING,1,pushed,999,2026-09-04T01:12:12Z,2026-09-15T21:38:44Z,2026-09-15T21:39:11Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 TTE3004C,TRANSPORTATION ENGINEERING,1,pushed,999,2026-09-04T01:12:12Z,2026-09-12T02:27:38Z,2026-09-12T02:27:51Z,"UWF build 2026-09-04: non-shell, undergraduate (levels 1-4). Graduate 5xxx+ and x9xx shells excluded per the standing procedure in SOURCES.md."
 COM4564C,SOCIAL MEDIA MANAGEMENT,1,skipped,999,2026-09-04T01:12:12Z,,,"No PUBLIC carrier: only carrier is Keiser (private), and the public-institution scope rule applies. Guide written at the bare number COM4564 (UWF), same statewide title and description."
+EUH4434,EUH4434: Italy During the Renaissance,,pushed,1000,2026-12-23T01:55:08Z,2026-12-23T01:55:03Z,2026-12-23T01:55:17Z,(added by reconcile from orphan draft)
 ACG2021,Principles of Financial Accounting,,pushed,1000,2026-10-01T21:24:02Z,2026-10-01T21:23:56Z,2026-10-01T21:24:10Z,(added by reconcile from orphan draft)
 ACG2061,Computers and Accounting,,pushed,1000,2026-11-24T22:55:33Z,2026-11-24T22:54:31Z,2026-11-24T22:56:06Z,(added by reconcile from orphan draft)
 ACG2071,Managerial Accounting,,pushed,1000,2026-11-22T16:43:31Z,2026-11-22T16:43:10Z,2026-11-22T16:43:39Z,(added by reconcile from orphan draft)

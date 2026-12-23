@@ -27625,3 +27625,25 @@ five, importing `b296/common.py`), `send_base.py [IDS] [--push]`, `fetch.py`, `s
 - **`EEX4024`**: MDC P-12 teacher law vs UNF disability services (school, college, agency) — audience divergence.
 - **`EEX4094`**: SPC's version leans to diagnostic assessment; FIU's is written to the state autism requirements.
 - **`EEX3294`**: differentiation also under `EEX4294`, `EEX4486`, `EEX3084`.
+
+## Batch 311 — scheduled request check (EUH4434), 2026-12-22
+
+One request waiting (`EUH4434` Italy During the Renaissance), no REVIEW_QUEUE note. **Written as a limited-information guide, validated
+clean, pushed and confirmed live** (3 cr, 45 h derived). None declined or held. Base data was already on the site (title, 3 credits, FIU
+offering), so none sent. 0 guide requests and 0 career-path requests waiting at the end. Script: `scratchpad/b311_check.py [IDS]` (is a
+course listed).
+
+### Source register
+
+- ✅ **SCNS flat file** (`cached_run.py carriers.py`): `EUH4434` carried by **FIU only**. Neighbours: `EUH3142` Renaissance and
+  Reformation (FGCU, UCF, UNF, USF), `EUH4142` (FIU), `ARH4310` Early Italian Renaissance (FIU, FSU, UCF, UF, USF), `ARH4301` (FSU, USF),
+  `EUH3431` Modern Italy (FSU), `EUH3432` Early Medieval Italy (UF).
+- ✅ **FIU Coursedog cache** (`scratchpad/fiu_courses.json`): active since 2015-08, 3 credits, not repeatable, no requisites, typically
+  SPR/FALL, attribute `GLBL - 1188 (Global Learning Course)`; Green School / History. `EUH4432` (Italy in the Middle Age) inactive.
+- ✅ **`catalog.fiu.edu/courses/0357961` is server-rendered and readable**: the numeric id is the Coursedog **`courseGroupId`**, so the
+  cache gives the FIU catalogue URL directly (no search needed). Catalogue title *Italy During Renaissance*.
+- ✅ Links read 2026-12-22: `history.fiu.edu`; Queens College HIST 303 (`qc-undergraduate.catalog.cuny.edu/courses/0097881`, 3 cr);
+  BYU HIST 302 (`catalog.byu.edu/courses/02869-010`). ❌ Not linked: UCSB HIST 115B (archived Winter 2019 term page);
+  `goglobal.fiu.edu/courses/graduation-requirement/` (301 → 404); smarthistory.org (403); Khan Academy (client challenge); Met Heilbrunn
+  Timeline (429). ⚠ FIU's Global Learning requirement: a search result cites an FIU advising PDF saying it ends Fall 2026 — unconfirmed, so
+  the guide tells students to ask an adviser.
